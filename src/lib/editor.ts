@@ -33,7 +33,7 @@ export async function loadEditor(): Promise<Editor> {
 
 export async function getEditor(): Promise<Editor> {
   "use cache";
-  cacheLife("hours");
+  cacheLife("max");
   cacheTag(CONTENT_TAG);
   return loadEditor();
 }
@@ -47,7 +47,7 @@ export const paragraphs = (text: string) =>
 /** The travel photos rotating on the About page, in admin order. */
 export async function getAboutPhotos() {
   "use cache";
-  cacheLife("hours");
+  cacheLife("max");
   cacheTag(CONTENT_TAG);
   return db.aboutPhoto.findMany({ orderBy: { position: "asc" }, select: { src: true, alt: true, caption: true, wide: true } });
 }

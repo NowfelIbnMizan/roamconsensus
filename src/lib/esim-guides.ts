@@ -15,7 +15,7 @@ export type EsimGuide = {
 /** A country's guide, edited in Admin > eSIM plans; null when it has none. */
 export async function getEsimGuide(country: string): Promise<EsimGuide | null> {
   "use cache";
-  cacheLife("hours");
+  cacheLife("max");
   cacheTag("content");
   const row = await db.esimGuide.findUnique({ where: { country } });
   return (row?.data as EsimGuide | undefined) ?? null;

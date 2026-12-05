@@ -3,10 +3,7 @@ import { canonical } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { Sun } from "lucide-react";
 import { getDestination, getDestinationSlugs } from "@/lib/data";
-import { WeatherCard } from "@/components/weather-card";
-import { getWeather } from "@/lib/weather";
-import { rainyDayPicks } from "@/lib/indoor";
-import { placeHref } from "@/lib/place";
+import { LiveWeather } from "@/components/live-weather";
 import { bestMonths } from "@/lib/seasons";
 import { MonthPicker } from "./month-picker";
 
@@ -28,14 +25,7 @@ export async function generateMetadata({ params }: PageProps<"/destinations/[slu
 export default async function WhenPage({ params }: PageProps<"/destinations/[slug]/when">) {
   const d = await getDestination((await params).slug);
   if (!d) notFound();
-  const weather = d.center ? await getWeather(d.center.lat, d.center.lng) : null;
-  const card = weather && (
-    <WeatherCard
-      name={d.name}
-      weather={weather}
-      rainyPicks={rainyDayPicks(d.consensus, 4).map((p) => ({ name: p.name, href: placeHref(d.slug, p.slug) }))}
-    />
-  );
+  const card = d.center && <LiveWeather slug={d.slug} name={d.name} />;
   if (d.months.length === 0)
     return (
       <>
