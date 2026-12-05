@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useSyncExternalStore, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
 import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
 import { CURRENCIES, convertCents, FALLBACK_RATES, type Rates } from "@/lib/currency";
@@ -35,7 +35,15 @@ export function useCurrencyCode() {
 
 const RatesContext = createContext<Rates>(FALLBACK_RATES);
 
-export function CurrencyProvider({ rates, children }: { rates: Rates; children: ReactNode }) {
+/** Starts with the rates baked into the page (up to a month old), then swaps in today's from /api/rates. */
+export function CurrencyProvider({ rates: baked, children }: { rates: Rates; children: ReactNode }) {
+  const [rates, setRates] = useState(baked);
+  useEffect(() => {
+    fetch("/api/rates")
+      .then((r) => (r.ok ? (r.json() as Promise<Rates>) : null))
+      .then((today) => today && setRates(today))
+      .catch(() => {});
+  }, []);
   return <RatesContext.Provider value={rates}>{children}</RatesContext.Provider>;
 }
 

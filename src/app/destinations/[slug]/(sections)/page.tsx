@@ -18,9 +18,7 @@ import { CityNutshell } from "@/components/city-nutshell";
 import { destinationFaq } from "@/lib/faq";
 import { FaqList } from "@/components/faq-list";
 import { UpdatedOn } from "@/components/updated-on";
-import { WeatherCard } from "@/components/weather-card";
-import { getWeather } from "@/lib/weather";
-import { rainyDayPicks } from "@/lib/indoor";
+import { LiveWeather } from "@/components/live-weather";
 import { getEditor } from "@/lib/editor";
 import { categoryLabel, mostlyPriced, tierLabel } from "@/lib/format";
 import { Money } from "@/components/money";
@@ -72,13 +70,10 @@ export default async function DestinationPage({
   ]);
   if (!destination) notFound();
   const { creatorCount, consensus } = destination;
-  const [esimPlans, posts, stays, weather] = await Promise.all([
+  const [esimPlans, posts, stays] = await Promise.all([
     getEsimPlans(destination.country),
     getPosts(destination.slug),
     getStays(destination.slug),
-    destination.center
-      ? getWeather(destination.center.lat, destination.center.lng)
-      : null,
   ]);
   const faq = destinationFaq(destination, esimPlans);
 
@@ -145,16 +140,7 @@ export default async function DestinationPage({
           </ol>
         </section>
       )}
-      {weather && (
-        <WeatherCard
-          name={destination.name}
-          weather={weather}
-          rainyPicks={rainyDayPicks(consensus, 4).map((p) => ({
-            name: p.name,
-            href: placeHref(destination.slug, p.slug),
-          }))}
-        />
-      )}
+      {destination.center && <LiveWeather slug={destination.slug} name={destination.name} />}
       <section>
         <h2 className="text-xl font-semibold">Pick your route</h2>
         <p className="mt-1 text-sm text-muted">

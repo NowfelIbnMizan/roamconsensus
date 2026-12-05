@@ -36,8 +36,15 @@ export function providerFor(rawUrl: string) {
 
 export async function getEmbed(postUrl: string): Promise<Embed | null> {
   "use cache";
-  cacheLife("days");
+  const embed = await fetchEmbed(postUrl);
+  // A failed lookup is retried the next day; a found one, or a link no provider embeds, keeps for 30 days (each
+  // rebuild of a page that shows it costs an ISR write).
+  if (embed || !providerFor(postUrl)) cacheLife("max");
+  else cacheLife("days");
+  return embed;
+}
 
+async function fetchEmbed(postUrl: string): Promise<Embed | null> {
   const provider = providerFor(postUrl);
   const endpoint = provider?.endpoint(postUrl);
   if (!provider || !endpoint) return null;

@@ -327,7 +327,7 @@ export async function cachedPhotoUrls(keys: string[]) {
  */
 export async function cachedPhotoPairs(keys: string[]) {
   "use cache";
-  cacheLife("hours");
+  cacheLife("max");
   cacheTag("content");
   return [...(await cachedPhotoUrls(keys))];
 }
@@ -338,8 +338,11 @@ export async function getPhoto(lookup: Lookup): Promise<Photo> {
   // Same tag as CONTENT_TAG in data.ts (not imported: data.ts imports this file), so a photo picked in admin shows at once.
   cacheTag("content");
   const photo = await findPhoto(lookup);
-  // A placeholder usually means a provider was down or rate-limited, so retry within the hour instead of keeping it for days.
-  if (photo.source === "PLACEHOLDER") cacheLife("hours");
+  // Every page keeps the shortest lifetime of what it shows, and each rebuild of a page counts against Vercel's ISR
+  // write quota. So a found photo keeps until admin changes content (or the next deploy); a stored "no stock photo
+  // of this" keeps a week; a placeholder from a provider that was down or rate-limited is retried the next day.
+  if (photo.source !== "PLACEHOLDER") cacheLife("max");
+  else if (await db.photoCache.findUnique({ where: { key: lookup.key }, select: { key: true } })) cacheLife("weeks");
   else cacheLife("days");
   return photo;
 }

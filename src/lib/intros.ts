@@ -19,7 +19,7 @@ import { tierLabel } from "@/lib/format";
 /** The approved intro for a page, or null. Drafts never show on the site. */
 export async function getIntro(path: string) {
   "use cache";
-  cacheLife("hours");
+  cacheLife("max");
   cacheTag(CONTENT_TAG);
   const row = await db.pageIntro.findUnique({ where: { path }, select: { text: true } });
   return row?.text ?? null;

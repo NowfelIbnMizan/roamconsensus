@@ -49,6 +49,7 @@ Read this first. It replaces the project memory that plain sessions can't see. L
 15. **Every admin page calls `requireAdmin()` itself** (the layout check alone leaked page data, PR #132). Never derive a public value from `ADMIN_PASSWORD`.
 16. Saved trips (device storage, account, group stops) pass through `cleanCart` / `CartItemSchema` before use. New item fields that pages read without checking belong in both. Signing out with the button clears the trip from the device (`signOutHere`); the account keeps it.
 17. Money in a non-USD currency can exceed a Postgres `Int` (30M VND = 3 billion "cents"): use `BigInt` columns for amounts users type.
+18. **Keep page lifetimes long (ISR writes).** Every rebuild of a page writes it to Vercel's ISR cache (HTML + RSC + segments, ~25-40 units of 8 KB). The project hit 174K of the Hobby 200K/month in Dec 2026 because content used `cacheLife("hours")` (every page rebuilt hourly) and the root layout's rates used `"days"`. Content now uses `cacheLife("max")` (admin saves still `updateTag` at once; deploys rebuild everything). Anything that changes by the hour (weather, exchange rates) loads in the browser from a CDN-cached API route (`/api/today`, `/api/rates`), never in a page's server render. Check after a build: the route table's Revalidate column should read `30d` for content pages.
 
 ## Limits and batching (owner rule, 2026-10-27)
 

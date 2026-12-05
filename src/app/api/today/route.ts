@@ -11,14 +11,18 @@ export async function GET(request: Request) {
   const d = known ? await getDestination(slug) : null;
   if (!d) return Response.json({ error: "Unknown city" }, { status: 404 });
   const weather = d.center ? await getWeather(d.center.lat, d.center.lng) : null;
-  return Response.json({
-    weather,
-    rainyPicks: rainyDayPicks(d.consensus).map((p) => ({
-      name: p.name,
-      area: p.area,
-      category: p.category,
-      href: placeHref(d.slug, p.slug),
-      cartItem: p.cartItem,
-    })),
-  });
+  // Same answer for everyone, so Vercel's CDN keeps it for half an hour: one function run per city, not per visit.
+  return Response.json(
+    {
+      weather,
+      rainyPicks: rainyDayPicks(d.consensus).map((p) => ({
+        name: p.name,
+        area: p.area,
+        category: p.category,
+        href: placeHref(d.slug, p.slug),
+        cartItem: p.cartItem,
+      })),
+    },
+    { headers: { "Cache-Control": "public, max-age=600, s-maxage=1800, stale-while-revalidate=3600" } },
+  );
 }
