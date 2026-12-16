@@ -474,6 +474,57 @@
       "lng": 101.713,
       "website": "https://www.mandarinoriental.com/en/kuala-lumpur/petronas-towers",
       "checkedAt": "2026-10-25"
+    },
+    {
+      "slug": "pudu-wai-sek-kai",
+      "name": "Pudu Wai Sek Kai",
+      "category": "FOOD",
+      "area": "Pudu",
+      "blurb": "Evening Chinese-Malaysian hawker street in Pudu.",
+      "lat": 3.13513,
+      "lng": 101.71306,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "vishalatchi-food-catering",
+      "name": "Vishalatchi Food & Catering",
+      "category": "FOOD",
+      "area": "Brickfields",
+      "blurb": "South Indian banana leaf rice restaurant.",
+      "lat": 3.1356,
+      "lng": 101.69202,
+      "checkedAt": "2026-12-11",
+      "closed": true
+    },
+    {
+      "slug": "ra-nasi-lemak",
+      "name": "R.A. Nasi Lemak",
+      "category": "FOOD",
+      "area": "Kampung Baru",
+      "blurb": "Long-running nasi lemak shop.",
+      "lat": 3.15717,
+      "lng": 101.70137,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "chow-kit-market",
+      "name": "Chow Kit Market",
+      "category": "FOOD",
+      "area": "Chow Kit",
+      "blurb": "KL's biggest wet market: produce, meat, spices.",
+      "lat": 3.16359,
+      "lng": 101.69923,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "kampung-baru",
+      "name": "Kampung Baru",
+      "category": "FOOD",
+      "area": "Kampung Baru",
+      "blurb": "Malay village neighbourhood in the city centre, known for Malay food and ikan bakar.",
+      "lat": 3.16305,
+      "lng": 101.70618,
+      "checkedAt": "2026-12-11"
     }
   ],
   "creators": [
@@ -497,6 +548,14 @@
       "platform": "BLOG",
       "profileUrl": "https://www.foratravel.com",
       "bio": "Travel advisor guides. Tokyo guide by Liza Goncharov."
+    },
+    {
+      "handle": "markwiens",
+      "name": "Mark Wiens",
+      "platform": "BLOG",
+      "profileUrl": "https://www.eatingthaifood.com",
+      "youtubeUrl": "https://www.youtube.com/@MarkWiens",
+      "bio": "Food traveller behind Migrationology and Eating Thai Food."
     }
   ],
   "itineraries": [
@@ -925,6 +984,66 @@
           "place": "kompleks-kraf-kuala-lumpur",
           "price": 0,
           "priceNote": "free entry"
+        }
+      ]
+    },
+    {
+      "slug": "kuala-lumpur-food-guide-markwiens",
+      "title": "Mark Wiens' Kuala Lumpur food guide",
+      "summary": "Chinese, Malay and Indian food from Mark's Kuala Lumpur guide for food lovers: chicken wings on Jalan Alor, Pudu's hawker street, nasi lemak and grilled fish in Kampung Baru, and banana leaf rice after Batu Caves.",
+      "tier": "BUDGET",
+      "days": 2,
+      "creator": "markwiens",
+      "sourceUrl": "https://migrationology.com/2014/02/kuala-lumpur-travel-guide-food-lovers/",
+      "items": [
+        {
+          "day": 1,
+          "name": "Batu Caves",
+          "category": "EXPERIENCE",
+          "place": "batu-caves",
+          "note": "Go in the morning, hike to the top, then come down for a vegetarian banana leaf lunch"
+        },
+        {
+          "day": 1,
+          "name": "Vishalatchi Food & Catering",
+          "category": "FOOD",
+          "place": "vishalatchi-food-catering",
+          "note": "South Indian banana leaf meal, out of control amazing"
+        },
+        {
+          "day": 1,
+          "name": "Pudu Wai Sek Kai",
+          "category": "FOOD",
+          "place": "pudu-wai-sek-kai",
+          "note": "Try char kuay teow, rojak and chee cheong fun"
+        },
+        {
+          "day": 1,
+          "name": "Wong Ah Wah, Jalan Alor",
+          "category": "FOOD",
+          "place": "jalan-alor",
+          "note": "Locals told him to get the chicken wings and chili crab from Wong Ah Wah"
+        },
+        {
+          "day": 2,
+          "name": "R.A. Nasi Lemak",
+          "category": "FOOD",
+          "place": "ra-nasi-lemak",
+          "note": "An excellent place to eat nasi lemak"
+        },
+        {
+          "day": 2,
+          "name": "Chow Kit Market",
+          "category": "FOOD",
+          "place": "chow-kit-market",
+          "note": "Watch your pockets and camera"
+        },
+        {
+          "day": 2,
+          "name": "Kampung Baru",
+          "category": "FOOD",
+          "place": "kampung-baru",
+          "note": "Ikan bakar (grilled fish) and nasi campur"
         }
       ]
     }

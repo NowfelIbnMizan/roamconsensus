@@ -659,6 +659,97 @@
       "lng": 98.2771,
       "tip": "The old hilltop path is closed; use the parking at the north end (฿100).",
       "checkedAt": "2026-10-25"
+    },
+    {
+      "slug": "kaset-market-phuket",
+      "name": "Kaset Market",
+      "category": "FOOD",
+      "area": "Phuket Town",
+      "blurb": "Fresh market with breakfast stalls; also called Phuket City Public Market 2.",
+      "lat": 7.87781,
+      "lng": 98.39526,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "krua-charifa",
+      "name": "Krua Charifa",
+      "category": "FOOD",
+      "area": "Phuket Town",
+      "blurb": "Halal Malay rice and curry shop across from Kaset Market.",
+      "lat": 7.87823,
+      "lng": 98.39377,
+      "checkedAt": "2026-12-11",
+      "closed": true
+    },
+    {
+      "slug": "ahpong-mae-sunee",
+      "name": "A Pong Mae Sunee",
+      "category": "FOOD",
+      "area": "Phuket Old Town",
+      "blurb": "Street stall making khanom ahpong, crispy coconut crepes.",
+      "lat": 7.88582,
+      "lng": 98.38749,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "jiya-chai",
+      "name": "Jiya Chai",
+      "category": "FOOD",
+      "area": "Phuket Old Town",
+      "blurb": "Vegetarian curry shop near the Jui Tui shrine on Ranong Road.",
+      "lat": 7.88367,
+      "lng": 98.38365,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "raya-phuket",
+      "name": "Raya",
+      "category": "FOOD",
+      "area": "Phuket Old Town",
+      "blurb": "Phuket-style restaurant in an old Sino-Portuguese house.",
+      "lat": 7.88585,
+      "lng": 98.39093,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "boonrat-dim-sum",
+      "name": "Boonrat Dim Sum",
+      "category": "FOOD",
+      "area": "Phuket Town",
+      "blurb": "Local dim sum shop on Bangkok Road, busy at breakfast.",
+      "lat": 7.88227,
+      "lng": 98.38709,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "hong-khao-tom-pla",
+      "name": "Hong Khao Tom Pla",
+      "category": "FOOD",
+      "area": "Phuket Town",
+      "blurb": "Loud, busy Thai Chinese seafood restaurant.",
+      "lat": 7.87654,
+      "lng": 98.39323,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "blue-elephant-phuket",
+      "name": "Blue Elephant Phuket",
+      "category": "FOOD",
+      "area": "Phuket Old Town",
+      "blurb": "Royal Thai restaurant and cooking school in the old Governor's Mansion.",
+      "lat": 7.88558,
+      "lng": 98.38481,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "yoy-pochana",
+      "name": "Yoy Pochana",
+      "category": "FOOD",
+      "area": "Phuket Old Town",
+      "blurb": "Evening Thai Chinese restaurant, pick from the display.",
+      "lat": 7.88488,
+      "lng": 98.38684,
+      "checkedAt": "2026-12-11"
     }
   ],
   "creators": [
@@ -682,6 +773,14 @@
       "platform": "BLOG",
       "profileUrl": "https://www.foratravel.com",
       "bio": "Travel advisor guides. Tokyo guide by Liza Goncharov."
+    },
+    {
+      "handle": "markwiens",
+      "name": "Mark Wiens",
+      "platform": "BLOG",
+      "profileUrl": "https://www.eatingthaifood.com",
+      "youtubeUrl": "https://www.youtube.com/@MarkWiens",
+      "bio": "Food traveller behind Migrationology and Eating Thai Food."
     }
   ],
   "itineraries": [
@@ -1405,6 +1504,97 @@
           "place": "banana-beach-phuket",
           "price": 0,
           "priceNote": "free"
+        }
+      ]
+    },
+    {
+      "slug": "phuket-food-guide-markwiens",
+      "title": "Mark Wiens' best local food in Phuket Town",
+      "summary": "Hokkien noodles, ahpong crepes, moo hong and seafood from Mark's list of Phuket Town restaurants. It's a list, not a plan, so we split it over two days, from breakfast markets to late dinners.",
+      "tier": "BUDGET",
+      "days": 2,
+      "creator": "markwiens",
+      "sourceUrl": "https://www.eatingthaifood.com/phuket-restaurants/",
+      "items": [
+        {
+          "day": 1,
+          "name": "Kaset Market",
+          "category": "FOOD",
+          "place": "kaset-market-phuket",
+          "note": "Roti mataba for breakfast; best from about 6 to 8 am"
+        },
+        {
+          "day": 1,
+          "name": "Krua Charifa",
+          "category": "FOOD",
+          "place": "krua-charifa",
+          "note": "Halal rice and curry: fish curry and yam Phuket"
+        },
+        {
+          "day": 1,
+          "name": "Lock Tien",
+          "category": "FOOD",
+          "place": "lock-tien",
+          "note": "Mee leung pad Hokkien (yellow noodles with egg)"
+        },
+        {
+          "day": 1,
+          "name": "A Pong Mae Sunee",
+          "category": "FOOD",
+          "place": "ahpong-mae-sunee",
+          "note": "The original ahpong stall; lines get long and it sometimes closes without warning",
+          "price": 0.6,
+          "priceNote": "creator: 20 THB for 7 pieces",
+          "priceSource": "https://www.eatingthaifood.com/phuket-thai-khanom-ahpong/"
+        },
+        {
+          "day": 1,
+          "name": "Jiya Chai",
+          "category": "FOOD",
+          "place": "jiya-chai",
+          "note": "Vegetarian coconut curries; pick from the front display"
+        },
+        {
+          "day": 1,
+          "name": "Raya",
+          "category": "FOOD",
+          "place": "raya-phuket",
+          "note": "You can't come here without ordering moo hong (braised pork)",
+          "price": 7.44,
+          "priceNote": "creator: about 250 THB a dish",
+          "priceSource": "https://www.eatingthaifood.com/raya-restaurant-phuket"
+        },
+        {
+          "day": 2,
+          "name": "Boonrat Dim Sum",
+          "category": "FOOD",
+          "place": "boonrat-dim-sum",
+          "note": "Dim sum breakfast; try the mushroom fish balls"
+        },
+        {
+          "day": 2,
+          "name": "Hong Khao Tom Pla",
+          "category": "FOOD",
+          "place": "hong-khao-tom-pla",
+          "note": "Tom yum pla nam sai and seafood in curry powder"
+        },
+        {
+          "day": 2,
+          "name": "Blue Elephant Phuket",
+          "category": "FOOD",
+          "place": "blue-elephant-phuket",
+          "note": "High-end pick: crab curry with rice noodles",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 2,
+          "name": "Yoy Pochana",
+          "category": "FOOD",
+          "place": "yoy-pochana",
+          "note": "Goong pad sauce makam (tamarind shrimp); evenings only",
+          "price": 2.23,
+          "priceNote": "creator: 50-100 THB for most dishes",
+          "priceSource": "https://www.eatingthaifood.com/yoy-pochana-phuket"
         }
       ]
     }

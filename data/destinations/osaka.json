@@ -671,6 +671,87 @@
       "lat": 34.7105,
       "lng": 135.192,
       "checkedAt": "2026-10-25"
+    },
+    {
+      "slug": "tokisushi",
+      "name": "Tokisushi",
+      "category": "FOOD",
+      "area": "Namba",
+      "blurb": "Sushi counter near Namba with good-value lunch sets.",
+      "lat": 34.66441,
+      "lng": 135.50407,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "oretachi-no-curry-ya",
+      "name": "Oretachi no Curry Ya",
+      "category": "FOOD",
+      "area": "Namba / Sennichimae",
+      "blurb": "Small Japanese curry shop.",
+      "lat": 34.66327,
+      "lng": 135.50352,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "tayutayu-namba",
+      "name": "Tayutayu Namba Sennichimae",
+      "category": "FOOD",
+      "area": "Namba / Sennichimae",
+      "blurb": "Yakiton (grilled pork skewer) izakaya, open late.",
+      "lat": 34.66682,
+      "lng": 135.50434,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "endo-sushi",
+      "name": "Endo Sushi",
+      "category": "FOOD",
+      "area": "Osaka Central Fish Market",
+      "blurb": "Family sushi shop inside the central fish market, open from early morning.",
+      "lat": 34.68421,
+      "lng": 135.47953,
+      "checkedAt": "2026-12-11",
+      "website": "https://endo-sushi.com"
+    },
+    {
+      "slug": "ramen-yashichi",
+      "name": "Ramen Yashichi",
+      "category": "FOOD",
+      "area": "Toyosaki (Kita)",
+      "blurb": "Popular chicken shoyu ramen shop with long lines.",
+      "lat": 34.71128,
+      "lng": 135.49972,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "harukoma-sushi",
+      "name": "Harukoma (branch)",
+      "category": "FOOD",
+      "area": "Tenjinbashi-suji",
+      "blurb": "Busy sushi shop in the Tenjinbashi-suji shopping street, known for thick cuts.",
+      "lat": 34.70683,
+      "lng": 135.51147,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "okonomiyaki-kiji",
+      "name": "Okonomiyaki Kiji",
+      "category": "FOOD",
+      "area": "Umeda",
+      "blurb": "Okonomiyaki shop in the basement food street of the Umeda Sky Building.",
+      "lat": 34.70473,
+      "lng": 135.4906,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "maguroya-umeda",
+      "name": "Maguroya Umeda Shibata",
+      "category": "FOOD",
+      "area": "Umeda",
+      "blurb": "Tuna izakaya at the west edge of Umeda Station.",
+      "lat": 34.70646,
+      "lng": 135.49733,
+      "checkedAt": "2026-12-11"
     }
   ],
   "creators": [
@@ -694,6 +775,14 @@
       "platform": "BLOG",
       "profileUrl": "https://www.foratravel.com",
       "bio": "Travel advisor guides. Tokyo guide by Liza Goncharov."
+    },
+    {
+      "handle": "markwiens",
+      "name": "Mark Wiens",
+      "platform": "BLOG",
+      "profileUrl": "https://www.eatingthaifood.com",
+      "youtubeUrl": "https://www.youtube.com/@MarkWiens",
+      "bio": "Food traveller behind Migrationology and Eating Thai Food."
     }
   ],
   "itineraries": [
@@ -1307,6 +1396,112 @@
           "price": 0.0,
           "priceNote": "free",
           "priceSource": "https://www.thebrokebackpacker.com/osaka-itinerary/"
+        }
+      ]
+    },
+    {
+      "slug": "osaka-food-guide-markwiens",
+      "title": "Mark Wiens' Osaka food guide",
+      "summary": "Sushi, takoyaki, curry, kushikatsu, okonomiyaki and tuna from Mark's Osaka food guide. Day one is Namba and Shinsekai, day two is the fish market and the north side around Umeda.",
+      "tier": "BUDGET",
+      "days": 2,
+      "creator": "markwiens",
+      "sourceUrl": "https://migrationology.com/osaka-food-guide-japan",
+      "items": [
+        {
+          "day": 1,
+          "name": "Kuromon Ichiba Market",
+          "category": "FOOD",
+          "place": "kuromon-ichiba-market",
+          "note": "Graze the market; there's an oden stall here"
+        },
+        {
+          "day": 1,
+          "name": "Takoyaki Wanaka",
+          "category": "FOOD",
+          "place": "takoyaki-doraku-wanaka",
+          "note": "One of the best takoyaki of his trip",
+          "price": 2.85,
+          "priceNote": "creator: ¥400-500"
+        },
+        {
+          "day": 1,
+          "name": "Tokisushi",
+          "category": "FOOD",
+          "place": "tokisushi",
+          "note": "12-piece special sushi set; everything on the plate was excellent",
+          "price": 6.65,
+          "priceNote": "creator: ¥1,050 lunch set"
+        },
+        {
+          "day": 1,
+          "name": "Oretachi no Curry Ya",
+          "category": "FOOD",
+          "place": "oretachi-no-curry-ya",
+          "note": "Curry with pork katsu and egg",
+          "price": 5.7,
+          "priceNote": "creator: ¥900"
+        },
+        {
+          "day": 1,
+          "name": "Kushikatsu Daruma",
+          "category": "FOOD",
+          "place": "kushikatsu-daruma",
+          "note": "The sauce is what makes it",
+          "price": 12.66,
+          "priceNote": "creator: ¥2,000 set"
+        },
+        {
+          "day": 1,
+          "name": "Tayutayu",
+          "category": "FOOD",
+          "place": "tayutayu-namba",
+          "note": "Pork yakiton for dinner; open till 1 am",
+          "price": 8.02,
+          "priceNote": "creator: ¥5,070 for 4 people"
+        },
+        {
+          "day": 2,
+          "name": "Endo Sushi",
+          "category": "FOOD",
+          "place": "endo-sushi",
+          "note": "5-piece set at the fish market; opens early, closed Sundays",
+          "price": 6.65,
+          "priceNote": "creator: ¥1,050 for 5 pieces"
+        },
+        {
+          "day": 2,
+          "name": "Ramen Yashichi",
+          "category": "FOOD",
+          "place": "ramen-yashichi",
+          "note": "Chicken shoyu ramen, worth the line; weekday lunch only",
+          "price": 6.27,
+          "priceNote": "creator: ¥990 special bowl"
+        },
+        {
+          "day": 2,
+          "name": "Harukoma",
+          "category": "FOOD",
+          "place": "harukoma-sushi",
+          "note": "Generous slices of thick-cut fish",
+          "price": 8.44,
+          "priceNote": "creator: ¥4,000 for 3 people"
+        },
+        {
+          "day": 2,
+          "name": "Okonomiyaki Kiji",
+          "category": "FOOD",
+          "place": "okonomiyaki-kiji",
+          "note": "Try the okonomiyaki with mochi on top; closed Thursdays"
+        },
+        {
+          "day": 2,
+          "name": "Maguroya",
+          "category": "FOOD",
+          "place": "maguroya-umeda",
+          "note": "Tuna belly so buttery it melts on your tongue",
+          "price": 10.55,
+          "priceNote": "creator: about ¥5,000 for 3 people"
         }
       ]
     }

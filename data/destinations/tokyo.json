@@ -914,6 +914,108 @@
       "blurb": "Budget-friendly hotel in a central location featuring its own dreamy onsen.",
       "lat": 35.67467,
       "lng": 139.73638
+    },
+    {
+      "slug": "nakaya-toyosu",
+      "name": "Nakaya",
+      "category": "FOOD",
+      "area": "Toyosu Market",
+      "blurb": "Seafood donburi counter that moved from Tsukiji to Toyosu Market with the inner market.",
+      "lat": 35.64401,
+      "lng": 139.78176,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "narutomi-soba-ginza",
+      "name": "Teuchi Soba Narutomi",
+      "category": "FOOD",
+      "area": "Ginza",
+      "blurb": "Hand-made soba shop in Ginza, also known for tempura.",
+      "lat": 35.66599,
+      "lng": 139.76504,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "yakitori-ton-ton",
+      "name": "Yakitori Ton Ton",
+      "category": "FOOD",
+      "area": "Yurakucho",
+      "blurb": "Yakitori joint under the train tracks at Yurakucho.",
+      "lat": 35.67295,
+      "lng": 139.76077,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "sometaro-asakusa",
+      "name": "Sometaro",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Old wooden okonomiyaki house where you grill your own at the table.",
+      "lat": 35.71191,
+      "lng": 139.79093,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "tomoegata-chanko",
+      "name": "Tomoegata Chanko",
+      "category": "FOOD",
+      "area": "Ryogoku",
+      "blurb": "Chanko nabe (sumo wrestlers' hot pot) restaurant near the sumo hall.",
+      "lat": 35.69492,
+      "lng": 139.79255,
+      "checkedAt": "2026-12-11",
+      "closed": true
+    },
+    {
+      "slug": "tenmatsu-nihonbashi",
+      "name": "Tenmatsu",
+      "category": "FOOD",
+      "area": "Nihonbashi",
+      "blurb": "Tempura counter in Nihonbashi.",
+      "lat": 35.68444,
+      "lng": 139.77493,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "marion-crepes-takeshita",
+      "name": "Marion Crepes",
+      "category": "FOOD",
+      "area": "Harajuku",
+      "blurb": "Takeshita Street crepe stand.",
+      "lat": 35.67126,
+      "lng": 139.7049,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "narisawa",
+      "name": "Narisawa",
+      "category": "FOOD",
+      "area": "Minami-Aoyama",
+      "blurb": "Chef Yoshihiro Narisawa's fine dining restaurant, omakase only.",
+      "lat": 35.67156,
+      "lng": 139.72189,
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "yoshihashi-akasaka",
+      "name": "Yoshihashi",
+      "category": "FOOD",
+      "area": "Akasaka",
+      "blurb": "Sukiyaki restaurant in a traditional house.",
+      "lat": 35.67753,
+      "lng": 139.73279,
+      "checkedAt": "2026-12-11",
+      "closed": true
+    },
+    {
+      "slug": "omoide-yokocho",
+      "name": "Omoide Yokocho (Memory Lane)",
+      "category": "FOOD",
+      "area": "Shinjuku",
+      "blurb": "Narrow alleys of tiny yakitori stalls beside Shinjuku Station.",
+      "lat": 35.6927,
+      "lng": 139.69958,
+      "checkedAt": "2026-12-11"
     }
   ],
   "creators": [
@@ -951,6 +1053,14 @@
       "platform": "BLOG",
       "profileUrl": "https://backpackingbella.com",
       "bio": "Destination guides for solo female travellers."
+    },
+    {
+      "handle": "markwiens",
+      "name": "Mark Wiens",
+      "platform": "BLOG",
+      "profileUrl": "https://www.eatingthaifood.com",
+      "youtubeUrl": "https://www.youtube.com/@MarkWiens",
+      "bio": "Food traveller behind Migrationology and Eating Thai Food."
     }
   ],
   "itineraries": [
@@ -1929,6 +2039,132 @@
           "place": "ueno-park",
           "sentiment": "RECOMMENDED",
           "note": "Stroll through the park grounds before heading back to Shibuya."
+        }
+      ]
+    },
+    {
+      "slug": "tokyo-food-guide-markwiens",
+      "title": "Mark Wiens' Tokyo food guide",
+      "summary": "Sushi bowls, soba, tempura, okonomiyaki and yakitori from Mark's Tokyo guide for food lovers. It's a list by topic, so we grouped it by area over three days. Prices are from his visit, so expect a bit more now.",
+      "tier": "BUDGET",
+      "days": 3,
+      "creator": "markwiens",
+      "sourceUrl": "https://migrationology.com/2014/03/tokyo-travel-guide-for-food-lovers/",
+      "items": [
+        {
+          "day": 1,
+          "name": "Nakaya",
+          "category": "FOOD",
+          "place": "nakaya-toyosu",
+          "note": "Big seafood donburi bowls. Mark ate here when it was at Tsukiji; it's now at Toyosu Market.",
+          "price": 11.39,
+          "priceNote": "creator: paid ¥1,800 for a donburi"
+        },
+        {
+          "day": 1,
+          "name": "Tsukiji Outer Market",
+          "category": "FOOD",
+          "place": "tsukiji-outer-market",
+          "note": "Great for street food snacks"
+        },
+        {
+          "day": 1,
+          "name": "Teuchi Soba Narutomi",
+          "category": "FOOD",
+          "place": "narutomi-soba-ginza",
+          "note": "Hand-made soba; tempura is about ¥1,000 extra",
+          "price": 5.32,
+          "priceNote": "creator: ¥840 for soba"
+        },
+        {
+          "day": 1,
+          "name": "Tokyo Station Ramen Street",
+          "category": "FOOD",
+          "place": "ramen-street",
+          "note": "Mark picked the tonkotsu ramen",
+          "price": 6.33,
+          "priceNote": "creator: ¥800-1,200 a bowl"
+        },
+        {
+          "day": 1,
+          "name": "Yakitori Ton Ton",
+          "category": "FOOD",
+          "place": "yakitori-ton-ton",
+          "note": "Skewers and beer under the train tracks",
+          "priceNote": "creator: ¥150-180 a skewer, beer ¥450"
+        },
+        {
+          "day": 2,
+          "name": "Senso-ji food stalls",
+          "category": "FOOD",
+          "place": "senso-ji",
+          "note": "Sweet bread and taiyaki from the stalls around the temple",
+          "price": 1.08,
+          "priceNote": "creator: ¥170 for sweet bread"
+        },
+        {
+          "day": 2,
+          "name": "Sometaro",
+          "category": "FOOD",
+          "place": "sometaro-asakusa",
+          "note": "Cook your own okonomiyaki at the table",
+          "price": 4.43,
+          "priceNote": "creator: about ¥1,400 for two okonomiyaki"
+        },
+        {
+          "day": 2,
+          "name": "Tomoegata Chanko",
+          "category": "FOOD",
+          "place": "tomoegata-chanko",
+          "note": "Chanko stew near the sumo stadium; lunch special with sashimi",
+          "price": 11.96,
+          "priceNote": "creator: ¥1,890 lunch special"
+        },
+        {
+          "day": 2,
+          "name": "Tenmatsu",
+          "category": "FOOD",
+          "place": "tenmatsu-nihonbashi",
+          "note": "Tempura lunch with a sashimi rice bowl",
+          "price": 8.1,
+          "priceNote": "creator: ¥1,280 lunch set"
+        },
+        {
+          "day": 3,
+          "name": "Marion Crepes",
+          "category": "FOOD",
+          "place": "marion-crepes-takeshita",
+          "note": "Sweet crepe on Takeshita Street",
+          "price": 2.85,
+          "priceNote": "creator: ¥450 a crepe"
+        },
+        {
+          "day": 3,
+          "name": "Narisawa",
+          "category": "FOOD",
+          "place": "narisawa",
+          "note": "His splurge pick; lunch is the cheaper way in",
+          "price": 75.95,
+          "priceNote": "creator: lunch ¥12,000, dinner ¥20,000",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 3,
+          "name": "Yoshihashi",
+          "category": "FOOD",
+          "place": "yoshihashi-akasaka",
+          "note": "Sukiyaki lunch; dinner costs far more",
+          "price": 13.29,
+          "priceNote": "creator: ¥2,100 lunch"
+        },
+        {
+          "day": 3,
+          "name": "Omoide Yokocho (Memory Lane)",
+          "category": "FOOD",
+          "place": "omoide-yokocho",
+          "note": "Yakitori stalls by Shinjuku Station, best in the evening",
+          "price": 4.75,
+          "priceNote": "creator: ¥750 for five skewers"
         }
       ]
     }
