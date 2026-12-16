@@ -739,6 +739,108 @@
       "blurb": "No-frills pork galbi barbecue popular with locals, near Yaksu station.",
       "lat": 37.556,
       "lng": 127.01
+    },
+    {
+      "slug": "waffles-noryangjin",
+      "name": "Waffle's",
+      "category": "FOOD",
+      "area": "Noryangjin",
+      "blurb": "Waffle stand by Noryangjin Station.",
+      "lat": 37.51101,
+      "lng": 126.94146,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "gungmin-maekju",
+      "name": "Gungmin Maekju",
+      "category": "FOOD",
+      "area": "Namdaemun",
+      "blurb": "Old-style beer hall (\"National Beer\") near Namdaemun.",
+      "lat": 37.5631,
+      "lng": 126.97757,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "ungteori-hongdae",
+      "name": "Ungteori Saenggogi",
+      "category": "FOOD",
+      "area": "Hongdae",
+      "blurb": "Korean BBQ for fresh pork cuts.",
+      "lat": 37.55452,
+      "lng": 126.92206,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "yeonnamjeong",
+      "name": "Yeonnamjeong",
+      "category": "FOOD",
+      "area": "Yeonnam-dong",
+      "blurb": "Korean BBQ with a cheap buffet.",
+      "lat": 37.56594,
+      "lng": 126.91874,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "daemyeong-kkogi",
+      "name": "Daemyeong Kkogi",
+      "category": "FOOD",
+      "area": "Sinchon",
+      "blurb": "Korean BBQ near Sinchon.",
+      "lat": 37.55878,
+      "lng": 126.93805,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "illu-cafeteria",
+      "name": "Illu Korean buffet",
+      "category": "FOOD",
+      "area": "Songpa",
+      "blurb": "Office-worker hansik buffet (일루한식뷔페).",
+      "lat": 37.48734,
+      "lng": 127.1196,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "yookssam-naengmyeon-myeongdong",
+      "name": "Yookssam Naengmyeon",
+      "category": "FOOD",
+      "area": "Myeongdong",
+      "blurb": "Grilled pork with cold noodles in one combo.",
+      "lat": 37.56255,
+      "lng": 126.98387,
+      "checkedAt": "2026-12-16",
+      "tip": "This Myeongdong branch shows as permanently closed on Google Maps (Dec 2026).",
+      "closed": true
+    },
+    {
+      "slug": "cochon-tonkatsu",
+      "name": "Cochon Tonkatsu",
+      "category": "FOOD",
+      "area": "Sinchon",
+      "blurb": "Pork cutlet shop.",
+      "lat": 37.55788,
+      "lng": 126.93735,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "burgerry-sinchon",
+      "name": "Burgerry",
+      "category": "FOOD",
+      "area": "Sinchon",
+      "blurb": "Burger shop.",
+      "lat": 37.55587,
+      "lng": 126.93634,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "chosun-wharo-gui",
+      "name": "Chosun Wharo Gui",
+      "category": "FOOD",
+      "area": "Hongdae",
+      "blurb": "Charcoal brazier Korean BBQ.",
+      "lat": 37.55507,
+      "lng": 126.92382,
+      "checkedAt": "2026-12-16"
     }
   ],
   "creators": [
@@ -776,6 +878,14 @@
       "platform": "BLOG",
       "profileUrl": "https://www.willflyforfood.net",
       "bio": "Food-focused travel blog by JB and Renée."
+    },
+    {
+      "handle": "strictlydumpling",
+      "name": "Strictly Dumpling",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@StrictlyDumpling",
+      "youtubeUrl": "https://www.youtube.com/@StrictlyDumpling",
+      "bio": "Mike Chen's food channel: cheap eats, buffets and street food around the world."
     }
   ],
   "itineraries": [
@@ -1715,6 +1825,85 @@
           "priceNote": "19,000 KRW per adult",
           "priceSource": "https://namisum-en.imweb.me/163",
           "sentiment": "OPTIONAL"
+        }
+      ]
+    },
+    {
+      "slug": "seoul-cheap-eats-strictlydumpling",
+      "title": "Strictly Dumpling's Seoul cheap eats",
+      "summary": "Mike Chen's cheap eats in Seoul: Korean BBQ and buffets around Hongdae and Sinchon, a beer hall by Namdaemun and a hansik buffet in Songpa. His video is a list, so we grouped it by area over two days and left out stops with no clear address.",
+      "tier": "BUDGET",
+      "days": 2,
+      "creator": "strictlydumpling",
+      "sourceUrl": "https://www.youtube.com/watch?v=CRYd-KJtpV8",
+      "items": [
+        {
+          "day": 1,
+          "name": "Ungteori Saenggogi",
+          "category": "FOOD",
+          "place": "ungteori-hongdae",
+          "note": "Pork BBQ"
+        },
+        {
+          "day": 1,
+          "name": "Chosun Wharo Gui",
+          "category": "FOOD",
+          "place": "chosun-wharo-gui",
+          "note": "Brazier grill BBQ"
+        },
+        {
+          "day": 1,
+          "name": "Yeonnamjeong",
+          "category": "FOOD",
+          "place": "yeonnamjeong",
+          "note": "BBQ buffet"
+        },
+        {
+          "day": 1,
+          "name": "Daemyeong Kkogi",
+          "category": "FOOD",
+          "place": "daemyeong-kkogi",
+          "note": "Korean BBQ"
+        },
+        {
+          "day": 1,
+          "name": "Cochon Tonkatsu",
+          "category": "FOOD",
+          "place": "cochon-tonkatsu",
+          "note": "Katsu"
+        },
+        {
+          "day": 1,
+          "name": "Burgerry",
+          "category": "FOOD",
+          "place": "burgerry-sinchon"
+        },
+        {
+          "day": 2,
+          "name": "Waffle's",
+          "category": "FOOD",
+          "place": "waffles-noryangjin",
+          "note": "Near Noryangjin Station, where he also ate kimbap and pancake hot dogs"
+        },
+        {
+          "day": 2,
+          "name": "Yookssam Naengmyeon",
+          "category": "FOOD",
+          "place": "yookssam-naengmyeon-myeongdong",
+          "note": "Korean BBQ and cold noodle combo"
+        },
+        {
+          "day": 2,
+          "name": "Gungmin Maekju",
+          "category": "FOOD",
+          "place": "gungmin-maekju"
+        },
+        {
+          "day": 2,
+          "name": "Illu Korean buffet",
+          "category": "FOOD",
+          "place": "illu-cafeteria",
+          "note": "Korean buffet"
         }
       ]
     }

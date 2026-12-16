@@ -1016,6 +1016,238 @@
       "lat": 35.6927,
       "lng": 139.69958,
       "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "jimbocho-meat-center",
+      "name": "Jimbocho Meat Center",
+      "category": "FOOD",
+      "area": "Jimbocho",
+      "blurb": "Cheap yakiniku grill in Tokyo's used-book district.",
+      "lat": 35.69723,
+      "lng": 139.75733,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "tarekatsu-honten",
+      "name": "Niigata Katsudon Tarekatsu",
+      "category": "FOOD",
+      "area": "Jimbocho",
+      "blurb": "Niigata-style katsudon: thin cutlets dipped in sweet soy sauce over rice.",
+      "lat": 35.69955,
+      "lng": 139.75571,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "rice-curry-manten",
+      "name": "Rice Curry Manten",
+      "category": "FOOD",
+      "area": "Jimbocho",
+      "blurb": "Old-school Japanese curry counter.",
+      "lat": 35.6983,
+      "lng": 139.75763,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "udon-maruka",
+      "name": "Udon Maruka",
+      "category": "FOOD",
+      "area": "Jimbocho",
+      "blurb": "Sanuki udon shop known for chewy noodles.",
+      "lat": 35.6967,
+      "lng": 139.76012,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "jimbocho-yakisoba-mikasa",
+      "name": "Jimbocho Yakisoba Mikasa",
+      "category": "FOOD",
+      "area": "Jimbocho",
+      "blurb": "Yakisoba shop, fried or soupy.",
+      "lat": 35.69757,
+      "lng": 139.75714,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "age3-ginza",
+      "name": "Age.3 Ginza",
+      "category": "FOOD",
+      "area": "Ginza",
+      "blurb": "Deep-fried stuffed sandwiches.",
+      "lat": 35.67276,
+      "lng": 139.77129,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "chouaniki-shinbashi",
+      "name": "Chuka Izakaya Chouaniki",
+      "category": "FOOD",
+      "area": "Shinbashi",
+      "blurb": "Chinese izakaya with a cheap buffet.",
+      "lat": 35.66481,
+      "lng": 139.75623,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "butadaigaku-shinbashi",
+      "name": "Buta-Daigaku Shinbashi",
+      "category": "FOOD",
+      "area": "Shinbashi",
+      "blurb": "Big pork rice bowls (butadon).",
+      "lat": 35.66633,
+      "lng": 139.75706,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "tsukiji-sushicho",
+      "name": "Tsukiji Sushicho",
+      "category": "FOOD",
+      "area": "Tsukiji",
+      "blurb": "Standing sushi bar by the outer market.",
+      "lat": 35.66783,
+      "lng": 139.77256,
+      "checkedAt": "2026-12-16",
+      "tip": "Shown as temporarily closed on Google Maps in Dec 2026.",
+      "closed": true
+    },
+    {
+      "slug": "kitsuneya-tsukiji",
+      "name": "Kitsuneya",
+      "category": "FOOD",
+      "area": "Tsukiji",
+      "blurb": "Outer-market stall for beef offal stew and gyudon.",
+      "lat": 35.66577,
+      "lng": 139.76995,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "tadokoro-shokuhin",
+      "name": "Tadokoro Shokuhin",
+      "category": "FOOD",
+      "area": "Tsukiji",
+      "blurb": "Seafood shop in the outer market serving cheap pasta.",
+      "lat": 35.66561,
+      "lng": 139.76969,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "katsuo-shokudo",
+      "name": "Katsuo Shokudo",
+      "category": "FOOD",
+      "area": "Shibuya",
+      "blurb": "Breakfast counter built around freshly shaved bonito.",
+      "lat": 35.65411,
+      "lng": 139.7021,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "fuunji-shinjuku",
+      "name": "Fuunji",
+      "category": "FOOD",
+      "area": "Shinjuku",
+      "blurb": "Tsukemen dipping ramen in a rich chicken-and-fish broth; expect a line.",
+      "lat": 35.68683,
+      "lng": 139.69664,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "chinkashisai-shinjuku",
+      "name": "Chinkashisai",
+      "category": "FOOD",
+      "area": "Shinjuku",
+      "blurb": "Sichuan spot for mapo tofu.",
+      "lat": 35.68685,
+      "lng": 139.69638,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "aocho-kinshicho",
+      "name": "Aocho",
+      "category": "FOOD",
+      "area": "Kinshicho",
+      "blurb": "Oden and pot-cooked rice.",
+      "lat": 35.69601,
+      "lng": 139.81287,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "napoleonken-kamata",
+      "name": "Napoleon-ken",
+      "category": "FOOD",
+      "area": "Kamata",
+      "blurb": "Local diner for kamatama chukasoba.",
+      "lat": 35.56126,
+      "lng": 139.72285,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "asakusa-soratsuki",
+      "name": "Asakusa Soratsuki",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Nakamise sweets stall for strawberry rare cheesecake and white bean paste.",
+      "lat": 35.71258,
+      "lng": 139.79668,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "asakusa-menchi",
+      "name": "Asakusa Menchi",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Takeaway shop for fried minced pork cutlets.",
+      "lat": 35.71291,
+      "lng": 139.79606,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "kimuraya-ningyoyaki",
+      "name": "Kimuraya Ningyoyaki",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Old shop for ningyoyaki, little doll-shaped sponge cakes.",
+      "lat": 35.71316,
+      "lng": 139.79666,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "arteria-bakery-asakusa",
+      "name": "Arteria Bakery",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Bakery for strawberry daifuku and melon pan.",
+      "lat": 35.71237,
+      "lng": 139.79666,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "kikuya-asakusa",
+      "name": "Kikuya",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Nakamise stall for dango and seaweed-wrapped mochi.",
+      "lat": 35.71164,
+      "lng": 139.79648,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "terakoya-asakusa",
+      "name": "Terakoya Asakusa Nakamise",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Grilled rice crackers on a stick.",
+      "lat": 35.71161,
+      "lng": 139.79648,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "tokiwado-kaminari-okoshi",
+      "name": "Tokiwado Kaminari Okoshi",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Puffed rice crackers by the Kaminarimon gate.",
+      "lat": 35.71107,
+      "lng": 139.79615,
+      "checkedAt": "2026-12-16"
     }
   ],
   "creators": [
@@ -1061,6 +1293,25 @@
       "profileUrl": "https://www.eatingthaifood.com",
       "youtubeUrl": "https://www.youtube.com/@MarkWiens",
       "bio": "Food traveller behind Migrationology and Eating Thai Food."
+    },
+    {
+      "handle": "strictlydumpling",
+      "name": "Strictly Dumpling",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@StrictlyDumpling",
+      "youtubeUrl": "https://www.youtube.com/@StrictlyDumpling",
+      "bio": "Mike Chen's food channel: cheap eats, buffets and street food around the world."
+    },
+    {
+      "handle": "besteverfoodreviewshow",
+      "name": "Best Ever Food Review Show",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "instagramUrl": "https://www.instagram.com/besteverfoodreviewshow/",
+      "tiktokUrl": "https://www.tiktok.com/@besteverfoodofficial",
+      "facebookUrl": "https://www.facebook.com/BestEverFoodReviewShow/",
+      "youtubeUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "bio": "Sonny Side, an American who has lived in Asia for 10 years, hunting down the most unique food in each country."
     }
   ],
   "itineraries": [
@@ -2165,6 +2416,198 @@
           "note": "Yakitori stalls by Shinjuku Station, best in the evening",
           "price": 4.75,
           "priceNote": "creator: ¥750 for five skewers"
+        }
+      ]
+    },
+    {
+      "slug": "tokyo-cheap-eats-strictlydumpling",
+      "title": "Strictly Dumpling's Tokyo cheap eats",
+      "summary": "Mike Chen's budget eats in Tokyo: yakiniku, katsudon, curry and udon around Jimbocho, Shinbashi's buffets and pork bowls, Tsukiji's outer market, tsukemen and bonito breakfast. His video is a list, so we grouped it by area over two days.",
+      "tier": "BUDGET",
+      "days": 2,
+      "creator": "strictlydumpling",
+      "sourceUrl": "https://www.youtube.com/watch?v=y0-LwK9Ni9U",
+      "items": [
+        {
+          "day": 1,
+          "name": "Jimbocho Meat Center",
+          "category": "FOOD",
+          "place": "jimbocho-meat-center"
+        },
+        {
+          "day": 1,
+          "name": "Niigata Katsudon Tarekatsu",
+          "category": "FOOD",
+          "place": "tarekatsu-honten"
+        },
+        {
+          "day": 1,
+          "name": "Rice Curry Manten",
+          "category": "FOOD",
+          "place": "rice-curry-manten",
+          "note": "Curry and coffee"
+        },
+        {
+          "day": 1,
+          "name": "Udon Maruka",
+          "category": "FOOD",
+          "place": "udon-maruka"
+        },
+        {
+          "day": 1,
+          "name": "Jimbocho Yakisoba Mikasa",
+          "category": "FOOD",
+          "place": "jimbocho-yakisoba-mikasa"
+        },
+        {
+          "day": 1,
+          "name": "Age.3 Ginza",
+          "category": "FOOD",
+          "place": "age3-ginza",
+          "note": "Fried sandwich"
+        },
+        {
+          "day": 1,
+          "name": "Chuka Izakaya Chouaniki",
+          "category": "FOOD",
+          "place": "chouaniki-shinbashi",
+          "note": "Chinese buffet"
+        },
+        {
+          "day": 1,
+          "name": "Buta-Daigaku Shinbashi",
+          "category": "FOOD",
+          "place": "butadaigaku-shinbashi"
+        },
+        {
+          "day": 2,
+          "name": "Katsuo Shokudo",
+          "category": "FOOD",
+          "place": "katsuo-shokudo",
+          "note": "Bonito breakfast"
+        },
+        {
+          "day": 2,
+          "name": "Tsukiji Sushicho",
+          "category": "FOOD",
+          "place": "tsukiji-sushicho",
+          "note": "Standing sushi"
+        },
+        {
+          "day": 2,
+          "name": "Kitsuneya",
+          "category": "FOOD",
+          "place": "kitsuneya-tsukiji",
+          "note": "Gyudon"
+        },
+        {
+          "day": 2,
+          "name": "Tadokoro Shokuhin",
+          "category": "FOOD",
+          "place": "tadokoro-shokuhin",
+          "note": "Pasta"
+        },
+        {
+          "day": 2,
+          "name": "Fuunji",
+          "category": "FOOD",
+          "place": "fuunji-shinjuku",
+          "note": "Ramen"
+        },
+        {
+          "day": 2,
+          "name": "Chinkashisai",
+          "category": "FOOD",
+          "place": "chinkashisai-shinjuku",
+          "note": "Mapo tofu"
+        },
+        {
+          "day": 2,
+          "name": "Aocho",
+          "category": "FOOD",
+          "place": "aocho-kinshicho",
+          "note": "Oden"
+        },
+        {
+          "day": 2,
+          "name": "Napoleon-ken",
+          "category": "FOOD",
+          "place": "napoleonken-kamata",
+          "note": "Kamatama chukasoba, a ride south in Kamata"
+        }
+      ]
+    },
+    {
+      "slug": "tokyo-asakusa-street-food-befrs",
+      "title": "Best Ever Food Review Show's Asakusa street food",
+      "summary": "Sonny's $100 street food challenge along Nakamise and the lanes around Senso-ji: cheesecake, menchi katsu, doll cakes, strawberry mochi, dango and rice crackers. An easy half day of snacking. Prices are from his 2018 video.",
+      "tier": "BUDGET",
+      "days": 1,
+      "creator": "besteverfoodreviewshow",
+      "sourceUrl": "https://www.youtube.com/watch?v=An6cuIMTgxo",
+      "items": [
+        {
+          "day": 1,
+          "name": "Asakusa Soratsuki",
+          "category": "FOOD",
+          "place": "asakusa-soratsuki",
+          "note": "Strawberry rare cheesecake and shiroan",
+          "price": 6.79,
+          "priceNote": "creator: ¥750 for both"
+        },
+        {
+          "day": 1,
+          "name": "Asakusa Menchi",
+          "category": "FOOD",
+          "place": "asakusa-menchi",
+          "note": "Fried minced pork cutlet",
+          "price": 2.27,
+          "priceNote": "creator: ¥250 each"
+        },
+        {
+          "day": 1,
+          "name": "Kimuraya Ningyoyaki",
+          "category": "FOOD",
+          "place": "kimuraya-ningyoyaki",
+          "note": "Doll cakes",
+          "price": 5.44,
+          "priceNote": "creator: ¥600 for 8"
+        },
+        {
+          "day": 1,
+          "name": "Arteria Bakery",
+          "category": "FOOD",
+          "place": "arteria-bakery-asakusa",
+          "note": "Strawberry daifuku and melon pan",
+          "price": 9.97,
+          "priceNote": "creator: ¥900 for 3 daifuku + ¥200 melon pan"
+        },
+        {
+          "day": 1,
+          "name": "Kikuya",
+          "category": "FOOD",
+          "place": "kikuya-asakusa",
+          "note": "Mitarashi dango and isobe mochi",
+          "price": 2.9,
+          "priceNote": "creator: ¥120 + ¥200"
+        },
+        {
+          "day": 1,
+          "name": "Terakoya Asakusa Nakamise",
+          "category": "FOOD",
+          "place": "terakoya-asakusa",
+          "note": "Soft roasted rice crackers",
+          "price": 4.53,
+          "priceNote": "creator: ¥500 for 5"
+        },
+        {
+          "day": 1,
+          "name": "Tokiwado Kaminari Okoshi",
+          "category": "FOOD",
+          "place": "tokiwado-kaminari-okoshi",
+          "note": "Kaminari okoshi sweet rice cracker",
+          "price": 2.72,
+          "priceNote": "creator: ¥300"
         }
       ]
     }

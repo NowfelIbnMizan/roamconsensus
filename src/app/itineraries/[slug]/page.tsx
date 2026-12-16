@@ -3,6 +3,7 @@ import { PageGuide } from "@/components/page-guide";
 import { StopDetails } from "@/components/stop-details";
 import { YouTubeEmbed } from "@/components/youtube-embed";
 import { youtubeId, youtubeStart } from "@/lib/youtube";
+import { getEmbed } from "@/lib/oembed";
 import { UpdatedOn } from "@/components/updated-on";
 import Link from "next/link";
 import { Fragment } from "react";
@@ -272,6 +273,8 @@ export default async function ItineraryPage({
     .flatMap(({ items }) => items)
     .filter((i) => i.photoUrl && i.sentiment !== "AVOID").length;
   const video = youtubeId(it.sourceUrl);
+  // The video's own title and channel, shown on the player like YouTube does (oEmbed, cached for 30 days).
+  const videoInfo = video ? await getEmbed(it.sourceUrl) : null;
 
   // Places the creator says to skip, and closed ones, stay listed but out of the route bundle (and its total).
   const skipped = new Set(
@@ -544,10 +547,11 @@ export default async function ItineraryPage({
             )}
           />
           {video && (
-            <div className="mt-5 max-w-2xl">
+            <div className={photoCount >= 2 ? "mt-5" : "mt-6 xl:mt-0"}>
               <YouTubeEmbed
                 id={video}
-                title={`${it.title} by ${it.creator.name}`}
+                title={videoInfo?.title ?? `${it.title} by ${it.creator.name}`}
+                channel={videoInfo?.authorName ?? it.creator.name}
                 start={youtubeStart(it.sourceUrl)}
               />
             </div>

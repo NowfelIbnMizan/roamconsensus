@@ -678,6 +678,78 @@
       "area": "Hoan Kiem",
       "lat": 21.0312,
       "lng": 105.8528
+    },
+    {
+      "slug": "tuyet-bun-cha-34",
+      "name": "Tuyet Bun Cha 34",
+      "category": "FOOD",
+      "area": "Ba Dinh",
+      "blurb": "Bib Gourmand bun cha: rice noodles with grilled pork.",
+      "lat": 21.04135,
+      "lng": 105.84728,
+      "checkedAt": "2026-12-16",
+      "tip": "Open 8:30am to 5:30pm."
+    },
+    {
+      "slug": "mien-luon-dong-thinh",
+      "name": "Mien Luon Dong Thinh",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Bib Gourmand eel glass noodles, dry-mixed or in soup.",
+      "lat": 21.03186,
+      "lng": 105.84687,
+      "checkedAt": "2026-12-16",
+      "tip": "Open 6:30am to 10pm."
+    },
+    {
+      "slug": "banh-tom-co-am",
+      "name": "Banh Tom Co Am",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Sweet potato and shrimp fritters.",
+      "lat": 21.03704,
+      "lng": 105.84999,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "chao-suon-ba-loi",
+      "name": "Chao Suon Ba Loi Cong",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Pork rib congee in the Old Quarter.",
+      "lat": 21.03283,
+      "lng": 105.847,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "loading-t-cafe",
+      "name": "Loading T Cafe",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Old Quarter cafe for egg coffee.",
+      "lat": 21.03052,
+      "lng": 105.8485,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "banh-cuon-thanh-van",
+      "name": "Banh Cuon Gia Truyen Thanh Van",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Family-run steamed rice roll shop.",
+      "lat": 21.03615,
+      "lng": 105.847,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "ga-tan-mai-huong",
+      "name": "Ga Tan Mai Huong",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Herbal stewed chicken soup (ga tan).",
+      "lat": 21.03909,
+      "lng": 105.84707,
+      "checkedAt": "2026-12-16"
     }
   ],
   "creators": [
@@ -709,6 +781,25 @@
       "profileUrl": "https://www.onedayinacity.com",
       "websiteUrl": "https://www.onedayinacity.com",
       "bio": "Travel blog by Gina and Yen with one-day city guides."
+    },
+    {
+      "handle": "besteverfoodreviewshow",
+      "name": "Best Ever Food Review Show",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "instagramUrl": "https://www.instagram.com/besteverfoodreviewshow/",
+      "tiktokUrl": "https://www.tiktok.com/@besteverfoodofficial",
+      "facebookUrl": "https://www.facebook.com/BestEverFoodReviewShow/",
+      "youtubeUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "bio": "Sonny Side, an American who has lived in Asia for 10 years, hunting down the most unique food in each country."
+    },
+    {
+      "handle": "lukemartin",
+      "name": "Luke Martin",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@LukeMartin",
+      "youtubeUrl": "https://www.youtube.com/@LukeMartin",
+      "bio": "Food lover and world traveller making videos about local, authentic food, especially street food across Asia."
     }
   ],
   "itineraries": [
@@ -1464,6 +1555,115 @@
           "category": "FOOD",
           "place": "cafe-giang",
           "note": "Always busy, so expect a short queue."
+        }
+      ]
+    },
+    {
+      "slug": "hanoi-michelin-street-food-befrs",
+      "title": "Best Ever Food Review Show's Hanoi Michelin street food",
+      "summary": "Sonny eats his way through Hanoi's Michelin-listed spots, from $1 steamed rice rolls and Bib Gourmand bun cha and eel noodles to cha ca and the one-star Tam Vi. Prices are what he paid in 2026.",
+      "tier": "BUDGET",
+      "days": 1,
+      "creator": "besteverfoodreviewshow",
+      "sourceUrl": "https://www.youtube.com/watch?v=6c9DZ7KKH3w",
+      "items": [
+        {
+          "day": 1,
+          "name": "Banh Cuon Ba Xuan",
+          "category": "FOOD",
+          "place": "banh-cuon-ba-xuan",
+          "note": "Michelin Selected. Steamed rice rolls with minced pork and wood ear mushroom; add an egg for ₫20,000",
+          "price": 1.3,
+          "priceNote": "creator: ₫35,000 for banh cuon"
+        },
+        {
+          "day": 1,
+          "name": "Tuyet Bun Cha 34",
+          "category": "FOOD",
+          "place": "tuyet-bun-cha-34",
+          "note": "Bib Gourmand. Rice vermicelli with grilled pork",
+          "price": 2.1,
+          "priceNote": "creator: ₫55,000 for bun cha"
+        },
+        {
+          "day": 1,
+          "name": "Mien Luon Dong Thinh",
+          "category": "FOOD",
+          "place": "mien-luon-dong-thinh",
+          "note": "Bib Gourmand. Get the dry mixed eel glass noodles; the soup is ₫50,000",
+          "price": 2.3,
+          "priceNote": "creator: ₫60,000 for dry eel noodles"
+        },
+        {
+          "day": 1,
+          "name": "Cha Ca Thang Long",
+          "category": "FOOD",
+          "place": "cha-ca-thang-long",
+          "note": "Bib Gourmand. Turmeric fish fried at the table with dill",
+          "price": 6.7,
+          "priceNote": "creator: ₫176,000 for the cha ca set"
+        },
+        {
+          "day": 1,
+          "name": "Bun Cha Huong Lien",
+          "category": "FOOD",
+          "place": "bun-cha-huong-lien",
+          "note": "Michelin Selected. The \"Bun cha Obama\" set; in his video notes, not filmed"
+        },
+        {
+          "day": 1,
+          "name": "Tam Vi",
+          "category": "FOOD",
+          "place": "tam-vi",
+          "note": "One Michelin star. Snail ham, clay-pot fish and snail stew with green banana; open 11am to 2:30pm and 5pm to 10pm",
+          "price": 11.0,
+          "priceNote": "creator: ₫295,000 for cha oc (snail ham)"
+        }
+      ]
+    },
+    {
+      "slug": "hanoi-street-food-lukemartin",
+      "title": "Luke Martin's 24 hours of Hanoi street food",
+      "summary": "Luke's day of lesser-known Hanoi street food, all in the Old Quarter: shrimp and sweet potato fritters, rib congee, egg coffee, steamed rice rolls and herbal stewed chicken.",
+      "tier": "BUDGET",
+      "days": 1,
+      "creator": "lukemartin",
+      "sourceUrl": "https://www.youtube.com/watch?v=YftnpC0iuhU",
+      "items": [
+        {
+          "day": 1,
+          "name": "Banh Tom Co Am",
+          "category": "FOOD",
+          "place": "banh-tom-co-am",
+          "note": "Sweet potato fritters with shrimp"
+        },
+        {
+          "day": 1,
+          "name": "Chao Suon Ba Loi Cong",
+          "category": "FOOD",
+          "place": "chao-suon-ba-loi",
+          "note": "Congee"
+        },
+        {
+          "day": 1,
+          "name": "Loading T Cafe",
+          "category": "FOOD",
+          "place": "loading-t-cafe",
+          "note": "Egg coffee"
+        },
+        {
+          "day": 1,
+          "name": "Banh Cuon Gia Truyen Thanh Van",
+          "category": "FOOD",
+          "place": "banh-cuon-thanh-van",
+          "note": "Banh cuon"
+        },
+        {
+          "day": 1,
+          "name": "Ga Tan Mai Huong",
+          "category": "FOOD",
+          "place": "ga-tan-mai-huong",
+          "note": "His \"special chicken\": herbal stewed chicken"
         }
       ]
     }

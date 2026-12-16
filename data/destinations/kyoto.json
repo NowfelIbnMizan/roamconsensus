@@ -738,6 +738,26 @@
       "lng": 135.7255,
       "website": "https://www.aman.com/resorts/aman-kyoto",
       "checkedAt": "2026-10-25"
+    },
+    {
+      "slug": "zarame-arashiyama",
+      "name": "Zarame",
+      "category": "FOOD",
+      "area": "Arashiyama",
+      "blurb": "Gourmet cotton candy shop.",
+      "lat": 35.01673,
+      "lng": 135.68098,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "yudofu-sagano",
+      "name": "Yudofu Sagano",
+      "category": "FOOD",
+      "area": "Arashiyama",
+      "blurb": "Tofu hot pot restaurant with a traditional garden.",
+      "lat": 35.01444,
+      "lng": 135.67447,
+      "checkedAt": "2026-12-16"
     }
   ],
   "creators": [
@@ -768,6 +788,14 @@
       "platform": "BLOG",
       "profileUrl": "https://www.foratravel.com",
       "bio": "Travel advisor guides. Tokyo guide by Liza Goncharov."
+    },
+    {
+      "handle": "strictlydumpling",
+      "name": "Strictly Dumpling",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@StrictlyDumpling",
+      "youtubeUrl": "https://www.youtube.com/@StrictlyDumpling",
+      "bio": "Mike Chen's food channel: cheap eats, buffets and street food around the world."
     }
   ],
   "itineraries": [
@@ -1638,6 +1666,38 @@
           "price": 31.65,
           "priceNote": "kimono + tea ceremony, from JPY 5,000",
           "priceSource": "https://mai-ko.com/culture/tea-ceremony/"
+        }
+      ]
+    },
+    {
+      "slug": "kyoto-arashiyama-food-strictlydumpling",
+      "title": "Strictly Dumpling's Arashiyama street food and tofu",
+      "summary": "Mike Chen's first full day in Kyoto: snacking down Arashiyama's main street, gourmet cotton candy, then a tofu hot pot lunch with a garden view, near the bamboo grove.",
+      "tier": "MIDRANGE",
+      "days": 1,
+      "creator": "strictlydumpling",
+      "sourceUrl": "https://www.youtube.com/watch?v=jWVaKWWmS8c",
+      "items": [
+        {
+          "day": 1,
+          "name": "Arashiyama Bamboo Grove",
+          "category": "EXPERIENCE",
+          "place": "arashiyama-bamboo-grove",
+          "note": "Snack along Arashiyama's main street on the way"
+        },
+        {
+          "day": 1,
+          "name": "Zarame",
+          "category": "FOOD",
+          "place": "zarame-arashiyama",
+          "note": "Cotton candy"
+        },
+        {
+          "day": 1,
+          "name": "Yudofu Sagano",
+          "category": "FOOD",
+          "place": "yudofu-sagano",
+          "note": "Tofu hot pot"
         }
       ]
     }

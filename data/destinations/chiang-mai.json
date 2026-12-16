@@ -604,6 +604,36 @@
       "blurb": "Spicy curry-and-rice shop.",
       "lat": 18.8018,
       "lng": 98.9563
+    },
+    {
+      "slug": "khao-soi-maesai",
+      "name": "Khao Soi Maesai",
+      "category": "FOOD",
+      "area": "Old City north",
+      "blurb": "Local khao soi shop, also does pork satay.",
+      "lat": 18.7996,
+      "lng": 98.97521,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "kaiyang-wichianburi",
+      "name": "Kaiyang Wichianburi",
+      "category": "FOOD",
+      "area": "Nimman",
+      "blurb": "Grilled chicken and som tam shop.",
+      "lat": 18.79679,
+      "lng": 98.97029,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "koay-chup-fahthanee",
+      "name": "Koay Chup FahThaNee",
+      "category": "FOOD",
+      "area": "Nimman",
+      "blurb": "Rolled rice noodle soup (kuay jab).",
+      "lat": 18.79809,
+      "lng": 98.97105,
+      "checkedAt": "2026-12-16"
     }
   ],
   "creators": [
@@ -643,6 +673,17 @@
       "profileUrl": "https://www.thepoortraveler.net",
       "websiteUrl": "https://www.thepoortraveler.net",
       "bio": "Budget travel blog by Yosh Dimen and Vins Ayala, with sample itineraries and cost estimates."
+    },
+    {
+      "handle": "besteverfoodreviewshow",
+      "name": "Best Ever Food Review Show",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "instagramUrl": "https://www.instagram.com/besteverfoodreviewshow/",
+      "tiktokUrl": "https://www.tiktok.com/@besteverfoodofficial",
+      "facebookUrl": "https://www.facebook.com/BestEverFoodReviewShow/",
+      "youtubeUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "bio": "Sonny Side, an American who has lived in Asia for 10 years, hunting down the most unique food in each country."
     }
   ],
   "itineraries": [
@@ -1246,6 +1287,44 @@
           "category": "TRANSIT",
           "price": 4.46,
           "priceNote": "฿150 in 2018 (creator)"
+        }
+      ]
+    },
+    {
+      "slug": "chiang-mai-thai-food-befrs",
+      "title": "Best Ever Food Review Show's Chiang Mai food",
+      "summary": "Sonny's pick of what to eat in Chiang Mai: khao soi and satay, grilled chicken with crab som tam and sticky rice, then rolled noodle soup. Three cheap local shops near Nimman. Prices are from his 2018 video.",
+      "tier": "BUDGET",
+      "days": 1,
+      "creator": "besteverfoodreviewshow",
+      "sourceUrl": "https://www.youtube.com/watch?v=rVUw-ZnYe18",
+      "items": [
+        {
+          "day": 1,
+          "name": "Khao Soi Maesai",
+          "category": "FOOD",
+          "place": "khao-soi-maesai",
+          "note": "Khao soi gai and pork satay",
+          "price": 3.72,
+          "priceNote": "creator: ฿125 for both"
+        },
+        {
+          "day": 1,
+          "name": "Kaiyang Wichianburi",
+          "category": "FOOD",
+          "place": "kaiyang-wichianburi",
+          "note": "Grilled chicken, intestines, gizzards, som tam pu plara and sticky rice",
+          "price": 6.84,
+          "priceNote": "creator: ฿230 for the lot"
+        },
+        {
+          "day": 1,
+          "name": "Koay Chup FahThaNee",
+          "category": "FOOD",
+          "place": "koay-chup-fahthanee",
+          "note": "Kuay jab rolled noodle soup",
+          "price": 1.49,
+          "priceNote": "creator: ฿50"
         }
       ]
     }
