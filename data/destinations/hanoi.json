@@ -678,6 +678,28 @@
       "area": "Hoan Kiem",
       "lat": 21.0312,
       "lng": 105.8528
+    },
+    {
+      "slug": "tuyet-bun-cha-34",
+      "name": "Tuyet Bun Cha 34",
+      "category": "FOOD",
+      "area": "Ba Dinh",
+      "blurb": "Bib Gourmand bun cha: rice noodles with grilled pork.",
+      "lat": 21.04135,
+      "lng": 105.84728,
+      "checkedAt": "2026-12-16",
+      "tip": "Open 8:30am to 5:30pm."
+    },
+    {
+      "slug": "mien-luon-dong-thinh",
+      "name": "Mien Luon Dong Thinh",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Bib Gourmand eel glass noodles, dry-mixed or in soup.",
+      "lat": 21.03186,
+      "lng": 105.84687,
+      "checkedAt": "2026-12-16",
+      "tip": "Open 6:30am to 10pm."
     }
   ],
   "creators": [
@@ -709,6 +731,17 @@
       "profileUrl": "https://www.onedayinacity.com",
       "websiteUrl": "https://www.onedayinacity.com",
       "bio": "Travel blog by Gina and Yen with one-day city guides."
+    },
+    {
+      "handle": "besteverfoodreviewshow",
+      "name": "Best Ever Food Review Show",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "instagramUrl": "https://www.instagram.com/besteverfoodreviewshow/",
+      "tiktokUrl": "https://www.tiktok.com/@besteverfoodofficial",
+      "facebookUrl": "https://www.facebook.com/BestEverFoodReviewShow/",
+      "youtubeUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "bio": "Sonny Side, an American who has lived in Asia for 10 years, hunting down the most unique food in each country."
     }
   ],
   "itineraries": [
@@ -1464,6 +1497,69 @@
           "category": "FOOD",
           "place": "cafe-giang",
           "note": "Always busy, so expect a short queue."
+        }
+      ]
+    },
+    {
+      "slug": "hanoi-michelin-street-food-befrs",
+      "title": "Best Ever Food Review Show's Hanoi Michelin street food",
+      "summary": "Sonny eats his way through Hanoi's Michelin-listed spots, from $1 steamed rice rolls and Bib Gourmand bun cha and eel noodles to cha ca and the one-star Tam Vi. Prices are what he paid in 2026.",
+      "tier": "BUDGET",
+      "days": 1,
+      "creator": "besteverfoodreviewshow",
+      "sourceUrl": "https://www.youtube.com/watch?v=6c9DZ7KKH3w",
+      "items": [
+        {
+          "day": 1,
+          "name": "Banh Cuon Ba Xuan",
+          "category": "FOOD",
+          "place": "banh-cuon-ba-xuan",
+          "note": "Michelin Selected. Steamed rice rolls with minced pork and wood ear mushroom; add an egg for ₫20,000",
+          "price": 1.3,
+          "priceNote": "creator: ₫35,000 for banh cuon"
+        },
+        {
+          "day": 1,
+          "name": "Tuyet Bun Cha 34",
+          "category": "FOOD",
+          "place": "tuyet-bun-cha-34",
+          "note": "Bib Gourmand. Rice vermicelli with grilled pork",
+          "price": 2.1,
+          "priceNote": "creator: ₫55,000 for bun cha"
+        },
+        {
+          "day": 1,
+          "name": "Mien Luon Dong Thinh",
+          "category": "FOOD",
+          "place": "mien-luon-dong-thinh",
+          "note": "Bib Gourmand. Get the dry mixed eel glass noodles; the soup is ₫50,000",
+          "price": 2.3,
+          "priceNote": "creator: ₫60,000 for dry eel noodles"
+        },
+        {
+          "day": 1,
+          "name": "Cha Ca Thang Long",
+          "category": "FOOD",
+          "place": "cha-ca-thang-long",
+          "note": "Bib Gourmand. Turmeric fish fried at the table with dill",
+          "price": 6.7,
+          "priceNote": "creator: ₫176,000 for the cha ca set"
+        },
+        {
+          "day": 1,
+          "name": "Bun Cha Huong Lien",
+          "category": "FOOD",
+          "place": "bun-cha-huong-lien",
+          "note": "Michelin Selected. The \"Bun cha Obama\" set; in his video notes, not filmed"
+        },
+        {
+          "day": 1,
+          "name": "Tam Vi",
+          "category": "FOOD",
+          "place": "tam-vi",
+          "note": "One Michelin star. Snail ham, clay-pot fish and snail stew with green banana; open 11am to 2:30pm and 5pm to 10pm",
+          "price": 11.0,
+          "priceNote": "creator: ₫295,000 for cha oc (snail ham)"
         }
       ]
     }
