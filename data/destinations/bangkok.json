@@ -857,6 +857,26 @@
       "lat": 13.8468,
       "lng": 100.63843,
       "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "wang-lang-market",
+      "name": "Wang Lang Market",
+      "category": "FOOD",
+      "area": "Bangkok Noi",
+      "blurb": "Riverside street market by Siriraj Hospital, cheap snacks and lunch boxes.",
+      "lat": 13.75609,
+      "lng": 100.48629,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "bang-son-market",
+      "name": "Bang Son Market",
+      "category": "FOOD",
+      "area": "Bang Sue",
+      "blurb": "Local market in north Bangkok.",
+      "lat": 13.82171,
+      "lng": 100.53255,
+      "checkedAt": "2026-12-16"
     }
   ],
   "creators": [
@@ -905,6 +925,17 @@
       "youtubeUrl": "https://www.youtube.com/@thefoodranger",
       "websiteUrl": "https://www.thefoodranger.com",
       "bio": "Trevor James, a Canadian food vlogger who travels with his wife Ting for street food."
+    },
+    {
+      "handle": "besteverfoodreviewshow",
+      "name": "Best Ever Food Review Show",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "instagramUrl": "https://www.instagram.com/besteverfoodreviewshow/",
+      "tiktokUrl": "https://www.tiktok.com/@besteverfoodofficial",
+      "facebookUrl": "https://www.facebook.com/BestEverFoodReviewShow/",
+      "youtubeUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "bio": "Sonny Side, an American who has lived in Asia for 10 years, hunting down the most unique food in each country."
     }
   ],
   "itineraries": [
@@ -1776,6 +1807,35 @@
           "category": "FOOD",
           "place": "liab-duan-market",
           "note": "Fried insects, pad thai, mussel omelette and a seafood dinner"
+        }
+      ]
+    },
+    {
+      "slug": "bangkok-markets-under-1-befrs",
+      "title": "Best Ever Food Review Show's Bangkok foods under $1",
+      "summary": "Sonny eats 13 street foods for under $1 each at two local markets: pancake rolls, fish ball noodles and coconut bananas at Wang Lang, then pork nose, bamboo soup and fried mushrooms at Bang Son. Prices are from his 2025 video.",
+      "tier": "BUDGET",
+      "days": 1,
+      "creator": "besteverfoodreviewshow",
+      "sourceUrl": "https://www.youtube.com/watch?v=g0VYHC1xQBc",
+      "items": [
+        {
+          "day": 1,
+          "name": "Wang Lang Market",
+          "category": "FOOD",
+          "place": "wang-lang-market",
+          "note": "Thai pancake roll, fish ball noodles, pork bracelet, shrimp fritter, wieners, wonton skewer, coconut bananas",
+          "price": 5.37,
+          "priceNote": "creator: ฿175 for 7 snacks"
+        },
+        {
+          "day": 1,
+          "name": "Bang Son Market",
+          "category": "FOOD",
+          "place": "bang-son-market",
+          "note": "Pork nose, bamboo soup, roti, fried needle mushrooms, fried pork intestine",
+          "price": 3.06,
+          "priceNote": "creator: ฿100 for 5 snacks"
         }
       ]
     }

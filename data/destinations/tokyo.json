@@ -1178,6 +1178,76 @@
       "lat": 35.56126,
       "lng": 139.72285,
       "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "asakusa-soratsuki",
+      "name": "Asakusa Soratsuki",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Nakamise sweets stall for strawberry rare cheesecake and white bean paste.",
+      "lat": 35.71258,
+      "lng": 139.79668,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "asakusa-menchi",
+      "name": "Asakusa Menchi",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Takeaway shop for fried minced pork cutlets.",
+      "lat": 35.71291,
+      "lng": 139.79606,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "kimuraya-ningyoyaki",
+      "name": "Kimuraya Ningyoyaki",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Old shop for ningyoyaki, little doll-shaped sponge cakes.",
+      "lat": 35.71316,
+      "lng": 139.79666,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "arteria-bakery-asakusa",
+      "name": "Arteria Bakery",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Bakery for strawberry daifuku and melon pan.",
+      "lat": 35.71237,
+      "lng": 139.79666,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "kikuya-asakusa",
+      "name": "Kikuya",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Nakamise stall for dango and seaweed-wrapped mochi.",
+      "lat": 35.71164,
+      "lng": 139.79648,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "terakoya-asakusa",
+      "name": "Terakoya Asakusa Nakamise",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Grilled rice crackers on a stick.",
+      "lat": 35.71161,
+      "lng": 139.79648,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "tokiwado-kaminari-okoshi",
+      "name": "Tokiwado Kaminari Okoshi",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Puffed rice crackers by the Kaminarimon gate.",
+      "lat": 35.71107,
+      "lng": 139.79615,
+      "checkedAt": "2026-12-16"
     }
   ],
   "creators": [
@@ -1231,6 +1301,17 @@
       "profileUrl": "https://www.youtube.com/@StrictlyDumpling",
       "youtubeUrl": "https://www.youtube.com/@StrictlyDumpling",
       "bio": "Mike Chen's food channel: cheap eats, buffets and street food around the world."
+    },
+    {
+      "handle": "besteverfoodreviewshow",
+      "name": "Best Ever Food Review Show",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "instagramUrl": "https://www.instagram.com/besteverfoodreviewshow/",
+      "tiktokUrl": "https://www.tiktok.com/@besteverfoodofficial",
+      "facebookUrl": "https://www.facebook.com/BestEverFoodReviewShow/",
+      "youtubeUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
+      "bio": "Sonny Side, an American who has lived in Asia for 10 years, hunting down the most unique food in each country."
     }
   ],
   "itineraries": [
@@ -2453,6 +2534,80 @@
           "category": "FOOD",
           "place": "napoleonken-kamata",
           "note": "Kamatama chukasoba, a ride south in Kamata"
+        }
+      ]
+    },
+    {
+      "slug": "tokyo-asakusa-street-food-befrs",
+      "title": "Best Ever Food Review Show's Asakusa street food",
+      "summary": "Sonny's $100 street food challenge along Nakamise and the lanes around Senso-ji: cheesecake, menchi katsu, doll cakes, strawberry mochi, dango and rice crackers. An easy half day of snacking. Prices are from his 2018 video.",
+      "tier": "BUDGET",
+      "days": 1,
+      "creator": "besteverfoodreviewshow",
+      "sourceUrl": "https://www.youtube.com/watch?v=An6cuIMTgxo",
+      "items": [
+        {
+          "day": 1,
+          "name": "Asakusa Soratsuki",
+          "category": "FOOD",
+          "place": "asakusa-soratsuki",
+          "note": "Strawberry rare cheesecake and shiroan",
+          "price": 6.79,
+          "priceNote": "creator: ¥750 for both"
+        },
+        {
+          "day": 1,
+          "name": "Asakusa Menchi",
+          "category": "FOOD",
+          "place": "asakusa-menchi",
+          "note": "Fried minced pork cutlet",
+          "price": 2.27,
+          "priceNote": "creator: ¥250 each"
+        },
+        {
+          "day": 1,
+          "name": "Kimuraya Ningyoyaki",
+          "category": "FOOD",
+          "place": "kimuraya-ningyoyaki",
+          "note": "Doll cakes",
+          "price": 5.44,
+          "priceNote": "creator: ¥600 for 8"
+        },
+        {
+          "day": 1,
+          "name": "Arteria Bakery",
+          "category": "FOOD",
+          "place": "arteria-bakery-asakusa",
+          "note": "Strawberry daifuku and melon pan",
+          "price": 9.97,
+          "priceNote": "creator: ¥900 for 3 daifuku + ¥200 melon pan"
+        },
+        {
+          "day": 1,
+          "name": "Kikuya",
+          "category": "FOOD",
+          "place": "kikuya-asakusa",
+          "note": "Mitarashi dango and isobe mochi",
+          "price": 2.9,
+          "priceNote": "creator: ¥120 + ¥200"
+        },
+        {
+          "day": 1,
+          "name": "Terakoya Asakusa Nakamise",
+          "category": "FOOD",
+          "place": "terakoya-asakusa",
+          "note": "Soft roasted rice crackers",
+          "price": 4.53,
+          "priceNote": "creator: ¥500 for 5"
+        },
+        {
+          "day": 1,
+          "name": "Tokiwado Kaminari Okoshi",
+          "category": "FOOD",
+          "place": "tokiwado-kaminari-okoshi",
+          "note": "Kaminari okoshi sweet rice cracker",
+          "price": 2.72,
+          "priceNote": "creator: ¥300"
         }
       ]
     }
