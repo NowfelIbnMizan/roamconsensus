@@ -3,6 +3,7 @@ import { BadgeCheck, ExternalLink, Heart, Info } from "lucide-react";
 import { CreatorSocials } from "@/components/creator";
 import type { CreatorLinks } from "@/lib/creator-links";
 import { mailto } from "@/lib/contact";
+import { youtubeId } from "@/lib/youtube";
 
 type Creator = {
   handle: string;
@@ -63,6 +64,8 @@ export function SupportCreator({
   className?: string;
 }) {
   const home = sourceUrl ?? creator.websiteUrl ?? creator.profileUrl;
+  // A route taken from a video gets "watch" wording; a blog or post keeps "read".
+  const isVideo = !!youtubeId(sourceUrl);
   return (
     <aside
       aria-label={`Support ${creator.name}`}
@@ -73,10 +76,14 @@ export function SupportCreator({
         Support {creator.name}
       </p>
       <p className="mt-2 text-sm">
-        {sourceUrl
-          ? `This is a summary. ${creator.name}'s own guide has the stories, photos and tips.`
-          : `${creator.name} did the travelling and wrote these trips up.`}{" "}
-        Read, follow and share: it keeps their guides free.
+        {isVideo
+          ? `This is a summary. ${creator.name}'s own video shows every stop, with the stories and tips.`
+          : sourceUrl
+            ? `This is a summary. ${creator.name}'s own guide has the stories, photos and tips.`
+            : `${creator.name} did the travelling and wrote these trips up.`}{" "}
+        {isVideo
+          ? "Watch, follow and share: it keeps their videos coming."
+          : "Read, follow and share: it keeps their guides free."}
       </p>
       <div className="mt-3 flex flex-wrap items-center gap-2">
         {home && (
@@ -86,7 +93,7 @@ export function SupportCreator({
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-full bg-accent px-4 py-1.5 text-sm font-medium text-background"
           >
-            {sourceUrl ? "Read the original" : `Visit ${creator.name}`}{" "}
+            {isVideo ? "Watch the original video" : sourceUrl ? "Read the original" : `Visit ${creator.name}`}{" "}
             <ExternalLink className="size-3.5" aria-hidden />
           </a>
         )}
