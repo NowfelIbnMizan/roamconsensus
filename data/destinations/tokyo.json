@@ -1248,6 +1248,46 @@
       "lat": 35.71107,
       "lng": 139.79615,
       "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "sushi-bar-nigirite",
+      "name": "Sushi Bar Nigirite",
+      "category": "FOOD",
+      "area": "Shibuya",
+      "blurb": "Casual sushi bar.",
+      "lat": 35.69474,
+      "lng": 139.69832,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "ramen-tatsunoya",
+      "name": "Ramen Tatsunoya",
+      "category": "FOOD",
+      "area": "Shinjuku",
+      "blurb": "Rich tonkotsu ramen shop.",
+      "lat": 35.69605,
+      "lng": 139.6984,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "nakamise-dori",
+      "name": "Nakamise Shopping Street",
+      "category": "EXPERIENCE",
+      "area": "Asakusa",
+      "blurb": "Lane of snack and souvenir stalls leading to Senso-ji.",
+      "lat": 35.71184,
+      "lng": 139.79645,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "hotel-indigo-shibuya",
+      "name": "Hotel Indigo Tokyo Shibuya",
+      "category": "STAY",
+      "area": "Shibuya",
+      "blurb": "Design hotel above Shibuya.",
+      "lat": 35.66008,
+      "lng": 139.69718,
+      "checkedAt": "2026-12-17"
     }
   ],
   "creators": [

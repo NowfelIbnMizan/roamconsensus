@@ -750,6 +750,16 @@
       "lat": 21.03909,
       "lng": 105.84707,
       "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "vietnam-fine-arts-museum",
+      "name": "Vietnam Fine Arts Museum",
+      "category": "EXPERIENCE",
+      "area": "Ba Dinh",
+      "blurb": "National collection of Vietnamese art, by the Temple of Literature.",
+      "lat": 21.03069,
+      "lng": 105.83705,
+      "checkedAt": "2026-12-17"
     }
   ],
   "creators": [

@@ -758,6 +758,56 @@
       "lat": 35.01444,
       "lng": 135.67447,
       "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "jojakko-ji",
+      "name": "Jojakko-ji",
+      "category": "EXPERIENCE",
+      "area": "Sagano",
+      "blurb": "Moss-garden temple on the hillside above Arashiyama.",
+      "lat": 35.01981,
+      "lng": 135.66864,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "adashino-nenbutsu-ji",
+      "name": "Adashino Nenbutsu-ji",
+      "category": "EXPERIENCE",
+      "area": "Sagano",
+      "blurb": "Temple of thousands of stone Buddhas, with a small bamboo path.",
+      "lat": 35.02696,
+      "lng": 135.66561,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "sasaya-shokudo",
+      "name": "Sasaya Shokudo",
+      "category": "FOOD",
+      "area": "Arashiyama",
+      "blurb": "Small set-meal restaurant.",
+      "lat": 35.0148,
+      "lng": 135.6777,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "honen-in",
+      "name": "Honen-in",
+      "category": "EXPERIENCE",
+      "area": "Higashiyama",
+      "blurb": "Quiet moss-covered temple off the Philosopher's Path.",
+      "lat": 35.02406,
+      "lng": 135.79732,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "reikan-ji",
+      "name": "Reikan-ji",
+      "category": "EXPERIENCE",
+      "area": "Higashiyama",
+      "blurb": "Small temple on the Philosopher's Path, open only in spring and autumn.",
+      "lat": 35.02076,
+      "lng": 135.7965,
+      "checkedAt": "2026-12-17"
     }
   ],
   "creators": [

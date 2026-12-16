@@ -10,9 +10,13 @@ const problems: string[] = [];
 const warnings: string[] = [];
 const seenItineraries = new Set<string>();
 
-for (const file of readdirSync(dir).filter((f) => f.endsWith(".json"))) {
-  const d: CheckContent = JSON.parse(readFileSync(path.join(dir, file), "utf8"));
-  const result = checkContent(d);
+const files: CheckContent[] = readdirSync(dir)
+  .filter((f) => f.endsWith(".json"))
+  .map((f) => JSON.parse(readFileSync(path.join(dir, f), "utf8")));
+// Multi-city trips point at places in city files.
+const cities = new Map(files.map((d) => [d.slug, d.places]));
+for (const d of files) {
+  const result = checkContent(d, { cities });
   problems.push(...result.problems);
   warnings.push(...result.warnings);
   for (const it of d.itineraries) {

@@ -5,8 +5,10 @@ import { ArrowRight } from "lucide-react";
 import { PageGuide } from "@/components/page-guide";
 import { PageIntro } from "@/components/page-intro";
 import { RouteCard } from "@/components/post-routes";
+import { TripCard } from "@/components/trip-card";
 import { byDayCost, sharedPlaces } from "@/lib/collections";
 import { getCountries, getCountry } from "@/lib/countries";
+import { getTrips } from "@/lib/data";
 import { placeHref } from "@/lib/place";
 import { breadcrumbJsonLd, canonical, ldJson } from "@/lib/seo";
 
@@ -22,8 +24,9 @@ async function load(params: Props["params"]) {
   const c = await getCountry((await params).country);
   if (!c) return null;
   const routes = c.cities.flatMap((d) => d.routes);
-  const creators = new Set(routes.map((r) => r.creator.name)).size;
-  return { ...c, routes, creators };
+  const trips = (await getTrips()).filter((t) => t.country === c.name);
+  const creators = new Set([...routes, ...trips].map((r) => r.creator.name)).size;
+  return { ...c, routes, trips, creators };
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -57,6 +60,23 @@ export default async function CountryPage({ params }: Props) {
       </p>
       <PageIntro path={path} className="mt-3" />
       <PageGuide id="country" className="mt-4" />
+
+      {c.trips.length > 0 && (
+        <section id="trips" className="mt-8 scroll-mt-24">
+          <h2 className="text-xl font-semibold">
+            Multi-city trips{" "}
+            <span className="text-base font-normal text-muted">
+              {c.trips.length} {c.trips.length === 1 ? "trip" : "trips"}
+            </span>
+          </h2>
+          <p className="mt-1 text-sm text-muted">Whole-country plans that move from city to city.</p>
+          <div className="mt-3 grid gap-3 lg:grid-cols-2">
+            {c.trips.map((t) => (
+              <TripCard key={t.slug} trip={t} />
+            ))}
+          </div>
+        </section>
+      )}
 
       <nav aria-label="Cities" className="mt-6 flex flex-wrap gap-2">
         {c.cities.map((d) => (

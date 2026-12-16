@@ -1,0 +1,578 @@
+{
+  "slug": "thailand-trips",
+  "name": "Thailand",
+  "country": "Thailand",
+  "listed": false,
+  "summary": "Multi-city Thailand trips from travel creators.",
+  "months": [],
+  "tips": [],
+  "places": [
+    {
+      "slug": "wat-yai-chaimongkol",
+      "name": "Wat Yai Chai Mongkhon",
+      "category": "EXPERIENCE",
+      "area": "Ayutthaya",
+      "blurb": "Huge chedi and rows of robed Buddhas.",
+      "lat": 14.34653,
+      "lng": 100.5931,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "wat-chai-watthanaram",
+      "name": "Wat Chaiwatthanaram",
+      "category": "EXPERIENCE",
+      "area": "Ayutthaya",
+      "blurb": "Khmer-style riverside temple, best at sunset.",
+      "lat": 14.34365,
+      "lng": 100.54155,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "wat-maha-that-ayutthaya",
+      "name": "Wat Mahathat",
+      "category": "EXPERIENCE",
+      "area": "Ayutthaya",
+      "blurb": "Ruined temple with the Buddha head held in banyan tree roots.",
+      "lat": 14.35694,
+      "lng": 100.56751,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "siam-guesthouse-kanchanaburi",
+      "name": "Siam Guesthouse",
+      "category": "STAY",
+      "area": "Kanchanaburi",
+      "blurb": "Guest house in Kanchanaburi.",
+      "lat": 14.03264,
+      "lng": 99.52213,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "erawan-falls",
+      "name": "Erawan Falls",
+      "category": "EXPERIENCE",
+      "area": "Kanchanaburi",
+      "blurb": "Seven-tier waterfall with swimming pools, in Erawan National Park.",
+      "lat": 14.36864,
+      "lng": 99.14397,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "wat-baan-tham",
+      "name": "Wat Ban Tham",
+      "category": "EXPERIENCE",
+      "area": "Kanchanaburi",
+      "blurb": "Cave temple entered through a dragon's mouth.",
+      "lat": 13.9707,
+      "lng": 99.57788,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "wat-tham-suea-kanchanaburi",
+      "name": "Wat Tham Suea",
+      "category": "EXPERIENCE",
+      "area": "Kanchanaburi",
+      "blurb": "Hilltop temple with a giant seated Buddha.",
+      "lat": 13.95395,
+      "lng": 99.60506,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "river-kwai-bridge",
+      "name": "Bridge on the River Kwai",
+      "category": "EXPERIENCE",
+      "area": "Kanchanaburi",
+      "blurb": "The Death Railway bridge built by prisoners of war.",
+      "lat": 14.0418,
+      "lng": 99.50405,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "wat-thaworn-wararam",
+      "name": "Wat Thaworn Wararam",
+      "category": "EXPERIENCE",
+      "area": "Kanchanaburi",
+      "blurb": "Riverside temple in town.",
+      "lat": 14.02839,
+      "lng": 99.52588,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "jeath-war-museum",
+      "name": "JEATH War Museum",
+      "category": "EXPERIENCE",
+      "area": "Kanchanaburi",
+      "blurb": "Small museum of the railway's prisoners of war.",
+      "lat": 14.0163,
+      "lng": 99.5306,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "death-railway-museum",
+      "name": "Thailand-Burma Railway Centre",
+      "category": "EXPERIENCE",
+      "area": "Kanchanaburi",
+      "blurb": "Museum of the Death Railway, by the war cemetery.",
+      "lat": 14.03224,
+      "lng": 99.52486,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "cheow-lan-lake",
+      "name": "Cheow Lan Lake",
+      "category": "EXPERIENCE",
+      "area": "Khao Sok",
+      "blurb": "Limestone-ringed lake in Khao Sok, with floating bungalows.",
+      "lat": 8.97667,
+      "lng": 98.80444,
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "creators": [
+    {
+      "handle": "bucketlistly",
+      "name": "Bucketlistly",
+      "platform": "BLOG",
+      "profileUrl": "https://www.bucketlistly.blog",
+      "bio": "Pete R.'s travel blog and photography."
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "thailand-2-weeks-bucketlistly",
+      "title": "2 weeks in Thailand",
+      "summary": "Bucketlistly's two-week backpacker route: Bangkok's temples, a day in Ayutthaya, Erawan Falls and the River Kwai from Kanchanaburi, three days of Chiang Mai temples, Krabi's islands, then a night on Khao Sok's lake before flying back to Bangkok.",
+      "tier": "BUDGET",
+      "days": 14,
+      "creator": "bucketlistly",
+      "sourceUrl": "https://www.bucketlistly.blog/posts/2-weeks-backpacking-thailand-itinerary",
+      "items": [
+        {
+          "day": 1,
+          "name": "Siri Heritage Bangkok Hotel",
+          "category": "STAY",
+          "note": "3 nights",
+          "place": "siri-heritage",
+          "city": "bangkok",
+          "price": 40,
+          "priceSource": "https://www.kayak.com/Bangkok-Hotels-Siri-Heritage-Bangkok-Hotel.4211813.ksp",
+          "priceNote": "per night, entry room (date-dependent)"
+        },
+        {
+          "day": 1,
+          "name": "The Grand Palace",
+          "category": "EXPERIENCE",
+          "place": "grand-palace",
+          "city": "bangkok",
+          "price": 14.87,
+          "priceNote": "creator: 500 THB"
+        },
+        {
+          "day": 1,
+          "name": "Wat Pho",
+          "category": "EXPERIENCE",
+          "place": "wat-pho",
+          "city": "bangkok",
+          "price": 8.92,
+          "priceNote": "creator: 300 THB for foreigners"
+        },
+        {
+          "day": 1,
+          "name": "Wat Arun",
+          "category": "EXPERIENCE",
+          "place": "wat-arun",
+          "city": "bangkok",
+          "price": 5.95,
+          "priceNote": "creator: 200 THB"
+        },
+        {
+          "day": 1,
+          "name": "Red Sky",
+          "category": "FOOD",
+          "note": "Rooftop bar",
+          "place": "red-sky",
+          "city": "bangkok",
+          "price": 29.76,
+          "priceSource": "https://www.phuket101.net/bangkok/red-sky-rooftop-bangkok/",
+          "priceNote": "฿1,000–1,500 a main"
+        },
+        {
+          "day": 1,
+          "name": "Chinatown (Yaowarat)",
+          "category": "FOOD",
+          "place": "yaowarat-street-food",
+          "city": "bangkok"
+        },
+        {
+          "day": 2,
+          "name": "Ayutthaya Historical Park small group tour",
+          "category": "EXPERIENCE",
+          "place": "ayutthaya",
+          "city": "bangkok",
+          "price": 2.38,
+          "priceSource": "https://ayutthaya-history.com/ce_admissionfee.html",
+          "priceNote": "฿80 a temple (฿300 pass for 7)"
+        },
+        {
+          "day": 2,
+          "name": "Wat Yai Chaimongkol",
+          "category": "EXPERIENCE",
+          "place": "wat-yai-chaimongkol"
+        },
+        {
+          "day": 2,
+          "name": "Wat Chai Watthanaram",
+          "category": "EXPERIENCE",
+          "place": "wat-chai-watthanaram"
+        },
+        {
+          "day": 2,
+          "name": "Wat Maha That",
+          "category": "EXPERIENCE",
+          "note": "The Buddha head in the banyan tree",
+          "place": "wat-maha-that-ayutthaya"
+        },
+        {
+          "day": 3,
+          "name": "Minivan to Kanchanaburi",
+          "category": "TRANSIT",
+          "note": "From the minibus stand by Mo Chit bus terminal; about 3 hours",
+          "price": 3.57,
+          "priceNote": "creator: about 120 THB"
+        },
+        {
+          "day": 3,
+          "name": "Siam Guesthouse",
+          "category": "STAY",
+          "note": "2 nights",
+          "place": "siam-guesthouse-kanchanaburi"
+        },
+        {
+          "day": 3,
+          "name": "Erawan Falls",
+          "category": "EXPERIENCE",
+          "note": "Plus 20 THB to park a scooter",
+          "place": "erawan-falls",
+          "price": 8.92,
+          "priceNote": "creator: 300 THB"
+        },
+        {
+          "day": 4,
+          "name": "Wat Baan Tham",
+          "category": "EXPERIENCE",
+          "place": "wat-baan-tham"
+        },
+        {
+          "day": 4,
+          "name": "Wat Tham Suea",
+          "category": "EXPERIENCE",
+          "place": "wat-tham-suea-kanchanaburi"
+        },
+        {
+          "day": 4,
+          "name": "River Kwai Bridge",
+          "category": "EXPERIENCE",
+          "place": "river-kwai-bridge"
+        },
+        {
+          "day": 4,
+          "name": "Wat Thaworn Wararam",
+          "category": "EXPERIENCE",
+          "place": "wat-thaworn-wararam"
+        },
+        {
+          "day": 4,
+          "name": "JEATH War Museum",
+          "category": "EXPERIENCE",
+          "place": "jeath-war-museum"
+        },
+        {
+          "day": 4,
+          "name": "Death Railway Museum",
+          "category": "EXPERIENCE",
+          "place": "death-railway-museum"
+        },
+        {
+          "day": 5,
+          "name": "Bus to Bangkok, fly to Chiang Mai",
+          "category": "TRANSIT",
+          "note": "Bus from Kanchanaburi Bus Station to Mo Chit, about 2.5 hours"
+        },
+        {
+          "day": 5,
+          "name": "The Wing Boutique Hotel",
+          "category": "STAY",
+          "note": "3 nights",
+          "place": "the-wing-boutique",
+          "city": "chiang-mai"
+        },
+        {
+          "day": 5,
+          "name": "Wat Lok Moli",
+          "category": "EXPERIENCE",
+          "place": "wat-lok-moli",
+          "city": "chiang-mai"
+        },
+        {
+          "day": 5,
+          "name": "Wat Chiang Man",
+          "category": "EXPERIENCE",
+          "place": "wat-chiang-man",
+          "city": "chiang-mai"
+        },
+        {
+          "day": 5,
+          "name": "Wat Chedi Luang",
+          "category": "EXPERIENCE",
+          "place": "wat-chedi-luang",
+          "city": "chiang-mai",
+          "price": 1.49,
+          "priceSource": "https://pickyourtrail.com/attractions/wat-chedi-luang-chiang-mai",
+          "priceNote": "THB 50 per adult"
+        },
+        {
+          "day": 5,
+          "name": "Wat Phra Singh",
+          "category": "EXPERIENCE",
+          "place": "wat-phra-singh",
+          "city": "chiang-mai",
+          "price": 0.6,
+          "priceSource": "https://gowanderly.com/?p=9810",
+          "priceNote": "THB 20 per person"
+        },
+        {
+          "day": 5,
+          "name": "Khao Soi Lung Prakit",
+          "category": "FOOD",
+          "place": "khao-soi-lung-prakit",
+          "city": "chiang-mai",
+          "price": 5.95,
+          "priceSource": "https://www.visitthailandtoday.com/restaurants/chiang-mai/khao-soi-lung-prakit-kad-kom",
+          "priceNote": "under ฿200 a bowl"
+        },
+        {
+          "day": 5,
+          "name": "Chang Phueak Suki",
+          "category": "FOOD",
+          "place": "suki-koka-chang-phueak",
+          "city": "chiang-mai"
+        },
+        {
+          "day": 5,
+          "name": "The North Gate Jazz Co-Op",
+          "category": "FOOD",
+          "place": "north-gate-jazz-co-op",
+          "city": "chiang-mai"
+        },
+        {
+          "day": 6,
+          "name": "Wat Suan Dok",
+          "category": "EXPERIENCE",
+          "place": "wat-suan-dok",
+          "city": "chiang-mai",
+          "price": 0.6,
+          "priceSource": "https://gowanderly.com/?p=9810",
+          "priceNote": "THB 20 per person"
+        },
+        {
+          "day": 6,
+          "name": "Wat Umong",
+          "category": "EXPERIENCE",
+          "place": "wat-umong",
+          "city": "chiang-mai",
+          "price": 0.0,
+          "priceSource": "https://www.thebrokebackpacker.com/chiang-mai-itinerary/",
+          "priceNote": "free"
+        },
+        {
+          "day": 6,
+          "name": "Wat Pha Lat",
+          "category": "EXPERIENCE",
+          "place": "wat-pha-lat",
+          "city": "chiang-mai"
+        },
+        {
+          "day": 6,
+          "name": "Wat Phra That Doi Suthep",
+          "category": "EXPERIENCE",
+          "place": "wat-phra-that-doi-suthep",
+          "city": "chiang-mai",
+          "price": 0.89,
+          "priceSource": "https://www.thaiholidayguide.com/attraction/wat-phra-that-doi-suthep/",
+          "priceNote": "30 THB per adult"
+        },
+        {
+          "day": 6,
+          "name": "Warm-Up",
+          "category": "FOOD",
+          "place": "warm-up-cafe",
+          "city": "chiang-mai",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 6,
+          "name": "Zoe in Yellow",
+          "category": "FOOD",
+          "place": "zoe-in-yellow",
+          "city": "chiang-mai",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 7,
+          "name": "Elephant sanctuary tour",
+          "category": "EXPERIENCE",
+          "note": "Or a day trip to Lamphun"
+        },
+        {
+          "day": 8,
+          "name": "Flight to Krabi",
+          "category": "TRANSIT",
+          "note": "About 2.5 hours, not counting transfers",
+          "price": 59.49,
+          "priceNote": "creator: about 2,000 THB"
+        },
+        {
+          "day": 8,
+          "name": "Sea Seeker Krabi Resort",
+          "category": "STAY",
+          "note": "3 nights",
+          "place": "sea-seeker-krabi-resort",
+          "city": "krabi",
+          "price": 38.2,
+          "priceSource": "https://ca.hotels.com/ho868097728/sea-seeker-krabi-resort-krabi-thailand/",
+          "priceNote": "CA$53 per night incl. taxes (Oct 2026)"
+        },
+        {
+          "day": 9,
+          "name": "4 Islands day trip",
+          "category": "EXPERIENCE",
+          "place": "krabi-4-islands-tour",
+          "city": "krabi",
+          "price": 29.74,
+          "priceSource": "https://explorertom.com/4-islands-tour-krabi/",
+          "priceNote": "about 800 THB group long-tail tour + 200 THB park fee in cash"
+        },
+        {
+          "day": 9,
+          "name": "Poda Island",
+          "category": "EXPERIENCE",
+          "place": "koh-poda",
+          "city": "krabi",
+          "price": 0,
+          "priceSource": "https://explorertom.com/4-islands-tour-krabi/",
+          "priceNote": "part of the 4 Islands tour"
+        },
+        {
+          "day": 9,
+          "name": "Tup Island",
+          "category": "EXPERIENCE",
+          "place": "koh-tup",
+          "city": "krabi",
+          "price": 0,
+          "priceSource": "https://explorertom.com/4-islands-tour-krabi/",
+          "priceNote": "part of the 4 Islands tour"
+        },
+        {
+          "day": 9,
+          "name": "Chicken Island",
+          "category": "EXPERIENCE",
+          "place": "chicken-island",
+          "city": "krabi",
+          "price": 0,
+          "priceSource": "https://explorertom.com/4-islands-tour-krabi/",
+          "priceNote": "part of the 4 Islands tour"
+        },
+        {
+          "day": 9,
+          "name": "Railay",
+          "category": "EXPERIENCE",
+          "place": "railay-beach",
+          "city": "krabi",
+          "price": 0,
+          "priceSource": "https://explorertom.com/4-islands-tour-krabi/",
+          "priceNote": "part of the 4 Islands tour"
+        },
+        {
+          "day": 10,
+          "name": "Wat Tham Suea",
+          "category": "EXPERIENCE",
+          "place": "tiger-cave-temple-krabi",
+          "city": "krabi",
+          "price": 0,
+          "priceSource": "https://www.placesofjuma.com/tiger-cave-temple-krabi/",
+          "priceNote": "free; 40 THB donation at the cave"
+        },
+        {
+          "day": 10,
+          "name": "Hot Springs Waterfall",
+          "category": "EXPERIENCE",
+          "place": "hot-spring-waterfall-krabi",
+          "city": "krabi"
+        },
+        {
+          "day": 10,
+          "name": "Emerald Pool",
+          "category": "EXPERIENCE",
+          "place": "emerald-pool-krabi",
+          "city": "krabi",
+          "price": 5.95,
+          "priceSource": "https://krabinature.com/emerald-pool-krabi/",
+          "priceNote": "200 THB per foreign adult"
+        },
+        {
+          "day": 10,
+          "name": "Krabi Night Market",
+          "category": "FOOD",
+          "note": "Fridays to Sundays",
+          "place": "krabi-weekend-night-market",
+          "city": "krabi"
+        },
+        {
+          "day": 11,
+          "name": "Van to Khao Sok Lake",
+          "category": "TRANSIT",
+          "note": "Leaves Ao Nang or Krabi town at 10-11am; 4.5 hours",
+          "place": "krabi-to-khao-sok-bus",
+          "city": "krabi",
+          "price": 11.9,
+          "priceNote": "creator: 400 THB per person"
+        },
+        {
+          "day": 11,
+          "name": "Khao Sok Morning Mist Resort",
+          "category": "STAY",
+          "note": "2 nights"
+        },
+        {
+          "day": 12,
+          "name": "Khao Sok National Park tour",
+          "category": "EXPERIENCE",
+          "note": "With a night in a floating bungalow",
+          "place": "cheow-lan-lake"
+        },
+        {
+          "day": 13,
+          "name": "Bus to Surat Thani Airport",
+          "category": "TRANSIT",
+          "note": "From Khao Sok village, about 2 hours",
+          "price": 10.41,
+          "priceNote": "creator: 350 THB per person"
+        },
+        {
+          "day": 13,
+          "name": "Flight to Bangkok",
+          "category": "TRANSIT",
+          "note": "About 1 hour",
+          "price": 14.87,
+          "priceNote": "creator: 500 to 1,000 THB"
+        },
+        {
+          "day": 14,
+          "name": "Last day in Bangkok",
+          "category": "EXPERIENCE",
+          "note": "Food markets and nightlife before you fly"
+        }
+      ]
+    }
+  ]
+}

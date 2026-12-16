@@ -59,6 +59,7 @@ export const ItineraryData = z.object({
       quantity: z.number().int().positive().default(1),
       note: z.string().optional(),
       place: slug.optional(),
+      city: slug.optional(), // the place is in this city's file, not this one (multi-city trips)
       vendor: slug.optional(),
       ourUrl: url.optional(),
       creatorUrl: url.optional(),

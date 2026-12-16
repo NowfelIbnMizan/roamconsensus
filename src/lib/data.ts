@@ -56,6 +56,8 @@ export async function getDestinations() {
   cacheTag(CONTENT_TAG);
   cacheTag("destinations");
   return db.destination.findMany({
+    // Unlisted ones hold multi-city trips and have no city page.
+    where: { listed: true },
     orderBy: { name: "asc" },
     select: {
       slug: true,
@@ -73,7 +75,7 @@ export async function getDestinationSlugs() {
   "use cache";
   cacheLife("max");
   cacheTag(CONTENT_TAG);
-  return db.destination.findMany({ select: { slug: true } });
+  return db.destination.findMany({ where: { listed: true }, select: { slug: true } });
 }
 
 type Costed = {
@@ -227,7 +229,7 @@ export async function getDestinationCenters() {
   cacheLife("max");
   cacheTag(CONTENT_TAG);
   const places = await db.place.findMany({
-    where: { lat: { not: null }, lng: { not: null } },
+    where: { lat: { not: null }, lng: { not: null }, destination: { listed: true } },
     select: { lat: true, lng: true, destination: { select: { slug: true } } },
   });
   const by = new Map<string, typeof places>();
@@ -245,7 +247,7 @@ export async function getDestination(slug: string) {
   cacheTag(`destination:${slug}`);
 
   const destination = await db.destination.findUnique({
-    where: { slug },
+    where: { slug, listed: true },
     include: {
       itineraries: {
         orderBy: { tier: "asc" },
@@ -382,7 +384,7 @@ export async function getPlaceParams() {
   cacheLife("max");
   cacheTag(CONTENT_TAG);
   const places = await db.place.findMany({
-    where: { items: { some: {} } },
+    where: { items: { some: {} }, destination: { listed: true } },
     select: { slug: true, destination: { select: { slug: true } } },
   });
   return places.map((p) => ({ slug: p.destination.slug, place: p.slug }));
@@ -396,7 +398,7 @@ export async function getPlace(destinationSlug: string, placeSlug: string) {
   cacheTag(`place:${destinationSlug}:${placeSlug}`);
 
   const place = await db.place.findFirst({
-    where: { slug: placeSlug, destination: { slug: destinationSlug } },
+    where: { slug: placeSlug, destination: { slug: destinationSlug, listed: true } },
     include: {
       items: {
         select: placeItemSelect,
@@ -480,6 +482,8 @@ export async function getQuizData() {
   cacheTag(CONTENT_TAG);
 
   const itineraries = await db.itinerary.findMany({
+    // Multi-city trips aren't one city's route; they show on country and city pages instead.
+    where: { destination: { listed: true } },
     include: {
       destination: { select: { slug: true, name: true } },
       creator: { select: creatorLinkSelect },
@@ -617,10 +621,11 @@ export async function getSearchIndex() {
   cacheTag(CONTENT_TAG);
   const [destinations, places, creators, itineraries] = await Promise.all([
     db.destination.findMany({
+      where: { listed: true },
       select: { slug: true, name: true, country: true, summary: true },
     }),
     db.place.findMany({
-      where: { items: { some: {} } },
+      where: { items: { some: {} }, destination: { listed: true } },
       select: {
         slug: true,
         name: true,
@@ -695,7 +700,7 @@ export async function getItinerary(slug: string) {
   const it = await db.itinerary.findUnique({
     where: { slug },
     include: {
-      destination: { select: { slug: true, name: true, isSample: true } },
+      destination: { select: { slug: true, name: true, isSample: true, listed: true, country: true } },
       creator: { select: { id: true, ...creatorLinkSelect, platform: true } },
       items: {
         orderBy: [{ day: "asc" }, { position: "asc" }],
@@ -703,6 +708,8 @@ export async function getItinerary(slug: string) {
           vendor: { select: { name: true } },
           place: {
             select: {
+              // A multi-city trip's stops belong to the cities they are in.
+              destination: { select: { slug: true, name: true, listed: true } },
               slug: true,
               website: true,
               lat: true,
@@ -728,9 +735,13 @@ export async function getItinerary(slug: string) {
   const days = new Map<number, typeof it.items>();
   for (const item of it.items)
     days.set(item.day, [...(days.get(item.day) ?? []), item]);
-  const photoKey = (place: { slug: string; website: string | null }) =>
-    placePhotoKey(it.destination.slug, place);
-  const coverKey = `destination:${it.destination.slug}`;
+  const photoKey = (place: { slug: string; website: string | null; destination: { slug: string } }) =>
+    placePhotoKey(place.destination.slug, place);
+  // A multi-city trip has no cover of its own: it borrows the first city's.
+  const coverCity = it.destination.listed
+    ? it.destination.slug
+    : (it.items.find((i) => i.place?.destination.listed)?.place?.destination.slug ?? it.destination.slug);
+  const coverKey = `destination:${coverCity}`;
   const photos = await cachedPhotoUrls([
     coverKey,
     ...it.items.flatMap((i) => (i.place ? [photoKey(i.place)] : [])),
@@ -757,7 +768,13 @@ export async function getItinerary(slug: string) {
       day,
       items: items.map((i) => {
         const offer = offerFor(i, it.creator, coupons);
-        const search = offer ? null : bookingSearch(i, it.destination.name);
+        // The city the stop is in. For a multi-city trip's stop in a town without a city page, the town's name
+        // comes from the place's area and there is no city page to link.
+        const placeCity = i.place?.destination ?? it.destination;
+        const city = placeCity.listed
+          ? { slug: placeCity.slug, name: placeCity.name, listed: true }
+          : { slug: placeCity.slug, name: i.place?.area ?? it.destination.name, listed: false };
+        const search = offer ? null : bookingSearch(i, city.name);
         return {
           id: i.id,
           day: i.day,
@@ -779,6 +796,7 @@ export async function getItinerary(slug: string) {
           couponNote: offer?.description ?? null,
           website: i.place?.website ?? null,
           placeSlug: i.place?.slug ?? null,
+          city,
           area: i.place?.area ?? null,
           blurb: i.place?.blurb ?? null,
           /** Set when the place is marked closed in Admin > destination > Places: its tip, or just "Closed". */
@@ -842,7 +860,7 @@ export async function getSiteStats() {
   cacheLife("max");
   cacheTag(CONTENT_TAG);
   const [cities, trips, creators, places, stops, faces] = await Promise.all([
-    db.destination.count(),
+    db.destination.count({ where: { listed: true } }),
     db.itinerary.count(),
     // Only creators with a route on the site; one whose routes were all deleted shouldn't count.
     db.creator.findMany({
@@ -894,11 +912,11 @@ export async function getCreator(handle: string) {
           title: true,
           tier: true,
           days: true,
-          destination: { select: { slug: true, name: true } },
+          destination: { select: { slug: true, name: true, listed: true, country: true } },
           items: {
             select: {
               sentiment: true,
-              place: { select: { slug: true, website: true } },
+              place: { select: { slug: true, website: true, destination: { select: { slug: true } } } },
             },
             orderBy: [{ day: "asc" }, { position: "asc" }],
           },
@@ -921,7 +939,7 @@ export async function getCreator(handle: string) {
       creator.itineraries.map((it) => `destination:${it.destination.slug}`),
     ),
     ...creator.itineraries.flatMap((it, n) =>
-      stopsOf[n].map((p) => placePhotoKey(it.destination.slug, p)),
+      stopsOf[n].map((p) => placePhotoKey(p.destination.slug, p)),
     ),
   ]);
   return {
@@ -933,7 +951,7 @@ export async function getCreator(handle: string) {
       coverUrl: photos.get(`destination:${it.destination.slug}`) ?? null,
       /** Up to three of its stops' photos, in trip order. */
       photos: stopsOf[n]
-        .flatMap((p) => photos.get(placePhotoKey(it.destination.slug, p)) ?? [])
+        .flatMap((p) => photos.get(placePhotoKey(p.destination.slug, p)) ?? [])
         .slice(0, 3),
     })),
   };
@@ -1065,3 +1083,55 @@ export async function getPostsForRoute(itinerarySlug: string) {
   });
   return posts.map(postDates);
 }
+
+/**
+ * Multi-city trips: routes kept in a country's unlisted destination, each with the cities it passes through in
+ * order. Shown on the country page and on each city's page; the finder and quiz stay one city per route.
+ */
+export async function getTrips() {
+  "use cache";
+  cacheLife("max");
+  cacheTag(CONTENT_TAG);
+  const trips = await db.itinerary.findMany({
+    where: { destination: { listed: false } },
+    orderBy: [{ days: "asc" }, { title: "asc" }],
+    select: {
+      slug: true,
+      title: true,
+      summary: true,
+      tier: true,
+      days: true,
+      destination: { select: { country: true } },
+      creator: { select: creatorLinkSelect },
+      items: {
+        orderBy: [{ day: "asc" }, { position: "asc" }],
+        select: {
+          sentiment: true,
+          place: { select: { area: true, destination: { select: { slug: true, name: true, listed: true } } } },
+        },
+      },
+    },
+  });
+  const withCities = trips.map(({ items, destination, ...t }) => {
+    const stops = items.filter((i) => i.sentiment !== "AVOID");
+    // City pages by slug; towns without one by the place's area ("Nikko"), so the line reads like the trip.
+    const legs = new Map<string, { slug: string | null; name: string }>();
+    for (const { place } of stops)
+      if (place) {
+        const leg = place.destination.listed
+          ? { slug: place.destination.slug, name: place.destination.name }
+          : { slug: null, name: place.area ?? "" };
+        if (leg.name && !legs.has(leg.name)) legs.set(leg.name, leg);
+      }
+    return { ...t, country: destination.country, stops: stops.length, cities: [...legs.values()] };
+  });
+  const covers = await cachedPhotoUrls([
+    ...new Set(withCities.flatMap((t) => t.cities.filter((c) => c.slug).map((c) => `destination:${c.slug}`))),
+  ]);
+  return withCities.map((t) => {
+    const first = t.cities.find((c) => c.slug);
+    return { ...t, coverUrl: (first && covers.get(`destination:${first.slug}`)) ?? null };
+  });
+}
+
+export type Trip = Awaited<ReturnType<typeof getTrips>>[number];

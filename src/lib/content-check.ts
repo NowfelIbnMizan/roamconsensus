@@ -13,6 +13,7 @@ export type CheckItem = {
   sentiment?: string;
   note?: string;
   place?: string;
+  city?: string;
 };
 export type CheckItinerary = {
   slug: string;
@@ -39,7 +40,10 @@ const norm = (s: string) =>
  * Checks one destination's places and itineraries. `unusedPlaces: false` skips the "in no itinerary" warning, for
  * an import that brings only the places its itineraries need.
  */
-export function checkContent(d: CheckContent, { unusedPlaces = true } = {}) {
+export function checkContent(
+  d: CheckContent,
+  { unusedPlaces = true, cities = new Map<string, CheckPlace[]>() } = {},
+) {
   const problems: string[] = [];
   const warnings: string[] = [];
   const seenItineraries = new Set<string>();
@@ -102,9 +106,15 @@ export function checkContent(d: CheckContent, { unusedPlaces = true } = {}) {
     if (kept.length < it.days * 2) warnings.push(`${at}: only ${kept.length} stops for ${it.days} days`);
 
     for (const i of it.items) {
-      const place = i.place ? places.get(i.place) : undefined;
-      if (i.place) used.add(i.place);
-      if (i.place && !place) problems.push(`${at}: "${i.name}" points at unknown place ${i.place}`);
+      // A multi-city trip's stop can be a place in another city's file.
+      const place = !i.place
+        ? undefined
+        : i.city
+          ? cities.get(i.city)?.find((p) => p.slug === i.place)
+          : places.get(i.place);
+      if (i.place && !i.city) used.add(i.place);
+      if (i.place && !place)
+        problems.push(`${at}: "${i.name}" points at unknown place ${i.city ? `${i.city}/` : ""}${i.place}`);
       if (!i.place && i.category !== "GEAR" && i.category !== "ESIM")
         warnings.push(`${at}: "${i.name}" has no place, so it's off the map`);
       if (i.price !== undefined && i.price > 0 && i.priceNote === undefined && i.priceSource === undefined)

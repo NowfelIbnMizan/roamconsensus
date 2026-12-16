@@ -106,6 +106,9 @@ model Destination {
   heroPhotoUrl     String?
   /// Fictional demo content; the site shows a banner on it.
   isSample         Boolean            @default(false)
+  /// false = holds a country's multi-city trips and the stops in towns without a city page; it gets no city page
+  /// and stays out of every city list. Its routes show on the country page and on each city they pass through.
+  listed           Boolean            @default(true)
   /// Where the month-by-month weather figures come from.
   climateSourceUrl String?
   /// Typical daily costs per travel style for the Budget tab (lib/costs.ts CostGuide). Edited in admin.

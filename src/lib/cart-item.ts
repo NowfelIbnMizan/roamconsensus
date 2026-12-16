@@ -23,6 +23,7 @@ export function toCartItem(i: ScheduleItem, itinerary: Pick<Itinerary, "slug" | 
     day: i.day,
     couponCode: i.couponCode,
     itinerary: { slug: itinerary.slug, title: itinerary.title },
-    destination: { slug: itinerary.destination.slug, name: itinerary.destination.name },
+    // A multi-city trip's stop belongs to the city it is in; a town without a city page has none.
+    destination: i.city.listed ? { slug: i.city.slug, name: i.city.name } : null,
   };
 }
