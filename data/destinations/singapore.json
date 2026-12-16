@@ -1008,6 +1008,242 @@
       "blurb": "Ziplines and high-ropes course on Sentosa's Imbiah hill down to Siloso Beach.",
       "lat": 1.2535,
       "lng": 103.8155
+    },
+    {
+      "slug": "outram-park-fried-kway-teow",
+      "name": "Outram Park Fried Kway Teow Mee",
+      "category": "FOOD",
+      "area": "Chinatown",
+      "blurb": "Hong Lim Food Centre stall for char kway teow.",
+      "lat": 1.28541,
+      "lng": 103.84592,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "tai-wah-pork-noodle",
+      "name": "High Street Tai Wah Pork Noodle",
+      "category": "FOOD",
+      "area": "Chinatown",
+      "blurb": "Hong Lim Food Centre stall for bak chor mee.",
+      "lat": 1.28539,
+      "lng": 103.84595,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "ah-heng-curry-chicken-bee-hoon",
+      "name": "Ah Heng Curry Chicken Bee Hoon Mee",
+      "category": "FOOD",
+      "area": "Chinatown",
+      "blurb": "Hong Lim Food Centre stall for curry chicken noodles.",
+      "lat": 1.28516,
+      "lng": 103.84585,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "lian-he-ben-ji-claypot",
+      "name": "Lian He Ben Ji Claypot Rice",
+      "category": "FOOD",
+      "area": "Chinatown",
+      "blurb": "Chinatown Complex stall for charcoal claypot rice.",
+      "lat": 1.28256,
+      "lng": 103.84293,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "zhong-guo-la-mian-xlb",
+      "name": "Zhong Guo La Mian Xiao Long Bao",
+      "category": "FOOD",
+      "area": "Chinatown",
+      "blurb": "Chinatown Complex stall for hand-pulled noodles and soup dumplings.",
+      "lat": 1.2824,
+      "lng": 103.84331,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "annalakshmi",
+      "name": "Annalakshmi Restaurant",
+      "category": "FOOD",
+      "area": "Tanjong Pagar",
+      "blurb": "Vegetarian Indian restaurant where you pay what you feel.",
+      "lat": 1.27667,
+      "lng": 103.84832,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "lor-mee-178",
+      "name": "Lor Mee 178",
+      "category": "FOOD",
+      "area": "Tiong Bahru",
+      "blurb": "Tiong Bahru Market stall for lor mee.",
+      "lat": 1.28461,
+      "lng": 103.83236,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "hong-heng-sotong-prawn-mee",
+      "name": "Hong Heng Fried Sotong Prawn Mee",
+      "category": "FOOD",
+      "area": "Tiong Bahru",
+      "blurb": "Tiong Bahru Market stall for Hokkien prawn mee.",
+      "lat": 1.28494,
+      "lng": 103.83273,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "grannys-pancake",
+      "name": "Granny's Pancake",
+      "category": "FOOD",
+      "area": "Redhill",
+      "blurb": "Hawker stall for min jiang kueh pancakes.",
+      "lat": 1.28721,
+      "lng": 103.81828,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "heap-seng-leong",
+      "name": "Heap Seng Leong",
+      "category": "FOOD",
+      "area": "Lavender",
+      "blurb": "Old-school kopitiam known for kopi gu you (coffee with butter).",
+      "lat": 1.30542,
+      "lng": 103.86365,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "sungei-road-laksa",
+      "name": "Sungei Road Laksa",
+      "category": "FOOD",
+      "area": "Jalan Besar",
+      "blurb": "Charcoal-heated laksa, eaten with a spoon only.",
+      "lat": 1.30673,
+      "lng": 103.85789,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "hanifas-biryani",
+      "name": "Hanifa's Biryani Specialist",
+      "category": "FOOD",
+      "area": "Little India",
+      "blurb": "Tekka Centre stall for biryani.",
+      "lat": 1.30619,
+      "lng": 103.85067,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "ah-chew-desserts",
+      "name": "Ah Chew Desserts",
+      "category": "FOOD",
+      "area": "Bugis",
+      "blurb": "Cantonese dessert shop.",
+      "lat": 1.29802,
+      "lng": 103.85631,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "hup-kee-oyster-omelette",
+      "name": "Hup Kee Fried Oyster Omelette",
+      "category": "FOOD",
+      "area": "Newton",
+      "blurb": "Newton Food Centre stall for oyster omelette.",
+      "lat": 1.31224,
+      "lng": 103.83958,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "kwee-heng",
+      "name": "Kwee Heng",
+      "category": "FOOD",
+      "area": "Newton",
+      "blurb": "Newton Food Centre stall.",
+      "lat": 1.31185,
+      "lng": 103.83971,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "soon-wah-fishball",
+      "name": "Soon Wah Fishball Kway Teow Mee",
+      "category": "FOOD",
+      "area": "Newton",
+      "blurb": "Newton Food Centre fishball noodle stall.",
+      "lat": 1.31228,
+      "lng": 103.8396,
+      "checkedAt": "2026-12-16",
+      "tip": "Shown as permanently closed on Google Maps in Dec 2026.",
+      "closed": true
+    },
+    {
+      "slug": "xing-ji-rou-cuo-mian",
+      "name": "Xing Ji Rou Cuo Mian",
+      "category": "FOOD",
+      "area": "Bedok",
+      "blurb": "Bak chor mee stall in Bedok North.",
+      "lat": 1.33195,
+      "lng": 103.93846,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "first-street-teochew-fish-soup",
+      "name": "First Street Teochew Fish Soup",
+      "category": "FOOD",
+      "area": "Serangoon",
+      "blurb": "Teochew fish soup on Upper Serangoon Road.",
+      "lat": 1.36271,
+      "lng": 103.88817,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "sin-ming-roti-prata",
+      "name": "Sin Ming Roti Prata",
+      "category": "FOOD",
+      "area": "Bishan",
+      "blurb": "Roti prata coffee shop stall.",
+      "lat": 1.35535,
+      "lng": 103.83641,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "sinn-ji-chicken-rice",
+      "name": "Sinn Ji Hainanese Chicken Rice",
+      "category": "FOOD",
+      "area": "Novena",
+      "blurb": "Hainanese chicken rice.",
+      "lat": 1.32059,
+      "lng": 103.84199,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "chuan-kee-braised-duck",
+      "name": "Chuan Kee Boneless Braised Duck",
+      "category": "FOOD",
+      "area": "Ghim Moh",
+      "blurb": "Ghim Moh Market stall for braised duck.",
+      "lat": 1.31114,
+      "lng": 103.7881,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "al-jasra",
+      "name": "Al Jasra Restaurant",
+      "category": "FOOD",
+      "area": "Geylang",
+      "blurb": "Restaurant on Changi Road.",
+      "lat": 1.31932,
+      "lng": 103.9126,
+      "checkedAt": "2026-12-16",
+      "tip": "Shown as permanently closed on Google Maps in Dec 2026.",
+      "closed": true
+    },
+    {
+      "slug": "old-hainan-curry-rice",
+      "name": "Old Hainan Curry Rice",
+      "category": "FOOD",
+      "area": "Upper Thomson",
+      "blurb": "Hainanese curry rice stall.",
+      "lat": 1.35467,
+      "lng": 103.83097,
+      "checkedAt": "2026-12-16",
+      "tip": "Shown as permanently closed on Google Maps in Dec 2026.",
+      "closed": true
     }
   ],
   "creators": [
@@ -1052,6 +1288,14 @@
       "platform": "BLOG",
       "profileUrl": "https://www.willflyforfood.net",
       "bio": "Food-focused travel blog by JB and Renée."
+    },
+    {
+      "handle": "strictlydumpling",
+      "name": "Strictly Dumpling",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@StrictlyDumpling",
+      "youtubeUrl": "https://www.youtube.com/@StrictlyDumpling",
+      "bio": "Mike Chen's food channel: cheap eats, buffets and street food around the world."
     }
   ],
   "itineraries": [
@@ -2273,6 +2517,174 @@
           "price": 6.25,
           "priceNote": "S$8–12 for oyster omelette; seafood S$25+",
           "priceSource": "https://disneyblog.com/guide/singapore/hawker-centers/newton-food-centre/"
+        }
+      ]
+    },
+    {
+      "slug": "singapore-cheap-eats-strictlydumpling",
+      "title": "Strictly Dumpling's Singapore cheap eats",
+      "summary": "Mike Chen's favourite cheap eats from 10 years of eating in Singapore: hawker stalls in Chinatown, Tiong Bahru and Newton, laksa, biryani and prata, and neighbourhood spots further out. His video lists 50; we kept the ones we could pin and grouped them by area over three days.",
+      "tier": "BUDGET",
+      "days": 3,
+      "creator": "strictlydumpling",
+      "sourceUrl": "https://www.youtube.com/watch?v=DCpL_c6xS4s",
+      "items": [
+        {
+          "day": 1,
+          "name": "Outram Park Fried Kway Teow Mee",
+          "category": "FOOD",
+          "place": "outram-park-fried-kway-teow"
+        },
+        {
+          "day": 1,
+          "name": "High Street Tai Wah Pork Noodle",
+          "category": "FOOD",
+          "place": "tai-wah-pork-noodle"
+        },
+        {
+          "day": 1,
+          "name": "Ah Heng Curry Chicken Bee Hoon Mee",
+          "category": "FOOD",
+          "place": "ah-heng-curry-chicken-bee-hoon"
+        },
+        {
+          "day": 1,
+          "name": "Lian He Ben Ji Claypot Rice",
+          "category": "FOOD",
+          "place": "lian-he-ben-ji-claypot"
+        },
+        {
+          "day": 1,
+          "name": "Zhong Guo La Mian Xiao Long Bao",
+          "category": "FOOD",
+          "place": "zhong-guo-la-mian-xlb"
+        },
+        {
+          "day": 1,
+          "name": "Annalakshmi Restaurant",
+          "category": "FOOD",
+          "place": "annalakshmi"
+        },
+        {
+          "day": 1,
+          "name": "Lor Mee 178",
+          "category": "FOOD",
+          "place": "lor-mee-178"
+        },
+        {
+          "day": 1,
+          "name": "Hong Heng Fried Sotong Prawn Mee",
+          "category": "FOOD",
+          "place": "hong-heng-sotong-prawn-mee"
+        },
+        {
+          "day": 1,
+          "name": "Granny's Pancake",
+          "category": "FOOD",
+          "place": "grannys-pancake"
+        },
+        {
+          "day": 2,
+          "name": "Beach Road Scissors Cut Curry Rice",
+          "category": "FOOD",
+          "place": "beach-road-scissor-cut-curry-rice"
+        },
+        {
+          "day": 2,
+          "name": "Singapore Zam Zam",
+          "category": "FOOD",
+          "place": "singapore-zam-zam"
+        },
+        {
+          "day": 2,
+          "name": "Heap Seng Leong",
+          "category": "FOOD",
+          "place": "heap-seng-leong"
+        },
+        {
+          "day": 2,
+          "name": "Sungei Road Laksa",
+          "category": "FOOD",
+          "place": "sungei-road-laksa"
+        },
+        {
+          "day": 2,
+          "name": "Hanifa's Biryani Specialist",
+          "category": "FOOD",
+          "place": "hanifas-biryani"
+        },
+        {
+          "day": 2,
+          "name": "Ah Chew Desserts",
+          "category": "FOOD",
+          "place": "ah-chew-desserts"
+        },
+        {
+          "day": 2,
+          "name": "Hup Kee Fried Oyster Omelette",
+          "category": "FOOD",
+          "place": "hup-kee-oyster-omelette"
+        },
+        {
+          "day": 2,
+          "name": "Kwee Heng",
+          "category": "FOOD",
+          "place": "kwee-heng"
+        },
+        {
+          "day": 2,
+          "name": "Soon Wah Fishball Kway Teow Mee",
+          "category": "FOOD",
+          "place": "soon-wah-fishball"
+        },
+        {
+          "day": 3,
+          "name": "328 Katong Laksa",
+          "category": "FOOD",
+          "place": "328-katong-laksa"
+        },
+        {
+          "day": 3,
+          "name": "Xing Ji Rou Cuo Mian",
+          "category": "FOOD",
+          "place": "xing-ji-rou-cuo-mian",
+          "note": "Bak chor mee"
+        },
+        {
+          "day": 3,
+          "name": "First Street Teochew Fish Soup",
+          "category": "FOOD",
+          "place": "first-street-teochew-fish-soup"
+        },
+        {
+          "day": 3,
+          "name": "Sin Ming Roti Prata",
+          "category": "FOOD",
+          "place": "sin-ming-roti-prata"
+        },
+        {
+          "day": 3,
+          "name": "Sinn Ji Hainanese Chicken Rice",
+          "category": "FOOD",
+          "place": "sinn-ji-chicken-rice"
+        },
+        {
+          "day": 3,
+          "name": "Chuan Kee Boneless Braised Duck",
+          "category": "FOOD",
+          "place": "chuan-kee-braised-duck"
+        },
+        {
+          "day": 3,
+          "name": "Al Jasra Restaurant",
+          "category": "FOOD",
+          "place": "al-jasra"
+        },
+        {
+          "day": 3,
+          "name": "Old Hainan Curry Rice",
+          "category": "FOOD",
+          "place": "old-hainan-curry-rice"
         }
       ]
     }

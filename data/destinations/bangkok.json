@@ -817,6 +817,46 @@
       "area": "Charoen Krung",
       "lat": 13.7046,
       "lng": 100.503
+    },
+    {
+      "slug": "nhong-rim-klong",
+      "name": "Nhong Rim Klong",
+      "category": "FOOD",
+      "area": "Ekkamai",
+      "blurb": "Street-side shop for stir-fried crab and crab omelette.",
+      "lat": 13.74131,
+      "lng": 100.5887,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "wattana-panich",
+      "name": "Wattana Panich",
+      "category": "FOOD",
+      "area": "Ekkamai",
+      "blurb": "Beef noodle soup from a broth pot kept simmering for decades.",
+      "lat": 13.73418,
+      "lng": 100.58765,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "som-tum-nong-rejoice",
+      "name": "Som Tum Nong Rejoice",
+      "category": "FOOD",
+      "area": "Chatuchak",
+      "blurb": "Fiery papaya salad, including som tam with raw shrimp.",
+      "lat": 13.83379,
+      "lng": 100.57058,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "liab-duan-market",
+      "name": "Liab Duan Market",
+      "category": "FOOD",
+      "area": "Ramintra",
+      "blurb": "Local evening market for fried insects, pad thai, mussel omelettes and seafood.",
+      "lat": 13.8468,
+      "lng": 100.63843,
+      "checkedAt": "2026-12-16"
     }
   ],
   "creators": [
@@ -856,6 +896,15 @@
       "profileUrl": "https://the-savvytourist.com",
       "websiteUrl": "https://the-savvytourist.com",
       "bio": "Travel blog by Shannon Thomson, with detailed city itineraries and maps."
+    },
+    {
+      "handle": "thefoodranger",
+      "name": "The Food Ranger",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@thefoodranger",
+      "youtubeUrl": "https://www.youtube.com/@thefoodranger",
+      "websiteUrl": "https://www.thefoodranger.com",
+      "bio": "Trevor James, a Canadian food vlogger who travels with his wife Ting for street food."
     }
   ],
   "itineraries": [
@@ -1688,6 +1737,45 @@
           "name": "Thai massage or spa",
           "category": "EXPERIENCE",
           "note": "Get around on the BTS and MRT to skip traffic. Use Grab: many taxis won't use the meter, and ask tuk-tuks for the 'no stop' price."
+        }
+      ]
+    },
+    {
+      "slug": "bangkok-street-food-thefoodranger",
+      "title": "The Food Ranger's Bangkok street food tour",
+      "summary": "Trevor and Ting's street food day in Bangkok: crab omelette and spicy crab on Ekkamai, beef noodles from a decades-old broth, raw shrimp som tam, then fried insects and seafood at Liab Duan Market.",
+      "tier": "BUDGET",
+      "days": 1,
+      "creator": "thefoodranger",
+      "sourceUrl": "https://www.youtube.com/watch?v=VIxTwpA6Fwk",
+      "items": [
+        {
+          "day": 1,
+          "name": "Nhong Rim Klong",
+          "category": "FOOD",
+          "place": "nhong-rim-klong",
+          "note": "Spicy stir-fried crab legs and crab omelette"
+        },
+        {
+          "day": 1,
+          "name": "Wattana Panich",
+          "category": "FOOD",
+          "place": "wattana-panich",
+          "note": "Beef broth that has been bubbling for decades, with rice noodles"
+        },
+        {
+          "day": 1,
+          "name": "Som Tum Nong Rejoice",
+          "category": "FOOD",
+          "place": "som-tum-nong-rejoice",
+          "note": "Super spicy som tam with raw shrimp"
+        },
+        {
+          "day": 1,
+          "name": "Liab Duan Market",
+          "category": "FOOD",
+          "place": "liab-duan-market",
+          "note": "Fried insects, pad thai, mussel omelette and a seafood dinner"
         }
       ]
     }

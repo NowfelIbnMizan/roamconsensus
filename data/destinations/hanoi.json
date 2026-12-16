@@ -700,6 +700,56 @@
       "lng": 105.84687,
       "checkedAt": "2026-12-16",
       "tip": "Open 6:30am to 10pm."
+    },
+    {
+      "slug": "banh-tom-co-am",
+      "name": "Banh Tom Co Am",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Sweet potato and shrimp fritters.",
+      "lat": 21.03704,
+      "lng": 105.84999,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "chao-suon-ba-loi",
+      "name": "Chao Suon Ba Loi Cong",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Pork rib congee in the Old Quarter.",
+      "lat": 21.03283,
+      "lng": 105.847,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "loading-t-cafe",
+      "name": "Loading T Cafe",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Old Quarter cafe for egg coffee.",
+      "lat": 21.03052,
+      "lng": 105.8485,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "banh-cuon-thanh-van",
+      "name": "Banh Cuon Gia Truyen Thanh Van",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Family-run steamed rice roll shop.",
+      "lat": 21.03615,
+      "lng": 105.847,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "ga-tan-mai-huong",
+      "name": "Ga Tan Mai Huong",
+      "category": "FOOD",
+      "area": "Hoan Kiem",
+      "blurb": "Herbal stewed chicken soup (ga tan).",
+      "lat": 21.03909,
+      "lng": 105.84707,
+      "checkedAt": "2026-12-16"
     }
   ],
   "creators": [
@@ -742,6 +792,14 @@
       "facebookUrl": "https://www.facebook.com/BestEverFoodReviewShow/",
       "youtubeUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
       "bio": "Sonny Side, an American who has lived in Asia for 10 years, hunting down the most unique food in each country."
+    },
+    {
+      "handle": "lukemartin",
+      "name": "Luke Martin",
+      "platform": "YOUTUBE",
+      "profileUrl": "https://www.youtube.com/@LukeMartin",
+      "youtubeUrl": "https://www.youtube.com/@LukeMartin",
+      "bio": "Food lover and world traveller making videos about local, authentic food, especially street food across Asia."
     }
   ],
   "itineraries": [
@@ -1560,6 +1618,52 @@
           "note": "One Michelin star. Snail ham, clay-pot fish and snail stew with green banana; open 11am to 2:30pm and 5pm to 10pm",
           "price": 11.0,
           "priceNote": "creator: ₫295,000 for cha oc (snail ham)"
+        }
+      ]
+    },
+    {
+      "slug": "hanoi-street-food-lukemartin",
+      "title": "Luke Martin's 24 hours of Hanoi street food",
+      "summary": "Luke's day of lesser-known Hanoi street food, all in the Old Quarter: shrimp and sweet potato fritters, rib congee, egg coffee, steamed rice rolls and herbal stewed chicken.",
+      "tier": "BUDGET",
+      "days": 1,
+      "creator": "lukemartin",
+      "sourceUrl": "https://www.youtube.com/watch?v=YftnpC0iuhU",
+      "items": [
+        {
+          "day": 1,
+          "name": "Banh Tom Co Am",
+          "category": "FOOD",
+          "place": "banh-tom-co-am",
+          "note": "Sweet potato fritters with shrimp"
+        },
+        {
+          "day": 1,
+          "name": "Chao Suon Ba Loi Cong",
+          "category": "FOOD",
+          "place": "chao-suon-ba-loi",
+          "note": "Congee"
+        },
+        {
+          "day": 1,
+          "name": "Loading T Cafe",
+          "category": "FOOD",
+          "place": "loading-t-cafe",
+          "note": "Egg coffee"
+        },
+        {
+          "day": 1,
+          "name": "Banh Cuon Gia Truyen Thanh Van",
+          "category": "FOOD",
+          "place": "banh-cuon-thanh-van",
+          "note": "Banh cuon"
+        },
+        {
+          "day": 1,
+          "name": "Ga Tan Mai Huong",
+          "category": "FOOD",
+          "place": "ga-tan-mai-huong",
+          "note": "His \"special chicken\": herbal stewed chicken"
         }
       ]
     }
