@@ -547,7 +547,7 @@ export default async function ItineraryPage({
             )}
           />
           {video && (
-            <div className={photoCount >= 2 ? "mt-5" : "mt-6 xl:mt-0"}>
+            <div className={photoCount >= 2 ? "mt-5" : "mt-6 xl:mt-4"}>
               <YouTubeEmbed
                 id={video}
                 title={videoInfo?.title ?? `${it.title} by ${it.creator.name}`}
