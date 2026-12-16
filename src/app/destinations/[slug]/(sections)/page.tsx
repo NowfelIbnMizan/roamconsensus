@@ -13,6 +13,7 @@ import {
   getEsimPlans,
   getPosts,
   getStays,
+  getTrips,
 } from "@/lib/data";
 import { CityNutshell } from "@/components/city-nutshell";
 import { destinationFaq } from "@/lib/faq";
@@ -25,6 +26,7 @@ import { Money } from "@/components/money";
 import { PriceScopeCovers, PriceScopeLine } from "@/components/price-scope";
 import { placeHref, placePhotoKey, placeQuery } from "@/lib/place";
 import { Thumb } from "@/components/thumb";
+import { TripCard } from "@/components/trip-card";
 import { PlaceHover } from "@/components/place-hover";
 import { PlaceList, PlaceMiniCard } from "./place-list";
 import type { ItemCategory } from "@/generated/prisma/enums";
@@ -70,11 +72,13 @@ export default async function DestinationPage({
   ]);
   if (!destination) notFound();
   const { creatorCount, consensus } = destination;
-  const [esimPlans, posts, stays] = await Promise.all([
+  const [esimPlans, posts, stays, allTrips] = await Promise.all([
     getEsimPlans(destination.country),
     getPosts(destination.slug),
     getStays(destination.slug),
+    getTrips(),
   ]);
+  const trips = allTrips.filter((t) => t.cities.some((c) => c.slug === destination.slug));
   const faq = destinationFaq(destination, esimPlans);
 
   // The answer up front: the spots most creators share, before the photo-and-tabs scroll to the full list.
@@ -226,6 +230,18 @@ export default async function DestinationPage({
           ))}
         </div>
       </section>
+
+      {trips.length > 0 && (
+        <section id="trips" className="mt-12 scroll-mt-6">
+          <h2 className="text-xl font-semibold">Trips through {destination.name}</h2>
+          <p className="mt-1 text-sm text-muted">Longer plans that stop here on the way round {destination.country}.</p>
+          <div className="mt-4 grid gap-3 lg:grid-cols-2">
+            {trips.map((t) => (
+              <TripCard key={t.slug} trip={t} here={destination.slug} />
+            ))}
+          </div>
+        </section>
+      )}
 
       <section id="agree" className="mt-12 scroll-mt-6">
         <h2 className="flex items-center gap-2 text-xl font-semibold">

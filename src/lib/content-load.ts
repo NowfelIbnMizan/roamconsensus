@@ -47,7 +47,8 @@ export async function loadItinerary(
         currency: item.currency,
         unit: item.unit,
         quantity: item.quantity,
-        placeId: item.place ? placeIds.get(item.place) : undefined,
+        // A multi-city trip's stop can be a place in another city's file: its key is "city/place".
+        placeId: item.place ? placeIds.get(item.city ? `${item.city}/${item.place}` : item.place) : undefined,
         vendorId,
         links:
           vendorId && (item.ourUrl || item.creatorUrl)

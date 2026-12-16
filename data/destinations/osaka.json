@@ -752,6 +752,36 @@
       "lat": 34.70646,
       "lng": 135.49733,
       "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "shinsekai",
+      "name": "Shinsekai",
+      "category": "EXPERIENCE",
+      "area": "Shinsekai",
+      "blurb": "Retro neighbourhood around Tsutenkaku Tower, known for kushikatsu.",
+      "lat": 34.6516,
+      "lng": 135.50596,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "glico-running-man-sign",
+      "name": "Glico Running Man Sign",
+      "category": "EXPERIENCE",
+      "area": "Dotonbori",
+      "blurb": "The famous neon runner over Dotonbori canal.",
+      "lat": 34.66892,
+      "lng": 135.50107,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "yakiniku-rikimaru-nanba",
+      "name": "Yakiniku Rikimaru Namba",
+      "category": "FOOD",
+      "area": "Namba",
+      "blurb": "All-you-can-eat yakiniku restaurant.",
+      "lat": 34.66502,
+      "lng": 135.50223,
+      "checkedAt": "2026-12-17"
     }
   ],
   "creators": [

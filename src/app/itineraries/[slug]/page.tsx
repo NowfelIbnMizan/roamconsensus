@@ -41,6 +41,7 @@ import {
 } from "@/lib/map";
 import { DriveSummary, LegHint } from "@/components/road-time";
 import { placeHref, placePhotoKey } from "@/lib/place";
+import { countryHref } from "@/lib/countries";
 import { TripMap, type MapGroup, type MapStop } from "@/components/trip-map";
 import { EditorTake } from "@/components/editor-take";
 import { CouponCode } from "@/components/coupon-code";
@@ -90,14 +91,15 @@ type Stop = NonNullable<
   Awaited<ReturnType<typeof getItinerary>>
 >["schedule"][number]["items"][number];
 
+/** The stop's place page, when its city has pages (a multi-city trip's stop in a small town has none). */
+const stopHref = (i: Stop) => (i.placeSlug && i.city.listed ? placeHref(i.city.slug, i.placeSlug) : undefined);
+
 /** Everything about one stop, shown when its row is tapped. */
 function StopCard({
   item,
-  destination,
   leg,
 }: {
   item: Stop;
-  destination: string;
   leg?: { km: number; minutes: number };
 }) {
   return (
@@ -207,9 +209,9 @@ function StopCard({
               </a>
             )
           )}
-        {item.placeSlug && (
+        {stopHref(item) && (
           <Link
-            href={placeHref(destination, item.placeSlug)}
+            href={stopHref(item)!}
             className="inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
           >
             Open place <ArrowRight className="size-4" aria-hidden />
@@ -268,6 +270,16 @@ export default async function ItineraryPage({
     gapPlaces.map((p) => [p.slug, p.photos[0] ?? cached.get(placePhotoKey(it.destination.slug, p)) ?? null]),
   );
   const fullGuide = fullGuideLabel(it.sourceUrl);
+  // A multi-city trip belongs to its country: back goes to the country page, and the cities it passes show in order.
+  const trip = !it.destination.listed;
+  const back = trip ? countryHref(it.destination.country) : `/destinations/${it.destination.slug}`;
+  const tripCities = trip
+    ? [
+        ...new Map(
+          it.schedule.flatMap(({ items }) => items.filter((i) => i.placeSlug).map((i) => [i.city.name, i.city])),
+        ).values(),
+      ]
+    : [];
   // The photo strip needs two photos to show; without it (or a video) the header stays one column.
   const photoCount = it.schedule
     .flatMap(({ items }) => items)
@@ -306,7 +318,7 @@ export default async function ItineraryPage({
         color: dayColor(day - 1),
         title: i.name,
         subtitle: `Day ${day} · ${categoryName[i.category]}`,
-        href: googleMapsPlaceUrl(i.name, it.destination.name),
+        href: googleMapsPlaceUrl(i.name, i.city.name),
         group: day,
         cartId: i.id,
       });
@@ -365,16 +377,13 @@ export default async function ItineraryPage({
         dangerouslySetInnerHTML={ldJson(
           breadcrumbJsonLd([
             ["Home", "/"],
-            [it.destination.name, `/destinations/${it.destination.slug}`],
+            [it.destination.name, back],
             [it.title, `/itineraries/${it.slug}`],
           ]),
         )}
       />
       {it.destination.isSample && <SampleBanner />}
-      <Link
-        href={`/destinations/${it.destination.slug}`}
-        className="text-sm text-muted hover:text-foreground"
-      >
+      <Link href={back} className="text-sm text-muted hover:text-foreground">
         ← {it.destination.name}
       </Link>
       {it.coverUrl ? (
@@ -444,6 +453,23 @@ export default async function ItineraryPage({
               · <UpdatedOn date={it.updatedAt} className="text-sm" />
             </span>
           </p>
+          {tripCities.length > 1 && (
+            <p className="mt-2 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-sm">
+              <MapIcon className="size-4 text-accent" aria-hidden />
+              {tripCities.map((c, n) => (
+                <span key={c.slug + c.name}>
+                  {n > 0 && <span className="text-muted">→ </span>}
+                  {c.listed ? (
+                    <Link href={`/destinations/${c.slug}`} className="font-medium underline-offset-2 hover:underline">
+                      {c.name}
+                    </Link>
+                  ) : (
+                    <span className="font-medium">{c.name}</span>
+                  )}
+                </span>
+              ))}
+            </p>
+          )}
           {it.totalCents > 0 && <PriceScopeFold scope={scope} className="mt-1.5" />}
           {veryFull.length > 0 && (
             <p className="mt-2 max-w-2xl rounded-xl bg-amber-500/10 px-3 py-2 text-sm text-amber-800 dark:text-amber-200">
@@ -516,7 +542,7 @@ export default async function ItineraryPage({
                   url: i.photoUrl!,
                   caption: i.name,
                   label: `Day ${day}`,
-                  href: i.placeSlug ? placeHref(it.destination.slug, i.placeSlug) : undefined,
+                  href: stopHref(i),
                   card: (
                     <div className="max-h-[60vh] overflow-y-auto">
                       <p className="eyebrow">
@@ -533,9 +559,9 @@ export default async function ItineraryPage({
                         </p>
                       )}
                       {i.blurb && <p className="mt-2 text-sm text-muted">{i.blurb}</p>}
-                      {i.placeSlug && (
+                      {stopHref(i) && (
                         <Link
-                          href={placeHref(it.destination.slug, i.placeSlug)}
+                          href={stopHref(i)!}
                           className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
                         >
                           Open place <ArrowRight className="size-4" aria-hidden />
@@ -795,7 +821,7 @@ function DayTimeline({
                               </>
                             }
                           >
-                            <StopCard item={item} destination={destination} leg={leg} />
+                            <StopCard item={item} leg={leg} />
                           </StopDetails>
                           {/* "Skip it" stays out of the whole-route bundle, but the traveller can still add it. */}
                           <div className="shrink-0 pt-3">

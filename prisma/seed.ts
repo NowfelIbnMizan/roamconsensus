@@ -72,6 +72,8 @@ const Destination = z.object({
     .array(z.object({ topic: z.string(), title: z.string(), body: z.string(), sourceUrl: url.optional() }))
     .default([]),
   sample: z.boolean().default(false),
+  /** false: holds a country's multi-city trips; no city page (see Destination.listed). */
+  listed: z.boolean().default(true),
   places: z.array(PlaceData),
   creators: z.array(CreatorData),
   itineraries: z.array(ItineraryData),
@@ -149,6 +151,17 @@ async function addNew(vendors: z.infer<typeof Vendors>, destinations: Data[]) {
     for (const p of places)
       if (!placeIds.has(p.slug) && (needed.has(p.slug) || newDestination))
         placeIds.set(p.slug, (await db.place.create({ data: { ...p, destinationId: dest.id } })).id);
+    // Stops a multi-city trip borrows from a city's file. The city loads first (unlisted files come last).
+    for (const it of todo)
+      for (const i of it.items)
+        if (i.city && i.place && !placeIds.has(`${i.city}/${i.place}`)) {
+          let row = await db.place.findFirst({ where: { slug: i.place, destination: { slug: i.city } } });
+          // A place added to the city's file just for this trip: create it in that city.
+          const data = destinations.find((x) => x.slug === i.city)?.places.find((x) => x.slug === i.place);
+          const city = await db.destination.findUnique({ where: { slug: i.city } });
+          if (!row && data && city) row = await db.place.create({ data: { ...data, destinationId: city.id } });
+          if (row) placeIds.set(`${i.city}/${i.place}`, row.id);
+        }
 
     const creatorIds = new Map((await db.creator.findMany()).map((c) => [c.handle, c.id]));
     for (const c of creators)
@@ -186,7 +199,10 @@ async function main() {
   const destDir = path.join(dataDir, "destinations");
   const destinations = readdirSync(destDir)
     .filter((f) => f.endsWith(".json"))
-    .map((f) => load(Destination, path.join(destDir, f)));
+    .map((f) => load(Destination, path.join(destDir, f)))
+    // Multi-city trip files borrow places from city files, so cities load first.
+    .sort((a, b) => Number(b.listed) - Number(a.listed));
+  const placesByCity = new Map(destinations.map((d) => [d.slug, new Set(d.places.map((p) => p.slug))]));
 
   // Check cross-references before touching the database, so a typo fails the build with a clear message.
   const vendorSlugs = new Set(vendors.map((v) => v.slug));
@@ -205,8 +221,8 @@ async function main() {
       if (!creators.has(it.creator))
         problems.push(`${d.slug} ${it.slug}: creator "${it.creator}" not in this file's creators`);
       for (const item of it.items) {
-        if (item.place && !places.has(item.place))
-          problems.push(`${d.slug} ${it.slug} "${item.name}": unknown place "${item.place}"`);
+        if (item.place && !(item.city ? placesByCity.get(item.city) : places)?.has(item.place))
+          problems.push(`${d.slug} ${it.slug} "${item.name}": unknown place "${item.city ? `${item.city}/` : ""}${item.place}"`);
         if (item.vendor && !vendorSlugs.has(item.vendor))
           problems.push(`${d.slug} ${it.slug} "${item.name}": unknown vendor "${item.vendor}"`);
         if ((item.ourUrl || item.creatorUrl) && !item.vendor)
@@ -245,6 +261,7 @@ async function main() {
   }
 
   const creatorIds = new Map<string, string>();
+  const allPlaceIds = new Map<string, string>(); // "city/place" -> id, for multi-city trips
   for (const d of destinations) {
     const { places, creators, itineraries, sample, months, tips, ...fields } = d;
     const dest = await db.destination.upsert({
@@ -280,7 +297,9 @@ async function main() {
         update: fields,
       });
       placeIds.set(p.slug, row.id);
+      allPlaceIds.set(`${d.slug}/${p.slug}`, row.id);
     }
+    for (const [key, id] of allPlaceIds) if (key.includes("/")) placeIds.set(key, id);
 
     for (const c of creators) {
       const row = await db.creator.upsert({ where: { handle: c.handle }, create: c, update: c });

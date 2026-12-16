@@ -1,0 +1,312 @@
+{
+  "slug": "vietnam-trips",
+  "name": "Vietnam",
+  "country": "Vietnam",
+  "listed": false,
+  "summary": "Multi-city Vietnam trips from travel creators.",
+  "months": [],
+  "tips": [],
+  "places": [
+    {
+      "slug": "trang-an",
+      "name": "Trang An",
+      "category": "EXPERIENCE",
+      "area": "Ninh Binh",
+      "blurb": "Rowing-boat trips through limestone karsts and caves.",
+      "tip": "Boats take up to four people; rides run up to three hours.",
+      "lat": 20.25943,
+      "lng": 105.91316,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "tam-coc",
+      "name": "Tam Coc",
+      "category": "EXPERIENCE",
+      "area": "Ninh Binh",
+      "blurb": "River through rice fields between limestone cliffs.",
+      "lat": 20.21601,
+      "lng": 105.93262,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "paradise-cave",
+      "name": "Paradise Cave",
+      "category": "EXPERIENCE",
+      "area": "Phong Nha",
+      "blurb": "31 km cave with a boardwalk through huge chambers.",
+      "lat": 17.5192,
+      "lng": 106.22304,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "hue-imperial-city",
+      "name": "Imperial City",
+      "category": "EXPERIENCE",
+      "area": "Hue",
+      "blurb": "The Nguyen emperors' walled citadel and palaces.",
+      "lat": 16.46953,
+      "lng": 107.57743,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "nha-trang-beach",
+      "name": "Nha Trang Beach",
+      "category": "EXPERIENCE",
+      "area": "Nha Trang",
+      "blurb": "City beach along Tran Phu.",
+      "lat": 12.23631,
+      "lng": 109.19791,
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "creators": [
+    {
+      "handle": "timetravelturtle",
+      "name": "Time Travel Turtle",
+      "platform": "BLOG",
+      "profileUrl": "https://www.timetravelturtle.com",
+      "bio": "Michael Turtle's travel blog on culture and history."
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "vietnam-2-weeks-timetravelturtle",
+      "title": "2 weeks in Vietnam",
+      "summary": "Time Travel Turtle's north-to-south fortnight: Hanoi, a night on Ha Long Bay, Trang An's boats, Paradise Cave at Phong Nha, Hue's Imperial City, Hoi An and My Son, a beach day in Nha Trang, then Saigon and the Cu Chi Tunnels. Mostly by train.",
+      "tier": "BUDGET",
+      "days": 14,
+      "creator": "timetravelturtle",
+      "sourceUrl": "https://www.timetravelturtle.com/vietnam/two-week-itinerary-vietnam",
+      "items": [
+        {
+          "day": 1,
+          "name": "Ho Chi Minh Mausoleum",
+          "category": "EXPERIENCE",
+          "place": "ho-chi-minh-mausoleum",
+          "city": "hanoi",
+          "price": 0.0,
+          "priceSource": "https://www.timetravelturtle.com/vietnam/things-to-do-in-hanoi/",
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Vietnam Military History Museum",
+          "category": "EXPERIENCE",
+          "place": "vietnam-military-history-museum",
+          "city": "hanoi",
+          "price": 1.55,
+          "priceSource": "https://www.timetravelturtle.com/vietnam/things-to-do-in-hanoi/",
+          "priceNote": "40,000 VND per adult (creator: USD $1.5)"
+        },
+        {
+          "day": 1,
+          "name": "Imperial Citadel of Thang Long",
+          "category": "EXPERIENCE",
+          "place": "imperial-citadel-of-thang-long",
+          "city": "hanoi",
+          "price": 3.86,
+          "priceSource": "https://www.timetravelturtle.com/vietnam/things-to-do-in-hanoi/",
+          "priceNote": "100,000 VND per adult (creator: VND 30,000)"
+        },
+        {
+          "day": 1,
+          "name": "Temple of Literature",
+          "category": "EXPERIENCE",
+          "place": "temple-of-literature",
+          "city": "hanoi",
+          "price": 2.7,
+          "priceSource": "https://www.timetravelturtle.com/vietnam/things-to-do-in-hanoi/",
+          "priceNote": "70,000 VND per adult"
+        },
+        {
+          "day": 1,
+          "name": "Vietnam Fine Arts Museum",
+          "category": "EXPERIENCE",
+          "place": "vietnam-fine-arts-museum",
+          "city": "hanoi"
+        },
+        {
+          "day": 1,
+          "name": "Hoa Lo Prison",
+          "category": "EXPERIENCE",
+          "place": "hoa-lo-prison",
+          "city": "hanoi",
+          "price": 1.93,
+          "priceSource": "https://www.timetravelturtle.com/vietnam/things-to-do-in-hanoi/",
+          "priceNote": "50,000 VND per adult"
+        },
+        {
+          "day": 1,
+          "name": "Bia Hoi Corner",
+          "category": "FOOD",
+          "note": "Fresh beer on tiny stools",
+          "place": "ta-hien-beer-street",
+          "city": "hanoi",
+          "price": 0.2,
+          "priceNote": "creator: about 5,000 VND a beer"
+        },
+        {
+          "day": 2,
+          "name": "Food tour, bike tour or French Quarter cafes",
+          "category": "EXPERIENCE",
+          "note": "The creator's picks for a second Hanoi day"
+        },
+        {
+          "day": 3,
+          "name": "Ha Long Bay junk boat",
+          "category": "EXPERIENCE",
+          "note": "One night on board",
+          "place": "ha-long-bay",
+          "city": "hanoi",
+          "price": 46.5,
+          "priceSource": "https://www.taketours.com/hanoi/ha-long-bay-full-day-boat-cruise-846-5189.html",
+          "priceNote": "day trip from US$46.50"
+        },
+        {
+          "day": 4,
+          "name": "Back to Hanoi",
+          "category": "TRANSIT"
+        },
+        {
+          "day": 5,
+          "name": "Train to Ninh Binh",
+          "category": "TRANSIT",
+          "note": "19:30 (arrives 21:32) or 06:00 (arrives 08:14)"
+        },
+        {
+          "day": 5,
+          "name": "Trang An",
+          "category": "EXPERIENCE",
+          "note": "Boat ride up to three hours",
+          "place": "trang-an"
+        },
+        {
+          "day": 5,
+          "name": "Tam Coc",
+          "category": "EXPERIENCE",
+          "place": "tam-coc"
+        },
+        {
+          "day": 6,
+          "name": "Train to Dong Hoi, bus to Phong Nha",
+          "category": "TRANSIT",
+          "note": "The 08:27 train, then a local bus"
+        },
+        {
+          "day": 7,
+          "name": "Paradise Cave",
+          "category": "EXPERIENCE",
+          "note": "The highlight; a tour is recommended",
+          "place": "paradise-cave"
+        },
+        {
+          "day": 8,
+          "name": "Train to Hue",
+          "category": "TRANSIT",
+          "note": "From Dong Hoi at 5:00, 6:42 or 07:45 (arrives 10:47)"
+        },
+        {
+          "day": 8,
+          "name": "Imperial City",
+          "category": "EXPERIENCE",
+          "note": "A half-day guided tour is worth it",
+          "place": "hue-imperial-city"
+        },
+        {
+          "day": 9,
+          "name": "Train to Da Nang, yellow bus to Hoi An",
+          "category": "TRANSIT",
+          "note": "08:45 train",
+          "price": 0.77,
+          "priceNote": "creator: about 20,000 VND for the bus"
+        },
+        {
+          "day": 9,
+          "name": "Hoi An Old Town",
+          "category": "EXPERIENCE",
+          "note": "Fishing, underwater walking, rice farms or lantern making",
+          "place": "hoi-an-old-town",
+          "city": "hoi-an"
+        },
+        {
+          "day": 10,
+          "name": "My Son Sanctuary tour",
+          "category": "EXPERIENCE",
+          "place": "my-son-sanctuary",
+          "city": "hoi-an"
+        },
+        {
+          "day": 10,
+          "name": "Overnight train to Nha Trang",
+          "category": "TRANSIT",
+          "note": "23:03 from Da Nang, arrives 09:09"
+        },
+        {
+          "day": 11,
+          "name": "Nha Trang Beach",
+          "category": "EXPERIENCE",
+          "note": "Beach day",
+          "place": "nha-trang-beach",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 12,
+          "name": "Train to Ho Chi Minh City",
+          "category": "TRANSIT",
+          "note": "09:16, arrives 17:35"
+        },
+        {
+          "day": 13,
+          "name": "Reunification Palace",
+          "category": "EXPERIENCE",
+          "place": "independence-palace",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 13,
+          "name": "Ben Thanh Market",
+          "category": "EXPERIENCE",
+          "place": "ben-thanh-market",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 13,
+          "name": "War Remnants Museum",
+          "category": "EXPERIENCE",
+          "place": "war-remnants-museum",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 13,
+          "name": "Museum of Vietnamese History",
+          "category": "EXPERIENCE",
+          "place": "museum-of-vietnamese-history",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 13,
+          "name": "Ho Chi Minh Museum",
+          "category": "EXPERIENCE",
+          "place": "ho-chi-minh-museum",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 13,
+          "name": "City Hall",
+          "category": "EXPERIENCE",
+          "place": "hcmc-city-hall",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 14,
+          "name": "Cu Chi Tunnels",
+          "category": "EXPERIENCE",
+          "note": "Or a Mekong Delta day trip",
+          "place": "cu-chi-tunnels",
+          "city": "ho-chi-minh-city"
+        }
+      ]
+    }
+  ]
+}

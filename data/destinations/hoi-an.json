@@ -1,0 +1,571 @@
+{
+  "slug": "hoi-an",
+  "name": "Hoi An",
+  "country": "Vietnam",
+  "summary": "A lantern-lit old trading port of yellow shophouses, the Japanese Covered Bridge and tailors, with An Bang Beach, Tra Que's vegetable gardens and the My Son ruins close by.",
+  "climateSourceUrl": "https://en.wikipedia.org/wiki/Da_Nang",
+  "months": [
+    {
+      "month": 1,
+      "highC": 25,
+      "lowC": 19,
+      "rainMm": 82,
+      "note": "Mild and often grey; some rain left over from the wet season."
+    },
+    {
+      "month": 2,
+      "highC": 26,
+      "lowC": 20,
+      "rainMm": 24,
+      "note": "Dry season starts: pleasant and mostly dry. Tet (Lunar New Year) can fall now."
+    },
+    {
+      "month": 3,
+      "highC": 28,
+      "lowC": 22,
+      "rainMm": 25,
+      "note": "Dry and warm, one of the nicest months."
+    },
+    {
+      "month": 4,
+      "highC": 31,
+      "lowC": 24,
+      "rainMm": 35,
+      "note": "Hot, dry and sunny; good beach weather."
+    },
+    {
+      "month": 5,
+      "highC": 33,
+      "lowC": 25,
+      "rainMm": 81,
+      "note": "Hot and mostly dry; beach season."
+    },
+    {
+      "month": 6,
+      "highC": 35,
+      "lowC": 26,
+      "rainMm": 83,
+      "note": "Hottest month, mostly dry."
+    },
+    {
+      "month": 7,
+      "highC": 34,
+      "lowC": 26,
+      "rainMm": 93,
+      "note": "Very hot; still mostly dry."
+    },
+    {
+      "month": 8,
+      "highC": 34,
+      "lowC": 26,
+      "rainMm": 141,
+      "note": "Hot, with afternoon showers starting."
+    },
+    {
+      "month": 9,
+      "highC": 32,
+      "lowC": 25,
+      "rainMm": 351,
+      "note": "Wet season begins; heavy rain and storm risk."
+    },
+    {
+      "month": 10,
+      "highC": 30,
+      "lowC": 24,
+      "rainMm": 628,
+      "note": "Wettest month; the Old Town can flood and typhoons are possible."
+    },
+    {
+      "month": 11,
+      "highC": 27,
+      "lowC": 22,
+      "rainMm": 448,
+      "note": "Still very wet; flooding and storms possible."
+    },
+    {
+      "month": 12,
+      "highC": 25,
+      "lowC": 20,
+      "rainMm": 218,
+      "note": "Cooler, wet and grey."
+    }
+  ],
+  "tips": [
+    {
+      "topic": "Entry",
+      "title": "90-day e-visa for all nationalities",
+      "body": "Vietnam's e-visa allows stays of up to 90 days from your declared entry date, with single or multiple entry. The state fee is USD 25 for single entry and USD 50 for multiple entry, and it is non-refundable. Apply only on the official portal, evisa.xuatnhapcanh.gov.vn.",
+      "sourceUrl": "https://vietcetera.com/en/vietnam-visa-immigration-master-guide-2026-comprehensive-legal-practical-framework"
+    },
+    {
+      "topic": "Entry",
+      "title": "45-day visa-free entry for 12 countries",
+      "body": "Citizens of Germany, France, Italy, Spain, the UK, Russia, Japan, South Korea, Denmark, Sweden, Norway and Finland can stay up to 45 days without a visa. This exemption under Resolution 44/NQ-CP runs from 15 March 2025 to 14 March 2028. For a longer stay, get the 90-day e-visa.",
+      "sourceUrl": "https://vietcetera.com/en/vietnam-visa-immigration-master-guide-2026-comprehensive-legal-practical-framework"
+    },
+    {
+      "topic": "Entry",
+      "title": "ASEAN visa-free stays",
+      "body": "Ordinary passport holders from Singapore, Thailand, Malaysia, Indonesia, Cambodia and Laos get 30 days visa-free. Philippine citizens get 21 days, and citizens of Brunei and Myanmar get 14 days.",
+      "sourceUrl": "https://vietcetera.com/en/vietnam-visa-immigration-master-guide-2026-comprehensive-legal-practical-framework"
+    },
+    {
+      "topic": "Entry",
+      "title": "Your hotel registers you with police",
+      "body": "Accommodation providers must report foreign guests to local police within 12 hours of arrival. Hotels usually do this at check-in using your passport. If you stay in a private home, make sure the host registers you.",
+      "sourceUrl": "https://vietcetera.com/en/vietnam-visa-immigration-master-guide-2026-comprehensive-legal-practical-framework"
+    },
+    {
+      "topic": "Safety",
+      "title": "Cross the street at a steady pace",
+      "body": "Walk at a slow, steady pace and don't run or stop suddenly: motorbikes flow around you. Look both ways, even on one-way streets.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Transport",
+      "title": "Use Grab instead of street taxis",
+      "body": "Grab shows the price up front, so there's no bargaining or fast meter. Check the licence plate matches the app, and don't let a driver cancel the trip partway.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Money",
+      "title": "Check your 500,000 and 20,000 notes",
+      "body": "The 500,000 dong note (about US$19) and the 20,000 note (about US$0.75) are almost the same colour. Count your change, and keep big and small notes apart.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Money",
+      "title": "Carry small notes",
+      "body": "Cash is still the norm for street food, markets and some taxis, and many vendors can't change big notes. ATMs are easy to find in the city.",
+      "sourceUrl": "https://www.eskimo.travel/blog/travel-tips-for-first-time-visiting-vietnam"
+    },
+    {
+      "topic": "Health",
+      "title": "Don't drink the tap water",
+      "body": "Tap water isn't safe to drink. Bottled and filtered water is cheap and sold everywhere.",
+      "sourceUrl": "https://www.eskimo.travel/blog/travel-tips-for-first-time-visiting-vietnam"
+    },
+    {
+      "topic": "Etiquette",
+      "title": "Dress for temples",
+      "body": "Cover shoulders and knees, take off your shoes, hat and sunglasses, and don't touch religious objects. Walk clockwise around altars.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Safety",
+      "title": "Never leave your passport as a deposit",
+      "body": "If you rent a motorbike, check it for damage before you ride off and don't hand over your passport as security.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Shopping",
+      "title": "Haggle with a smile",
+      "body": "At markets, counter at about half the first price, stay friendly, and walk away if you can't agree.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Tickets",
+      "title": "Buy the Old Town ticket",
+      "body": "Entry to the Ancient Town is ticketed: 80,000 VND covers the Japanese Covered Bridge or Quan Cong Temple plus two more sites; 120,000 VND adds the museums and three more sites. Keep the stub; it lasts up to three days.",
+      "sourceUrl": "https://danangfantasticity.com/en/discovery/hoi-an-ancient-town-entrance-tickets-2026"
+    },
+    {
+      "topic": "Transport",
+      "title": "Old Town is walking-only at set hours",
+      "body": "The Ancient Town is a pedestrian and bicycle zone from 9am to 9:30pm in summer (9pm in winter). Bikes are the cheapest way round; motorbikes are kept out of the centre in those hours.",
+      "sourceUrl": "https://danangfantasticity.com/en/discovery/hoi-an-ancient-town-entrance-tickets-2026"
+    },
+    {
+      "topic": "Weather",
+      "title": "Come between February and July",
+      "body": "The dry season runs February to July. The monsoon from September to January brings floods in the Old Town and typhoon risk.",
+      "sourceUrl": "https://www.thebrokebackpacker.com/hoi-an-itinerary/"
+    },
+    {
+      "topic": "Shopping",
+      "title": "Give a tailor 48 hours",
+      "body": "Most tailors need at least 48 hours for a fitting and changes, so order early in your stay. A men's shirt runs about USD 25 and a suit about USD 100.",
+      "sourceUrl": "https://www.thebrokebackpacker.com/hoi-an-itinerary/"
+    }
+  ],
+  "places": [
+    {
+      "slug": "hoi-an-old-town",
+      "name": "Hoi An Ancient Town",
+      "category": "EXPERIENCE",
+      "area": "Old Town",
+      "blurb": "UNESCO-listed trading port of shophouses, assembly halls and lanterns.",
+      "lat": 15.87713,
+      "lng": 108.32866,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "japanese-covered-bridge",
+      "name": "Japanese Covered Bridge",
+      "category": "EXPERIENCE",
+      "area": "Old Town",
+      "blurb": "17th-century covered bridge, the symbol of Hoi An.",
+      "lat": 15.87715,
+      "lng": 108.326,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "well-coffee-hoi-an",
+      "name": "Well Coffee & Restaurant",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Cafe and restaurant in the Old Town.",
+      "lat": 15.87685,
+      "lng": 108.32677,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "hoi-an-central-market",
+      "name": "Hoi An Central Market",
+      "category": "EXPERIENCE",
+      "area": "Old Town",
+      "blurb": "Riverside food and produce market, with a fish market behind it.",
+      "tip": "Open 5am to 4pm.",
+      "lat": 15.87682,
+      "lng": 108.33134,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "bazar-cafe-hoi-an",
+      "name": "Bazar Cafe & Restaurant",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Cafe and restaurant near the market.",
+      "lat": 15.8775,
+      "lng": 108.33105,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "nha-hang-khoai-tay",
+      "name": "Nha Hang Khoai Tay",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Restaurant near The Angel Spa.",
+      "lat": 15.87518,
+      "lng": 108.32555,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "thu-bon-river",
+      "name": "Thu Bon River",
+      "category": "EXPERIENCE",
+      "area": "Old Town",
+      "blurb": "The river along the Old Town; lantern boats at night.",
+      "lat": 15.86849,
+      "lng": 108.34644,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "cao-cao-grasshopper",
+      "name": "Cao Cao Grasshopper",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Riverside bar and restaurant.",
+      "lat": 15.89743,
+      "lng": 108.36563,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "an-bang-beach",
+      "name": "An Bang Beach",
+      "category": "EXPERIENCE",
+      "area": "An Bang",
+      "blurb": "Sandy beach 4 km from the Old Town.",
+      "lat": 15.90475,
+      "lng": 108.34803,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "vys-market-restaurant",
+      "name": "Vy's Market Restaurant",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Food-court restaurant with Hoi An street dishes and a cooking school.",
+      "lat": 15.87574,
+      "lng": 108.32604,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "tra-que-village",
+      "name": "Tra Que Village",
+      "category": "EXPERIENCE",
+      "area": "Tra Que",
+      "blurb": "Herb and vegetable growing village in the countryside.",
+      "lat": 15.90271,
+      "lng": 108.33602,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "hoi-an-museum",
+      "name": "Hoi An Museum of History and Culture",
+      "category": "EXPERIENCE",
+      "area": "Old Town",
+      "blurb": "Small museum of the town's history.",
+      "tip": "Open 7am to 5:30pm; on the Old Town ticket.",
+      "lat": 15.8803,
+      "lng": 108.32947,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "ganesh-hoi-an",
+      "name": "Ganesh Indian Restaurant",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Indian restaurant.",
+      "lat": 15.87915,
+      "lng": 108.33508,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "soul-beach-hoi-an",
+      "name": "Soul Beach Bar and Restaurant",
+      "category": "FOOD",
+      "area": "An Bang",
+      "blurb": "Beach bar and restaurant.",
+      "tip": "Open 7:30am to 11pm.",
+      "lat": 15.91354,
+      "lng": 108.34064,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "bay-mau-coconut-forest",
+      "name": "Bay Mau Coconut Forest",
+      "category": "EXPERIENCE",
+      "area": "Cam Thanh",
+      "blurb": "Nipa palm waterways: basket boats, kayaks and paddleboards.",
+      "lat": 15.87409,
+      "lng": 108.37168,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "white-marble-wine-bar",
+      "name": "White Marble Wine Bar",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Wine bar in an old shophouse.",
+      "lat": 15.87644,
+      "lng": 108.32855,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "my-son-sanctuary",
+      "name": "My Son Sanctuary",
+      "category": "EXPERIENCE",
+      "area": "Duy Xuyen",
+      "blurb": "Ruined Cham temple towers in the jungle, an hour from Hoi An.",
+      "lat": 15.76552,
+      "lng": 108.12345,
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "creators": [
+    {
+      "handle": "thebrokebackpacker",
+      "name": "The Broke Backpacker",
+      "platform": "BLOG",
+      "profileUrl": "https://www.thebrokebackpacker.com",
+      "bio": "Budget backpacking travel blog."
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "hoi-an-3-days-thebrokebackpacker",
+      "title": "3 days in Hoi An",
+      "summary": "The Broke Backpacker's Hoi An: the Old Town, market, a spa and the river on day one; An Bang Beach, a tailor, Tra Que's gardens and the museum on day two; then the coconut forest, bars and the Covered Bridge.",
+      "tier": "BACKPACKER",
+      "days": 3,
+      "creator": "thebrokebackpacker",
+      "sourceUrl": "https://www.thebrokebackpacker.com/hoi-an-itinerary/",
+      "items": [
+        {
+          "day": 1,
+          "name": "Tribee Cham Hostel",
+          "category": "STAY",
+          "note": "Free breakfast"
+        },
+        {
+          "day": 1,
+          "name": "Hoi An Old Town",
+          "category": "EXPERIENCE",
+          "note": "Pick any 5 of 22 heritage sites",
+          "place": "hoi-an-old-town",
+          "city": "hoi-an",
+          "price": 5,
+          "priceNote": "creator: USD 5 ticket"
+        },
+        {
+          "day": 1,
+          "name": "Well Coffee & Restaurant",
+          "category": "FOOD",
+          "place": "well-coffee-hoi-an",
+          "city": "hoi-an"
+        },
+        {
+          "day": 1,
+          "name": "Hoi An Central Market",
+          "category": "EXPERIENCE",
+          "note": "Free; see the fish market too",
+          "place": "hoi-an-central-market",
+          "city": "hoi-an",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Bazar Cafe & Restaurant",
+          "category": "FOOD",
+          "place": "bazar-cafe-hoi-an",
+          "city": "hoi-an"
+        },
+        {
+          "day": 1,
+          "name": "The Angel Spa",
+          "category": "EXPERIENCE",
+          "note": "Massages from USD 7",
+          "price": 7,
+          "priceNote": "creator: from USD 7"
+        },
+        {
+          "day": 1,
+          "name": "Nha Hang Khoai Tay",
+          "category": "FOOD",
+          "place": "nha-hang-khoai-tay",
+          "city": "hoi-an"
+        },
+        {
+          "day": 1,
+          "name": "Vietnamese cooking class",
+          "category": "EXPERIENCE",
+          "note": "Half-day classes run USD 28 to 70",
+          "price": 30,
+          "priceNote": "creator: about USD 30"
+        },
+        {
+          "day": 1,
+          "name": "Thu Bon River",
+          "category": "EXPERIENCE",
+          "note": "Free to stroll; night river cruises too",
+          "place": "thu-bon-river",
+          "city": "hoi-an",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Cao Cao Grasshopper",
+          "category": "FOOD",
+          "note": "Drinks by the river",
+          "place": "cao-cao-grasshopper",
+          "city": "hoi-an"
+        },
+        {
+          "day": 2,
+          "name": "An Bang Beach",
+          "category": "EXPERIENCE",
+          "place": "an-bang-beach",
+          "city": "hoi-an",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 2,
+          "name": "The Fisherman Vegan Restaurant",
+          "category": "FOOD"
+        },
+        {
+          "day": 2,
+          "name": "Tailor fitting",
+          "category": "EXPERIENCE",
+          "note": "Most tailors need 48 hours",
+          "price": 25,
+          "priceNote": "creator: about USD 25 for a men's shirt"
+        },
+        {
+          "day": 2,
+          "name": "Vy's Market Restaurant",
+          "category": "FOOD",
+          "place": "vys-market-restaurant",
+          "city": "hoi-an"
+        },
+        {
+          "day": 2,
+          "name": "Tra Que Village",
+          "category": "EXPERIENCE",
+          "note": "Countryside by bike",
+          "place": "tra-que-village",
+          "city": "hoi-an",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 2,
+          "name": "Kumquat BBQ Restaurant",
+          "category": "FOOD"
+        },
+        {
+          "day": 2,
+          "name": "Hoi An Museum of History and Culture",
+          "category": "EXPERIENCE",
+          "note": "On the Old Town ticket",
+          "place": "hoi-an-museum",
+          "city": "hoi-an"
+        },
+        {
+          "day": 2,
+          "name": "Ganesh Indian Restaurant",
+          "category": "FOOD",
+          "place": "ganesh-hoi-an",
+          "city": "hoi-an"
+        },
+        {
+          "day": 2,
+          "name": "Soul Beach",
+          "category": "FOOD",
+          "note": "Fresh prawn spring rolls",
+          "place": "soul-beach-hoi-an",
+          "city": "hoi-an",
+          "price": 3,
+          "priceNote": "creator: USD 3 for spring rolls"
+        },
+        {
+          "day": 3,
+          "name": "Nipa palms on the Thu Bon",
+          "category": "EXPERIENCE",
+          "note": "Kayak, paddleboard or join a fishing trip",
+          "place": "bay-mau-coconut-forest",
+          "city": "hoi-an"
+        },
+        {
+          "day": 3,
+          "name": "Japanese Covered Bridge",
+          "category": "EXPERIENCE",
+          "note": "Always open",
+          "place": "japanese-covered-bridge",
+          "city": "hoi-an"
+        },
+        {
+          "day": 3,
+          "name": "White Marble Wine Bar",
+          "category": "FOOD",
+          "place": "white-marble-wine-bar",
+          "city": "hoi-an"
+        },
+        {
+          "day": 3,
+          "name": "Before and Now",
+          "category": "FOOD"
+        },
+        {
+          "day": 3,
+          "name": "Tiger Tiger Bar",
+          "category": "FOOD"
+        }
+      ]
+    }
+  ]
+}

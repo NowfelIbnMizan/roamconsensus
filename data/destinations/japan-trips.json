@@ -1,0 +1,1161 @@
+{
+  "slug": "japan-trips",
+  "name": "Japan",
+  "country": "Japan",
+  "listed": false,
+  "summary": "Multi-city Japan trips from travel creators.",
+  "months": [],
+  "tips": [],
+  "places": [
+    {
+      "slug": "midorian-nikko",
+      "name": "Midorian",
+      "category": "STAY",
+      "area": "Nikko",
+      "blurb": "Guest house in Nikko.",
+      "lat": 36.75928,
+      "lng": 139.58249,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "shinkyo-bridge",
+      "name": "Shinkyo Bridge",
+      "category": "EXPERIENCE",
+      "area": "Nikko",
+      "blurb": "Red lacquered bridge at the entrance to Nikko's shrines.",
+      "lat": 36.75337,
+      "lng": 139.604,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "kanmangafuchi-abyss",
+      "name": "Kanmangafuchi Abyss",
+      "category": "EXPERIENCE",
+      "area": "Nikko",
+      "blurb": "Riverside walk past a row of stone Jizo statues.",
+      "lat": 36.74917,
+      "lng": 139.5896,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "nikko-toshogu",
+      "name": "Nikko Toshogu",
+      "category": "EXPERIENCE",
+      "area": "Nikko",
+      "blurb": "Lavishly carved shrine to Tokugawa Ieyasu.",
+      "lat": 36.75809,
+      "lng": 139.59875,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "nikko-gojunoto",
+      "name": "Nikko Toshogu Five-Storied Pagoda",
+      "category": "EXPERIENCE",
+      "area": "Nikko",
+      "blurb": "Five-storey pagoda at the entrance to Toshogu.",
+      "lat": 36.7565,
+      "lng": 139.5992,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "kegon-falls",
+      "name": "Kegon Falls",
+      "category": "EXPERIENCE",
+      "area": "Nikko",
+      "blurb": "97 m waterfall from Lake Chuzenji.",
+      "lat": 36.73809,
+      "lng": 139.50194,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "akechidaira-ropeway",
+      "name": "Akechidaira Ropeway",
+      "category": "EXPERIENCE",
+      "area": "Nikko",
+      "blurb": "Short ropeway to a viewpoint over Kegon Falls and Lake Chuzenji.",
+      "lat": 36.73749,
+      "lng": 139.51451,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "rinnoji",
+      "name": "Nikkozan Rinnoji",
+      "category": "EXPERIENCE",
+      "area": "Nikko",
+      "blurb": "Nikko's main Buddhist temple.",
+      "lat": 36.75517,
+      "lng": 139.60053,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "samurise-kura",
+      "name": "SAMURISE KURA",
+      "category": "STAY",
+      "area": "Kawaguchiko",
+      "blurb": "Hotel near Lake Kawaguchi.",
+      "lat": 35.49911,
+      "lng": 138.77033,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "chureito-pagoda",
+      "name": "Chureito Pagoda",
+      "category": "EXPERIENCE",
+      "area": "Kawaguchiko",
+      "blurb": "Five-storey pagoda with the classic view of Mount Fuji.",
+      "lat": 35.50126,
+      "lng": 138.80139,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "kawaguchiko-tenjozan-park",
+      "name": "Kawaguchiko Tenjozan Park",
+      "category": "EXPERIENCE",
+      "area": "Kawaguchiko",
+      "blurb": "Hilltop park reached by the Kachi Kachi ropeway, facing Fuji.",
+      "lat": 35.50403,
+      "lng": 138.77209,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "kawaguchiko-music-forest",
+      "name": "Kawaguchiko Music Forest Museum",
+      "category": "EXPERIENCE",
+      "area": "Kawaguchiko",
+      "blurb": "European-style music-box museum and gardens on the lake.",
+      "lat": 35.52242,
+      "lng": 138.76871,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "kubota-itchiku-art-museum",
+      "name": "Itchiku Kubota Art Museum",
+      "category": "EXPERIENCE",
+      "area": "Kawaguchiko",
+      "blurb": "Museum of Kubota's dyed kimono landscapes.",
+      "lat": 35.52732,
+      "lng": 138.75983,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "saiko-iyashi-no-sato-nenba",
+      "name": "Saiko Iyashi-no-Sato Nenba",
+      "category": "EXPERIENCE",
+      "area": "Kawaguchiko",
+      "blurb": "Rebuilt thatched-roof village by Lake Sai.",
+      "lat": 35.505,
+      "lng": 138.66148,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "webase-hiroshima",
+      "name": "WeBase Hiroshima",
+      "category": "STAY",
+      "area": "Hiroshima",
+      "blurb": "Hostel and hotel near the Peace Park.",
+      "lat": 34.39015,
+      "lng": 132.45927,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "shukkeien-garden",
+      "name": "Shukkeien Garden",
+      "category": "EXPERIENCE",
+      "area": "Hiroshima",
+      "blurb": "Edo-era landscape garden.",
+      "lat": 34.40048,
+      "lng": 132.46772,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "hiroshima-castle",
+      "name": "Hiroshima Castle",
+      "category": "EXPERIENCE",
+      "area": "Hiroshima",
+      "blurb": "Rebuilt castle keep with a museum.",
+      "lat": 34.40275,
+      "lng": 132.45911,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "atomic-bomb-dome",
+      "name": "Atomic Bomb Dome",
+      "category": "EXPERIENCE",
+      "area": "Hiroshima",
+      "blurb": "Ruin left standing as a memorial to the 1945 bombing.",
+      "lat": 34.39548,
+      "lng": 132.45359,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "peace-memorial-park",
+      "name": "Peace Memorial Park",
+      "category": "EXPERIENCE",
+      "area": "Hiroshima",
+      "blurb": "Memorial park at the hypocentre.",
+      "lat": 34.39269,
+      "lng": 132.4522,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "peace-memorial-museum",
+      "name": "Hiroshima Peace Memorial Museum",
+      "category": "EXPERIENCE",
+      "area": "Hiroshima",
+      "blurb": "Museum of the bombing and its victims.",
+      "lat": 34.3915,
+      "lng": 132.45316,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "hondori",
+      "name": "Hondori",
+      "category": "EXPERIENCE",
+      "area": "Hiroshima",
+      "blurb": "Covered shopping street.",
+      "lat": 34.39352,
+      "lng": 132.45736,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "okonomi-mura",
+      "name": "Okonomimura",
+      "category": "FOOD",
+      "area": "Hiroshima",
+      "blurb": "Building of Hiroshima-style okonomiyaki counters.",
+      "lat": 34.39143,
+      "lng": 132.4619,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "itsukushima-shrine",
+      "name": "Itsukushima Shrine",
+      "category": "EXPERIENCE",
+      "area": "Miyajima",
+      "blurb": "Shrine and floating torii gate on Miyajima.",
+      "lat": 34.29599,
+      "lng": 132.31983,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "toyokuni-shrine-pagoda",
+      "name": "Toyokuni Shrine Five-Storied Pagoda",
+      "category": "EXPERIENCE",
+      "area": "Miyajima",
+      "blurb": "Red pagoda on the hill above Itsukushima.",
+      "lat": 34.2972,
+      "lng": 132.32072,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "senjokaku",
+      "name": "Senjokaku",
+      "category": "EXPERIENCE",
+      "area": "Miyajima",
+      "blurb": "Huge unfinished hall of Toyokuni Shrine.",
+      "lat": 34.29732,
+      "lng": 132.32028,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "daishoin",
+      "name": "Daisho-in",
+      "category": "EXPERIENCE",
+      "area": "Miyajima",
+      "blurb": "Temple at the foot of Mount Misen.",
+      "lat": 34.29205,
+      "lng": 132.31849,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "mount-misen-observatory",
+      "name": "Mount Misen Observatory",
+      "category": "EXPERIENCE",
+      "area": "Miyajima",
+      "blurb": "Summit lookout over the Inland Sea.",
+      "lat": 34.27982,
+      "lng": 132.31964,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "kintai-bridge",
+      "name": "Kintai Bridge",
+      "category": "EXPERIENCE",
+      "area": "Iwakuni",
+      "blurb": "Five-arched wooden bridge from 1673.",
+      "lat": 34.1676,
+      "lng": 132.17841,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "iwakuni-castle",
+      "name": "Iwakuni Castle",
+      "category": "EXPERIENCE",
+      "area": "Iwakuni",
+      "blurb": "Hilltop castle reached by ropeway.",
+      "lat": 34.17524,
+      "lng": 132.1742,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "iwakuni-shirohebi-museum",
+      "name": "Iwakuni Shirohebi Museum",
+      "category": "EXPERIENCE",
+      "area": "Iwakuni",
+      "blurb": "Museum of Iwakuni's white snakes.",
+      "lat": 34.17086,
+      "lng": 132.17556,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "kikko-park",
+      "name": "Kikko Park",
+      "category": "EXPERIENCE",
+      "area": "Iwakuni",
+      "blurb": "Park on the old castle-town grounds.",
+      "lat": 34.16997,
+      "lng": 132.17562,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "shokujidokoro-musashi",
+      "name": "Shokujidokoro Musashi",
+      "category": "FOOD",
+      "area": "Iwakuni",
+      "blurb": "Restaurant for Iwakuni sushi by the bridge.",
+      "lat": 34.16833,
+      "lng": 132.17719,
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "creators": [
+    {
+      "handle": "girlonazebra",
+      "name": "Girl on a Zebra",
+      "platform": "BLOG",
+      "profileUrl": "https://girlonazebra.com",
+      "websiteUrl": "https://girlonazebra.com",
+      "bio": "Travel blog with first-timer itineraries."
+    },
+    {
+      "handle": "bucketlistly",
+      "name": "Bucketlistly",
+      "platform": "BLOG",
+      "profileUrl": "https://www.bucketlistly.blog",
+      "bio": "Pete R.'s travel blog and photography."
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "japan-7-days-tokyo-kyoto-osaka-girlonazebra",
+      "title": "7 days in Japan: Tokyo, Kyoto and Osaka",
+      "summary": "A first-timer's week: three days in Tokyo (Shibuya, the fish markets and teamLab, Asakusa and Skytree), the bullet train to Kyoto for three days of temples, Nishiki Market and Arashiyama, then a last day in Osaka.",
+      "tier": "MIDRANGE",
+      "days": 7,
+      "creator": "girlonazebra",
+      "sourceUrl": "https://girlonazebra.com/7-days-in-japan-itinerary/",
+      "items": [
+        {
+          "day": 1,
+          "name": "Hotel Indigo Tokyo Shibuya",
+          "category": "STAY",
+          "note": "One of the creator's hotel picks",
+          "place": "hotel-indigo-shibuya",
+          "city": "tokyo"
+        },
+        {
+          "day": 1,
+          "name": "Shibuya Crossing",
+          "category": "EXPERIENCE",
+          "place": "shibuya-crossing",
+          "city": "tokyo"
+        },
+        {
+          "day": 1,
+          "name": "Shibuya Sky",
+          "category": "EXPERIENCE",
+          "place": "shibuya-sky",
+          "city": "tokyo",
+          "price": 15.79,
+          "priceSource": "https://www.japan-travel-kit.com/guides/attractions/shibuya-sky-tickets",
+          "priceNote": "2,500 JPY online; 3,000 JPY at the counter"
+        },
+        {
+          "day": 1,
+          "name": "Sushi Bar Nigirite",
+          "category": "FOOD",
+          "note": "Dinner in Shinjuku",
+          "place": "sushi-bar-nigirite",
+          "city": "tokyo"
+        },
+        {
+          "day": 1,
+          "name": "Ramen Tatsunoya",
+          "category": "FOOD",
+          "note": "Or ramen instead",
+          "place": "ramen-tatsunoya",
+          "city": "tokyo",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 2,
+          "name": "Tsukiji Fish Market",
+          "category": "EXPERIENCE",
+          "place": "tsukiji-outer-market",
+          "city": "tokyo",
+          "price": 9.49,
+          "priceSource": "https://mileasia.com/japan/tsukiji-food-guide/",
+          "priceNote": "Sushi set ¥1,500–¥4,000"
+        },
+        {
+          "day": 2,
+          "name": "Toyosu Fish Market",
+          "category": "EXPERIENCE",
+          "place": "toyosu-market",
+          "city": "tokyo",
+          "price": 0,
+          "priceSource": "https://asset.japan.travel/image/upload/v1767774751/pdf/2026_TIC/202601/2026_Toyosu_Fish_Market.pdf",
+          "priceNote": "free"
+        },
+        {
+          "day": 2,
+          "name": "teamLab Planets",
+          "category": "EXPERIENCE",
+          "place": "teamlab-planets",
+          "city": "tokyo",
+          "price": 24.0,
+          "priceSource": "https://www.teamlab.art/e/planets/",
+          "priceNote": "from 3,800 JPY per adult (creator: 3,600 JPY)"
+        },
+        {
+          "day": 3,
+          "name": "Nakamise Shopping Street",
+          "category": "EXPERIENCE",
+          "place": "nakamise-dori",
+          "city": "tokyo"
+        },
+        {
+          "day": 3,
+          "name": "Senso-ji",
+          "category": "EXPERIENCE",
+          "place": "senso-ji",
+          "city": "tokyo"
+        },
+        {
+          "day": 3,
+          "name": "Tokyo Skytree",
+          "category": "EXPERIENCE",
+          "place": "tokyo-skytree",
+          "city": "tokyo",
+          "price": 13.26,
+          "priceSource": "https://www.tokyo-skytree.jp/en/ticket/individual/",
+          "priceNote": "from 2,100 JPY per adult online, weekdays (creator: 410-770 JPY)"
+        },
+        {
+          "day": 4,
+          "name": "Shinkansen to Kyoto",
+          "category": "TRANSIT",
+          "note": "About 2.5 hours; send luggage ahead with Yamato"
+        },
+        {
+          "day": 4,
+          "name": "Tea ceremony in a kimono",
+          "category": "EXPERIENCE"
+        },
+        {
+          "day": 4,
+          "name": "Nishiki Market",
+          "category": "EXPERIENCE",
+          "place": "nishiki-market",
+          "city": "kyoto",
+          "price": 0.0,
+          "priceSource": "https://www.saltinourhair.com/japan/things-to-do-kyoto/",
+          "priceNote": "free"
+        },
+        {
+          "day": 5,
+          "name": "Yasaka Pagoda (Hokan-ji)",
+          "category": "EXPERIENCE",
+          "place": "yasaka-pagoda-hokan-ji",
+          "city": "kyoto",
+          "price": 2.53,
+          "priceSource": "https://www.saltinourhair.com/japan/things-to-do-kyoto/",
+          "priceNote": "400 JPY per adult (creator: $4)"
+        },
+        {
+          "day": 5,
+          "name": "Ninenzaka",
+          "category": "EXPERIENCE",
+          "place": "ninenzaka",
+          "city": "kyoto"
+        },
+        {
+          "day": 5,
+          "name": "Sannenzaka",
+          "category": "EXPERIENCE",
+          "place": "sannenzaka",
+          "city": "kyoto"
+        },
+        {
+          "day": 5,
+          "name": "Kiyomizu-dera",
+          "category": "EXPERIENCE",
+          "place": "kiyomizu-dera",
+          "city": "kyoto",
+          "price": 3.16,
+          "priceSource": "https://www.saltinourhair.com/japan/things-to-do-kyoto/",
+          "priceNote": "500 JPY per adult (creator: $6)"
+        },
+        {
+          "day": 6,
+          "name": "Arashiyama Bamboo Forest",
+          "category": "EXPERIENCE",
+          "place": "arashiyama-bamboo-grove",
+          "city": "kyoto",
+          "price": 0.0,
+          "priceSource": "https://www.willflyforfood.net/the-perfect-kyoto-itinerary/",
+          "priceNote": "free"
+        },
+        {
+          "day": 6,
+          "name": "Jojakko-ji",
+          "category": "EXPERIENCE",
+          "place": "jojakko-ji",
+          "city": "kyoto"
+        },
+        {
+          "day": 6,
+          "name": "Adashino Nenbutsu-ji",
+          "category": "EXPERIENCE",
+          "place": "adashino-nenbutsu-ji",
+          "city": "kyoto"
+        },
+        {
+          "day": 6,
+          "name": "Fushimi Inari Shrine",
+          "category": "EXPERIENCE",
+          "place": "fushimi-inari-taisha",
+          "city": "kyoto",
+          "price": 0.0,
+          "priceSource": "https://www.saltinourhair.com/japan/things-to-do-kyoto/",
+          "priceNote": "free (creator: $3)"
+        },
+        {
+          "day": 7,
+          "name": "Osaka Castle",
+          "category": "EXPERIENCE",
+          "place": "osaka-castle",
+          "city": "osaka",
+          "price": 7.58,
+          "priceSource": "https://www.trvlogue.com/en/osaka-castle-tickets-guide",
+          "priceNote": "1,200 JPY per adult (creator: 600 yen ($6), under-15s enter for free)"
+        },
+        {
+          "day": 7,
+          "name": "Shinsekai",
+          "category": "EXPERIENCE",
+          "place": "shinsekai",
+          "city": "osaka"
+        },
+        {
+          "day": 7,
+          "name": "Dotonbori",
+          "category": "EXPERIENCE",
+          "place": "dotonbori",
+          "city": "osaka",
+          "price": 0.0,
+          "priceSource": "https://www.thebrokebackpacker.com/osaka-itinerary/",
+          "priceNote": "free (creator: Canal boat ride is 900 yen ($9) for 12 years old and up)"
+        }
+      ]
+    },
+    {
+      "slug": "japan-2-weeks-bucketlistly",
+      "title": "2 weeks in Japan",
+      "summary": "Bucketlistly's two-week route: Tokyo, the shrines and waterfalls of Nikko, Mount Fuji from Kawaguchiko, four nights in Kyoto with a day in Osaka, then Hiroshima, Miyajima and Iwakuni. The post groups each city's sights; we spread them over its days in the order listed.",
+      "tier": "MIDRANGE",
+      "days": 14,
+      "creator": "bucketlistly",
+      "sourceUrl": "https://www.bucketlistly.blog/posts/japan-backpacking-itinerary",
+      "items": [
+        {
+          "day": 1,
+          "name": "Hotel Fukudaya",
+          "category": "STAY",
+          "note": "4 nights",
+          "place": "hotel-fukudaya",
+          "city": "tokyo",
+          "price": 106,
+          "priceSource": "https://www.kayak.com.ph/Tokyo-Hotels-Hotel-Fukudaya.366335.ksp",
+          "priceNote": "per night, lowest standard room (date-dependent)"
+        },
+        {
+          "day": 1,
+          "name": "Senso-ji",
+          "category": "EXPERIENCE",
+          "place": "senso-ji",
+          "city": "tokyo"
+        },
+        {
+          "day": 1,
+          "name": "Nakamise-dori",
+          "category": "EXPERIENCE",
+          "place": "nakamise-dori",
+          "city": "tokyo"
+        },
+        {
+          "day": 1,
+          "name": "Asakusa Culture Tourist Information Center",
+          "category": "EXPERIENCE",
+          "note": "Free observation deck",
+          "place": "asakusa-culture-center",
+          "city": "tokyo",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Akihabara",
+          "category": "EXPERIENCE",
+          "place": "akihabara",
+          "city": "tokyo"
+        },
+        {
+          "day": 1,
+          "name": "Yurakucho",
+          "category": "FOOD",
+          "note": "Dinner under the tracks",
+          "place": "yurakucho-gado-shita",
+          "city": "tokyo"
+        },
+        {
+          "day": 2,
+          "name": "Shibuya Sky",
+          "category": "EXPERIENCE",
+          "note": "Book ahead",
+          "place": "shibuya-sky",
+          "city": "tokyo",
+          "price": 15.79,
+          "priceSource": "https://www.japan-travel-kit.com/guides/attractions/shibuya-sky-tickets",
+          "priceNote": "2,500 JPY online; 3,000 JPY at the counter"
+        },
+        {
+          "day": 2,
+          "name": "Shibuya Crossing",
+          "category": "EXPERIENCE",
+          "place": "shibuya-crossing",
+          "city": "tokyo"
+        },
+        {
+          "day": 2,
+          "name": "Takeshita Street",
+          "category": "EXPERIENCE",
+          "place": "takeshita-street",
+          "city": "tokyo"
+        },
+        {
+          "day": 2,
+          "name": "Golden Gai",
+          "category": "FOOD",
+          "place": "golden-gai",
+          "city": "tokyo",
+          "price": 3.16,
+          "priceSource": "https://nightlifetokyo.com/guides/golden-gai-guide",
+          "priceNote": "bar cover ¥500–1,500"
+        },
+        {
+          "day": 2,
+          "name": "Kabukicho",
+          "category": "EXPERIENCE",
+          "place": "kabukicho",
+          "city": "tokyo"
+        },
+        {
+          "day": 3,
+          "name": "Ginza",
+          "category": "EXPERIENCE",
+          "place": "ginza",
+          "city": "tokyo"
+        },
+        {
+          "day": 3,
+          "name": "Tokyo Tower",
+          "category": "EXPERIENCE",
+          "place": "tokyo-tower",
+          "city": "tokyo",
+          "price": 9.47,
+          "priceSource": "https://en.tokyotower.co.jp/fee/",
+          "priceNote": "1,500 JPY Main Deck per adult"
+        },
+        {
+          "day": 4,
+          "name": "Tobu Limited Express to Nikko",
+          "category": "TRANSIT",
+          "note": "From Asakusa Station",
+          "price": 18.95,
+          "priceNote": "creator: about ¥3,000"
+        },
+        {
+          "day": 4,
+          "name": "Midorian",
+          "category": "STAY",
+          "note": "3 nights",
+          "place": "midorian-nikko"
+        },
+        {
+          "day": 4,
+          "name": "Shinkyo Bridge",
+          "category": "EXPERIENCE",
+          "place": "shinkyo-bridge"
+        },
+        {
+          "day": 4,
+          "name": "Kanmangafuchi Abyss",
+          "category": "EXPERIENCE",
+          "place": "kanmangafuchi-abyss"
+        },
+        {
+          "day": 4,
+          "name": "Nikko Toshogu",
+          "category": "EXPERIENCE",
+          "place": "nikko-toshogu"
+        },
+        {
+          "day": 4,
+          "name": "Nikko Gojunoto",
+          "category": "EXPERIENCE",
+          "place": "nikko-gojunoto"
+        },
+        {
+          "day": 4,
+          "name": "Nikkozan Rinnoji",
+          "category": "EXPERIENCE",
+          "place": "rinnoji"
+        },
+        {
+          "day": 5,
+          "name": "Bus to Chuzenji Onsen",
+          "category": "TRANSIT",
+          "note": "One way; a Chuzenji Onsen bus pass can work out cheaper",
+          "price": 7.89,
+          "priceNote": "creator: about ¥1,250"
+        },
+        {
+          "day": 5,
+          "name": "Kegon Falls",
+          "category": "EXPERIENCE",
+          "place": "kegon-falls"
+        },
+        {
+          "day": 5,
+          "name": "Akechidaira Ropeway",
+          "category": "EXPERIENCE",
+          "place": "akechidaira-ropeway"
+        },
+        {
+          "day": 6,
+          "name": "Train and bus to Kawaguchiko",
+          "category": "TRANSIT",
+          "note": "Tobu train to Tokyo, then the expressway bus from Shinjuku",
+          "price": 35.37,
+          "priceNote": "creator: about ¥5,600"
+        },
+        {
+          "day": 6,
+          "name": "SAMURISE KURA",
+          "category": "STAY",
+          "note": "3 nights",
+          "place": "samurise-kura"
+        },
+        {
+          "day": 6,
+          "name": "Chureito Pagoda",
+          "category": "EXPERIENCE",
+          "place": "chureito-pagoda"
+        },
+        {
+          "day": 6,
+          "name": "Kawaguchiko Tenjozan Park",
+          "category": "EXPERIENCE",
+          "place": "kawaguchiko-tenjozan-park"
+        },
+        {
+          "day": 7,
+          "name": "Kawaguchiko Music Forest Museum",
+          "category": "EXPERIENCE",
+          "place": "kawaguchiko-music-forest"
+        },
+        {
+          "day": 7,
+          "name": "Kubota Itchiku Art Museum",
+          "category": "EXPERIENCE",
+          "place": "kubota-itchiku-art-museum"
+        },
+        {
+          "day": 7,
+          "name": "Saiko Iyashi-no-Sato Nenba",
+          "category": "EXPERIENCE",
+          "place": "saiko-iyashi-no-sato-nenba"
+        },
+        {
+          "day": 8,
+          "name": "Bus and bullet train to Kyoto",
+          "category": "TRANSIT",
+          "note": "Bus to Mishima, then the shinkansen; about 4.5 hours",
+          "price": 69.48,
+          "priceNote": "creator: about ¥11,000"
+        },
+        {
+          "day": 8,
+          "name": "TUNE STAY KYOTO",
+          "category": "STAY",
+          "note": "4 nights",
+          "place": "tune-stay-kyoto",
+          "city": "kyoto"
+        },
+        {
+          "day": 8,
+          "name": "Higashi Hongan-ji",
+          "category": "EXPERIENCE",
+          "place": "higashi-hongan-ji",
+          "city": "kyoto"
+        },
+        {
+          "day": 8,
+          "name": "Nishiki Market",
+          "category": "EXPERIENCE",
+          "place": "nishiki-market",
+          "city": "kyoto",
+          "price": 0.0,
+          "priceSource": "https://www.saltinourhair.com/japan/things-to-do-kyoto/",
+          "priceNote": "free"
+        },
+        {
+          "day": 8,
+          "name": "Nijo Castle",
+          "category": "EXPERIENCE",
+          "place": "nijo-jo",
+          "city": "kyoto",
+          "price": 5.05,
+          "priceSource": "https://nijo-jocastle.city.kyoto.lg.jp/admission/fee/",
+          "priceNote": "800 JPY per adult (creator: $6 for the Nijo Castle, with an extra $4 for entrance to Ninomaru Palace)"
+        },
+        {
+          "day": 8,
+          "name": "Yasaka Shrine",
+          "category": "EXPERIENCE",
+          "place": "yasaka-shrine",
+          "city": "kyoto",
+          "price": 0.0,
+          "priceSource": "https://www.willflyforfood.net/the-perfect-kyoto-itinerary/",
+          "priceNote": "free"
+        },
+        {
+          "day": 8,
+          "name": "Maruyama Park",
+          "category": "EXPERIENCE",
+          "place": "maruyama-park",
+          "city": "kyoto",
+          "price": 0.0,
+          "priceSource": "https://www.thebrokebackpacker.com/kyoto-itinerary/",
+          "priceNote": "free"
+        },
+        {
+          "day": 9,
+          "name": "Ninenzaka",
+          "category": "EXPERIENCE",
+          "place": "ninenzaka",
+          "city": "kyoto"
+        },
+        {
+          "day": 9,
+          "name": "Sannenzaka",
+          "category": "EXPERIENCE",
+          "place": "sannenzaka",
+          "city": "kyoto"
+        },
+        {
+          "day": 9,
+          "name": "Kiyomizu-dera",
+          "category": "EXPERIENCE",
+          "place": "kiyomizu-dera",
+          "city": "kyoto",
+          "price": 3.16,
+          "priceSource": "https://www.saltinourhair.com/japan/things-to-do-kyoto/",
+          "priceNote": "500 JPY per adult (creator: $6)"
+        },
+        {
+          "day": 9,
+          "name": "Yasaka Pagoda",
+          "category": "EXPERIENCE",
+          "note": "Photo spot",
+          "place": "yasaka-pagoda-hokan-ji",
+          "city": "kyoto",
+          "price": 2.53,
+          "priceSource": "https://www.saltinourhair.com/japan/things-to-do-kyoto/",
+          "priceNote": "400 JPY per adult (creator: $4)"
+        },
+        {
+          "day": 9,
+          "name": "Gion",
+          "category": "EXPERIENCE",
+          "place": "gion",
+          "city": "kyoto"
+        },
+        {
+          "day": 9,
+          "name": "Arashiyama Bamboo Forest",
+          "category": "EXPERIENCE",
+          "place": "arashiyama-bamboo-grove",
+          "city": "kyoto",
+          "price": 0.0,
+          "priceSource": "https://www.willflyforfood.net/the-perfect-kyoto-itinerary/",
+          "priceNote": "free"
+        },
+        {
+          "day": 9,
+          "name": "Sasaya Shokudo",
+          "category": "FOOD",
+          "place": "sasaya-shokudo",
+          "city": "kyoto"
+        },
+        {
+          "day": 9,
+          "name": "Kinkaku-ji",
+          "category": "EXPERIENCE",
+          "place": "kinkaku-ji",
+          "city": "kyoto",
+          "price": 3.16,
+          "priceSource": "https://www.saltinourhair.com/japan/things-to-do-kyoto/",
+          "priceNote": "500 JPY per adult (creator: $4)"
+        },
+        {
+          "day": 10,
+          "name": "Ginkaku-ji",
+          "category": "EXPERIENCE",
+          "place": "ginkaku-ji",
+          "city": "kyoto",
+          "price": 6.32,
+          "priceSource": "https://www.shokoku-ji.jp/ginkakuji/news/%e3%80%90%e9%87%8d%e8%a6%81%e3%80%91%e3%80%80%e5%8f%82%e6%8b%9d%e5%bf%97%e7%b4%8d%e6%96%99%e6%94%b9%e5%ae%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b2026%e5%b9%b44%e6%9c%881%e6%97%a5%e3%82%88/",
+          "priceNote": "1,000 JPY per adult (creator: Free)"
+        },
+        {
+          "day": 10,
+          "name": "Philosopher's Path",
+          "category": "EXPERIENCE",
+          "place": "philosophers-path",
+          "city": "kyoto"
+        },
+        {
+          "day": 10,
+          "name": "Honen-in",
+          "category": "EXPERIENCE",
+          "place": "honen-in",
+          "city": "kyoto"
+        },
+        {
+          "day": 10,
+          "name": "Reikan-ji",
+          "category": "EXPERIENCE",
+          "place": "reikan-ji",
+          "city": "kyoto"
+        },
+        {
+          "day": 10,
+          "name": "Eikando",
+          "category": "EXPERIENCE",
+          "place": "eikando",
+          "city": "kyoto",
+          "price": 6.33,
+          "priceSource": "https://souda-kyoto.jp/guide/spot/eikando.html",
+          "priceNote": "¥1,000 entry (¥1,500 in autumn)"
+        },
+        {
+          "day": 10,
+          "name": "Heian Jingu",
+          "category": "EXPERIENCE",
+          "place": "heian-jingu",
+          "city": "kyoto"
+        },
+        {
+          "day": 10,
+          "name": "Fushimi Inari Taisha",
+          "category": "EXPERIENCE",
+          "place": "fushimi-inari-taisha",
+          "city": "kyoto",
+          "price": 0.0,
+          "priceSource": "https://www.saltinourhair.com/japan/things-to-do-kyoto/",
+          "priceNote": "free (creator: $3)"
+        },
+        {
+          "day": 11,
+          "name": "JR train to Osaka",
+          "category": "TRANSIT",
+          "note": "About 30 minutes from Kyoto Station",
+          "price": 3.79,
+          "priceNote": "creator: up to ¥600 each way"
+        },
+        {
+          "day": 11,
+          "name": "Osaka Castle",
+          "category": "EXPERIENCE",
+          "place": "osaka-castle",
+          "city": "osaka",
+          "price": 7.58,
+          "priceSource": "https://www.trvlogue.com/en/osaka-castle-tickets-guide",
+          "priceNote": "1,200 JPY per adult (creator: 600 yen ($6), under-15s enter for free)"
+        },
+        {
+          "day": 11,
+          "name": "Dotonbori",
+          "category": "EXPERIENCE",
+          "place": "dotonbori",
+          "city": "osaka",
+          "price": 0.0,
+          "priceSource": "https://www.thebrokebackpacker.com/osaka-itinerary/",
+          "priceNote": "free (creator: Canal boat ride is 900 yen ($9) for 12 years old and up)"
+        },
+        {
+          "day": 11,
+          "name": "Glico Running Man",
+          "category": "EXPERIENCE",
+          "place": "glico-running-man-sign",
+          "city": "osaka"
+        },
+        {
+          "day": 11,
+          "name": "Yakiniku Rikimaru Nanba",
+          "category": "FOOD",
+          "note": "Dinner",
+          "place": "yakiniku-rikimaru-nanba",
+          "city": "osaka"
+        },
+        {
+          "day": 12,
+          "name": "Bullet train to Hiroshima",
+          "category": "TRANSIT",
+          "note": "Kyoto to Shin-Osaka, then the shinkansen; about 2 hours",
+          "price": 63.16,
+          "priceNote": "creator: about ¥10,000"
+        },
+        {
+          "day": 12,
+          "name": "WeBase Hiroshima",
+          "category": "STAY",
+          "note": "3 nights",
+          "place": "webase-hiroshima"
+        },
+        {
+          "day": 12,
+          "name": "Shukkeien Garden",
+          "category": "EXPERIENCE",
+          "place": "shukkeien-garden"
+        },
+        {
+          "day": 12,
+          "name": "Hiroshima Castle",
+          "category": "EXPERIENCE",
+          "place": "hiroshima-castle"
+        },
+        {
+          "day": 12,
+          "name": "Atomic Bomb Dome",
+          "category": "EXPERIENCE",
+          "place": "atomic-bomb-dome"
+        },
+        {
+          "day": 12,
+          "name": "Peace Memorial Park",
+          "category": "EXPERIENCE",
+          "place": "peace-memorial-park"
+        },
+        {
+          "day": 12,
+          "name": "Hiroshima Peace Memorial Museum",
+          "category": "EXPERIENCE",
+          "place": "peace-memorial-museum"
+        },
+        {
+          "day": 13,
+          "name": "Itsukushima Jinja",
+          "category": "EXPERIENCE",
+          "place": "itsukushima-shrine"
+        },
+        {
+          "day": 13,
+          "name": "Toyokuni Shrine Five-Story Pagoda",
+          "category": "EXPERIENCE",
+          "place": "toyokuni-shrine-pagoda"
+        },
+        {
+          "day": 13,
+          "name": "Senjokaku",
+          "category": "EXPERIENCE",
+          "place": "senjokaku"
+        },
+        {
+          "day": 13,
+          "name": "Daishoin Temple",
+          "category": "EXPERIENCE",
+          "place": "daishoin"
+        },
+        {
+          "day": 13,
+          "name": "Mount Misen Observatory",
+          "category": "EXPERIENCE",
+          "place": "mount-misen-observatory"
+        },
+        {
+          "day": 13,
+          "name": "Hondori",
+          "category": "EXPERIENCE",
+          "place": "hondori"
+        },
+        {
+          "day": 13,
+          "name": "Okonomi Village",
+          "category": "FOOD",
+          "place": "okonomi-mura"
+        },
+        {
+          "day": 14,
+          "name": "Kintai Bridge",
+          "category": "EXPERIENCE",
+          "place": "kintai-bridge"
+        },
+        {
+          "day": 14,
+          "name": "Iwakuni Castle",
+          "category": "EXPERIENCE",
+          "place": "iwakuni-castle"
+        },
+        {
+          "day": 14,
+          "name": "Iwakuni Shirohebi Museum",
+          "category": "EXPERIENCE",
+          "place": "iwakuni-shirohebi-museum"
+        },
+        {
+          "day": 14,
+          "name": "Kikko Park",
+          "category": "EXPERIENCE",
+          "place": "kikko-park"
+        },
+        {
+          "day": 14,
+          "name": "Shokujidokoro Musashi",
+          "category": "FOOD",
+          "place": "shokujidokoro-musashi"
+        },
+        {
+          "day": 14,
+          "name": "Shinkansen back to Tokyo",
+          "category": "TRANSIT",
+          "note": "Change at Shin-Osaka; under 4.5 hours",
+          "price": 113.69,
+          "priceNote": "creator: about ¥18,000"
+        }
+      ]
+    }
+  ]
+}

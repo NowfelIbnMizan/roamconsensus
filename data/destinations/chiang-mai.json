@@ -634,6 +634,26 @@
       "lat": 18.79809,
       "lng": 98.97105,
       "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "warm-up-cafe",
+      "name": "Warm Up Cafe",
+      "category": "FOOD",
+      "area": "Nimman",
+      "blurb": "Long-running live music bar and club.",
+      "lat": 18.79525,
+      "lng": 98.96551,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "zoe-in-yellow",
+      "name": "Zoe in Yellow",
+      "category": "FOOD",
+      "area": "Old City",
+      "blurb": "Open-air bar and club near Tha Phae Gate.",
+      "lat": 18.79086,
+      "lng": 98.9906,
+      "checkedAt": "2026-12-17"
     }
   ],
   "creators": [

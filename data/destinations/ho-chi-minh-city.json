@@ -1,0 +1,582 @@
+{
+  "slug": "ho-chi-minh-city",
+  "name": "Ho Chi Minh City",
+  "country": "Vietnam",
+  "summary": "Saigon: the War Remnants Museum and Independence Palace, French-era post office and opera house, Ben Thanh Market, banh mi and rooftop bars, with the Cu Chi Tunnels and Mekong Delta a day trip away.",
+  "climateSourceUrl": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City",
+  "months": [
+    {
+      "month": 1,
+      "highC": 32,
+      "lowC": 23,
+      "rainMm": 12,
+      "note": "Dry season; hot days, cooler evenings. Tet (Lunar New Year) can fall in late January."
+    },
+    {
+      "month": 2,
+      "highC": 33,
+      "lowC": 23,
+      "rainMm": 8,
+      "note": "Driest month. Tet often falls now: shops close for days and transport sells out."
+    },
+    {
+      "month": 3,
+      "highC": 34,
+      "lowC": 25,
+      "rainMm": 18,
+      "note": "Hot and dry."
+    },
+    {
+      "month": 4,
+      "highC": 35,
+      "lowC": 26,
+      "rainMm": 57,
+      "note": "Hottest month, still mostly dry."
+    },
+    {
+      "month": 5,
+      "highC": 35,
+      "lowC": 26,
+      "rainMm": 202,
+      "note": "Rainy season starts: short, heavy afternoon storms."
+    },
+    {
+      "month": 6,
+      "highC": 34,
+      "lowC": 26,
+      "rainMm": 224,
+      "note": "Wet: an afternoon downpour most days."
+    },
+    {
+      "month": 7,
+      "highC": 33,
+      "lowC": 25,
+      "rainMm": 231,
+      "note": "Wet, with afternoon storms."
+    },
+    {
+      "month": 8,
+      "highC": 33,
+      "lowC": 25,
+      "rainMm": 219,
+      "note": "Wet, with afternoon storms."
+    },
+    {
+      "month": 9,
+      "highC": 33,
+      "lowC": 25,
+      "rainMm": 490,
+      "note": "Wettest month; streets can flood after storms."
+    },
+    {
+      "month": 10,
+      "highC": 32,
+      "lowC": 25,
+      "rainMm": 340,
+      "note": "Still wet, easing towards the end of the month."
+    },
+    {
+      "month": 11,
+      "highC": 32,
+      "lowC": 25,
+      "rainMm": 128,
+      "note": "Rains fading; dry season returns."
+    },
+    {
+      "month": 12,
+      "highC": 32,
+      "lowC": 24,
+      "rainMm": 41,
+      "note": "Dry and warm; busy around Christmas and New Year."
+    }
+  ],
+  "tips": [
+    {
+      "topic": "Entry",
+      "title": "90-day e-visa for all nationalities",
+      "body": "Vietnam's e-visa allows stays of up to 90 days from your declared entry date, with single or multiple entry. The state fee is USD 25 for single entry and USD 50 for multiple entry, and it is non-refundable. Apply only on the official portal, evisa.xuatnhapcanh.gov.vn.",
+      "sourceUrl": "https://vietcetera.com/en/vietnam-visa-immigration-master-guide-2026-comprehensive-legal-practical-framework"
+    },
+    {
+      "topic": "Entry",
+      "title": "45-day visa-free entry for 12 countries",
+      "body": "Citizens of Germany, France, Italy, Spain, the UK, Russia, Japan, South Korea, Denmark, Sweden, Norway and Finland can stay up to 45 days without a visa. This exemption under Resolution 44/NQ-CP runs from 15 March 2025 to 14 March 2028. For a longer stay, get the 90-day e-visa.",
+      "sourceUrl": "https://vietcetera.com/en/vietnam-visa-immigration-master-guide-2026-comprehensive-legal-practical-framework"
+    },
+    {
+      "topic": "Entry",
+      "title": "ASEAN visa-free stays",
+      "body": "Ordinary passport holders from Singapore, Thailand, Malaysia, Indonesia, Cambodia and Laos get 30 days visa-free. Philippine citizens get 21 days, and citizens of Brunei and Myanmar get 14 days.",
+      "sourceUrl": "https://vietcetera.com/en/vietnam-visa-immigration-master-guide-2026-comprehensive-legal-practical-framework"
+    },
+    {
+      "topic": "Entry",
+      "title": "Your hotel registers you with police",
+      "body": "Accommodation providers must report foreign guests to local police within 12 hours of arrival. Hotels usually do this at check-in using your passport. If you stay in a private home, make sure the host registers you.",
+      "sourceUrl": "https://vietcetera.com/en/vietnam-visa-immigration-master-guide-2026-comprehensive-legal-practical-framework"
+    },
+    {
+      "topic": "Safety",
+      "title": "Cross the street at a steady pace",
+      "body": "Walk at a slow, steady pace and don't run or stop suddenly: motorbikes flow around you. Look both ways, even on one-way streets.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Transport",
+      "title": "Use Grab instead of street taxis",
+      "body": "Grab shows the price up front, so there's no bargaining or fast meter. Check the licence plate matches the app, and don't let a driver cancel the trip partway.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Money",
+      "title": "Check your 500,000 and 20,000 notes",
+      "body": "The 500,000 dong note (about US$19) and the 20,000 note (about US$0.75) are almost the same colour. Count your change, and keep big and small notes apart.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Money",
+      "title": "Carry small notes",
+      "body": "Cash is still the norm for street food, markets and some taxis, and many vendors can't change big notes. ATMs are easy to find in the city.",
+      "sourceUrl": "https://www.eskimo.travel/blog/travel-tips-for-first-time-visiting-vietnam"
+    },
+    {
+      "topic": "Health",
+      "title": "Don't drink the tap water",
+      "body": "Tap water isn't safe to drink. Bottled and filtered water is cheap and sold everywhere.",
+      "sourceUrl": "https://www.eskimo.travel/blog/travel-tips-for-first-time-visiting-vietnam"
+    },
+    {
+      "topic": "Etiquette",
+      "title": "Dress for temples",
+      "body": "Cover shoulders and knees, take off your shoes, hat and sunglasses, and don't touch religious objects. Walk clockwise around altars.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Safety",
+      "title": "Never leave your passport as a deposit",
+      "body": "If you rent a motorbike, check it for damage before you ride off and don't hand over your passport as security.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Shopping",
+      "title": "Haggle with a smile",
+      "body": "At markets, counter at about half the first price, stay friendly, and walk away if you can't agree.",
+      "sourceUrl": "https://www.islands.com/1865824/what-to-know-before-vietnam-vacation/"
+    },
+    {
+      "topic": "Transport",
+      "title": "Walk District 1, Grab the rest",
+      "body": "Most central sights are walkable. For anything further, Grab covers taxis and motorbike taxis and is usually cheaper than street taxis.",
+      "sourceUrl": "https://www.bucketlistly.blog/posts/ho-chi-minh-city-itinerary"
+    },
+    {
+      "topic": "Transport",
+      "title": "Metro Line 1 for the east side",
+      "body": "Metro Line 1 runs 20 km from Ben Thanh to Suoi Tien. Single fares are 7,000 to 20,000 VND in cash, a little less by card, and a day pass is 40,000 VND. Stations are far apart, so it's of little use for central sightseeing.",
+      "sourceUrl": "https://vietnamnet.vn/en/hcm-city-launches-metro-line-1-fares-unlimited-day-pass-at-vnd-40-000-2344282.html"
+    },
+    {
+      "topic": "Sights",
+      "title": "Notre-Dame Cathedral is under renovation",
+      "body": "The cathedral is closed for renovation, with reopening targeted for late 2027. See it from outside on the way to the Central Post Office next door.",
+      "sourceUrl": "https://www.bucketlistly.blog/posts/ho-chi-minh-city-itinerary"
+    },
+    {
+      "topic": "Day trips",
+      "title": "Cu Chi and the Mekong take a full day",
+      "body": "A combined Cu Chi Tunnels and Mekong Delta tour takes about 11 hours. Do the tunnels in the morning, before the heat.",
+      "sourceUrl": "https://www.bucketlistly.blog/posts/ho-chi-minh-city-itinerary"
+    }
+  ],
+  "places": [
+    {
+      "slug": "war-remnants-museum",
+      "name": "War Remnants Museum",
+      "category": "EXPERIENCE",
+      "area": "District 3",
+      "blurb": "Museum of the Vietnam War, its photographers and its victims.",
+      "tip": "Open 7:30am to 5:30pm.",
+      "lat": 10.77936,
+      "lng": 106.69228,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "independence-palace",
+      "name": "Independence Palace",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "The 1960s presidential palace where the war ended in 1975, also called Reunification Palace.",
+      "tip": "Open 8am to 3:30pm.",
+      "lat": 10.77703,
+      "lng": 106.69549,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "notre-dame-saigon",
+      "name": "Saigon Notre-Dame Cathedral",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "Red-brick 19th-century cathedral.",
+      "tip": "Closed for renovation; reopening targeted for late 2027.",
+      "lat": 10.77973,
+      "lng": 106.69904,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "saigon-central-post-office",
+      "name": "Saigon Central Post Office",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "French-era post office with a vaulted hall.",
+      "tip": "Open 7:30am to 6pm Mon-Sat, 8am to 5pm Sun.",
+      "lat": 10.77996,
+      "lng": 106.69999,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "book-street",
+      "name": "Nguyen Van Binh Book Street",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "Shaded pedestrian street of bookshops and cafes.",
+      "lat": 10.78057,
+      "lng": 106.69969,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "ben-thanh-market",
+      "name": "Ben Thanh Market",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "The city's best-known market, for food stalls and souvenirs.",
+      "tip": "Open 6am to 6pm.",
+      "lat": 10.77253,
+      "lng": 106.69804,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "kieu-bao",
+      "name": "Kieu Bao",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Grilled pork rice noodles (bun thit nuong).",
+      "tip": "Open 11am to 9pm.",
+      "lat": 10.76513,
+      "lng": 106.69481,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "nguyen-hue-walking-street",
+      "name": "Nguyen Hue Walking Street",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "Pedestrian boulevard from City Hall to the river.",
+      "lat": 10.77541,
+      "lng": 106.70014,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "saigon-opera-house",
+      "name": "Saigon Opera House",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "French colonial theatre from 1900.",
+      "lat": 10.77674,
+      "lng": 106.70325,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "cafe-apartment",
+      "name": "The Cafe Apartment",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Old apartment block at 42 Nguyen Hue filled with cafes and bars.",
+      "lat": 10.77406,
+      "lng": 106.70413,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "bitexco-skydeck",
+      "name": "Saigon Skydeck",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "Observation deck on the 49th floor of Bitexco Financial Tower.",
+      "tip": "Open 9:30am to 9:30pm.",
+      "lat": 10.77186,
+      "lng": 106.70446,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "saigon-riverside-park",
+      "name": "Saigon Riverside Park",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "Riverside promenade along the Saigon River.",
+      "lat": 10.77054,
+      "lng": 106.70619,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "cu-chi-tunnels",
+      "name": "Cu Chi Tunnels",
+      "category": "EXPERIENCE",
+      "area": "Cu Chi",
+      "blurb": "Viet Cong tunnel network, 1.5 to 2 hours from the city.",
+      "lat": 11.14325,
+      "lng": 106.46321,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "pho-viet-nam",
+      "name": "Pho Viet Nam",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Pho restaurant.",
+      "lat": 10.77126,
+      "lng": 106.69608,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "ca-phe-linh",
+      "name": "Ca Phe Linh",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Open-air cafe that turns into a bar at night.",
+      "tip": "Open 7am to 2am.",
+      "lat": 10.77129,
+      "lng": 106.69643,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "madam-win-banh-mi",
+      "name": "Madam Win Banh Mi",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Takeaway banh mi, often with a queue.",
+      "tip": "Open 5:30am to midnight.",
+      "lat": 10.76633,
+      "lng": 106.68819,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "cabana-hotel-saigon",
+      "name": "Cabana Hotel Saigon",
+      "category": "STAY",
+      "area": "District 1",
+      "blurb": "Mid-range hotel.",
+      "lat": 10.77048,
+      "lng": 106.69238,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "museum-of-vietnamese-history",
+      "name": "Museum of Vietnamese History",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "History museum by the zoo and botanical garden.",
+      "lat": 10.78797,
+      "lng": 106.70496,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "ho-chi-minh-museum",
+      "name": "Ho Chi Minh Museum",
+      "category": "EXPERIENCE",
+      "area": "District 4",
+      "blurb": "Museum in the old Nha Rong Wharf building.",
+      "lat": 10.76829,
+      "lng": 106.70664,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "hcmc-city-hall",
+      "name": "City Hall (People's Committee)",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "French colonial town hall at the top of Nguyen Hue; seen from outside.",
+      "lat": 10.77659,
+      "lng": 106.70092,
+      "checkedAt": "2026-12-17"
+    }
+  ],
+  "creators": [
+    {
+      "handle": "bucketlistly",
+      "name": "Bucketlistly",
+      "platform": "BLOG",
+      "profileUrl": "https://www.bucketlistly.blog",
+      "bio": "Pete R.'s travel blog and photography."
+    }
+  ],
+  "itineraries": [
+    {
+      "slug": "ho-chi-minh-city-3-days-bucketlistly",
+      "title": "3 days in Ho Chi Minh City",
+      "summary": "Bucketlistly's first-timer Saigon: the War Remnants Museum, Independence Palace and the French quarter on day one, Nguyen Hue, the Cafe Apartment and Skydeck at sunset on day two, then a Cu Chi Tunnels and Mekong Delta day tour.",
+      "tier": "BUDGET",
+      "days": 3,
+      "creator": "bucketlistly",
+      "sourceUrl": "https://www.bucketlistly.blog/posts/ho-chi-minh-city-itinerary",
+      "items": [
+        {
+          "day": 1,
+          "name": "Cabana Hotel SaiGon",
+          "category": "STAY",
+          "note": "The creator's top pick (mid-range)",
+          "place": "cabana-hotel-saigon",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 1,
+          "name": "War Remnants Museum",
+          "category": "EXPERIENCE",
+          "place": "war-remnants-museum",
+          "city": "ho-chi-minh-city",
+          "price": 1.54,
+          "priceNote": "creator: 40,000 VND"
+        },
+        {
+          "day": 1,
+          "name": "Independence Palace",
+          "category": "EXPERIENCE",
+          "place": "independence-palace",
+          "city": "ho-chi-minh-city",
+          "price": 2.5,
+          "priceNote": "creator: 65,000 VND"
+        },
+        {
+          "day": 1,
+          "name": "My Banh Mi",
+          "category": "FOOD",
+          "note": "Lunch"
+        },
+        {
+          "day": 1,
+          "name": "Notre-Dame Basilica",
+          "category": "EXPERIENCE",
+          "note": "Free; closed for renovation until about late 2027",
+          "place": "notre-dame-saigon",
+          "city": "ho-chi-minh-city",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Central Post Office",
+          "category": "EXPERIENCE",
+          "place": "saigon-central-post-office",
+          "city": "ho-chi-minh-city",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Book Street",
+          "category": "EXPERIENCE",
+          "place": "book-street",
+          "city": "ho-chi-minh-city",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Ben Thanh Market",
+          "category": "EXPERIENCE",
+          "place": "ben-thanh-market",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 1,
+          "name": "Kieu Bao",
+          "category": "FOOD",
+          "note": "Barbecue rice noodles for dinner",
+          "place": "kieu-bao",
+          "city": "ho-chi-minh-city",
+          "price": 1.15,
+          "priceNote": "creator: about 30,000 VND"
+        },
+        {
+          "day": 2,
+          "name": "Nguyen Hue Square",
+          "category": "EXPERIENCE",
+          "note": "Start at the City Hall end",
+          "place": "nguyen-hue-walking-street",
+          "city": "ho-chi-minh-city",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 2,
+          "name": "Opera House",
+          "category": "EXPERIENCE",
+          "note": "Outside only, unless you book a show",
+          "place": "saigon-opera-house",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 2,
+          "name": "The Cafe Apartment",
+          "category": "FOOD",
+          "note": "Meraki Cafe on the 5th floor; cocktail bars Krystalini and Bar Midas nearby",
+          "place": "cafe-apartment",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 2,
+          "name": "Bitexco Skydeck",
+          "category": "EXPERIENCE",
+          "note": "Go at sunset for happy hour",
+          "place": "bitexco-skydeck",
+          "city": "ho-chi-minh-city",
+          "price": 9.45,
+          "priceNote": "creator: USD 9.45"
+        },
+        {
+          "day": 2,
+          "name": "Saigon Riverside Park",
+          "category": "EXPERIENCE",
+          "note": "Late afternoon",
+          "place": "saigon-riverside-park",
+          "city": "ho-chi-minh-city",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 2,
+          "name": "Ca Phe Linh",
+          "category": "FOOD",
+          "place": "ca-phe-linh",
+          "city": "ho-chi-minh-city",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 2,
+          "name": "Madam Win Banh Mi",
+          "category": "FOOD",
+          "note": "Takeaway only, often a queue",
+          "place": "madam-win-banh-mi",
+          "city": "ho-chi-minh-city",
+          "price": 2.5,
+          "priceNote": "creator: about 65,000 VND",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 3,
+          "name": "Cu Chi Tunnels and Mekong Delta tour",
+          "category": "EXPERIENCE",
+          "note": "About 11 hours; Cu Chi in the morning",
+          "place": "cu-chi-tunnels",
+          "city": "ho-chi-minh-city"
+        },
+        {
+          "day": 3,
+          "name": "Pho Viet Nam",
+          "category": "FOOD",
+          "note": "Pho back in town",
+          "place": "pho-viet-nam",
+          "city": "ho-chi-minh-city"
+        }
+      ]
+    }
+  ]
+}
