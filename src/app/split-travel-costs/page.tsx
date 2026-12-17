@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { canonical } from "@/lib/seo";
+import { breadcrumbJsonLd, canonical, ldJson } from "@/lib/seo";
+import { siteUrl } from "@/lib/email";
 import Link from "next/link";
 import { ArrowRight, Coins, PiggyBank, Receipt, Scale, UserPlus, Users } from "lucide-react";
 import { FaqList } from "@/components/faq-list";
@@ -34,6 +35,18 @@ const example = [
 
 const faq: Faq[] = [
   {
+    q: "How do you split travel costs fairly with friends?",
+    a: "Log each cost with who paid and who it's for, then add up what each person paid minus their share. Whoever is down pays whoever is up. This page does the sums for you and finds the fewest payments to settle everyone.",
+  },
+  {
+    q: "What if one person pays for everything?",
+    a: "Log each cost as paid by them and split between everyone who joined in. The settle-up list then shows how much each friend owes them, in one payment each.",
+  },
+  {
+    q: "Can I split a cost between only some of the group?",
+    a: "Yes. When you add a cost, tick only the people it was for, for example the three who went diving. The others aren't charged for it.",
+  },
+  {
     q: "Is it free?",
     a: "Yes. Splitting costs is part of group trips on Creatour, which is free. There is no paid plan.",
   },
@@ -59,9 +72,33 @@ const faq: Faq[] = [
   },
 ];
 
+const appJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  name: "Creatour Split costs",
+  url: `${siteUrl()}/split-travel-costs`,
+  applicationCategory: "FinanceApplication",
+  operatingSystem: "Any (in the browser)",
+  description:
+    "Split travel costs with friends: log who paid what in any currency and see the fewest payments to settle up. No sign-up.",
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  featureList: [
+    "No sign-up needed",
+    "Any currency, converted at today's rate",
+    "Fewest payments to settle up",
+    "Share one link with the group",
+    "Uneven splits",
+  ],
+};
+
 export default function SplitCostsPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldJson(appJsonLd)} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={ldJson(breadcrumbJsonLd([["Home", "/"], ["Split travel costs", "/split-travel-costs"]]))}
+      />
       <section className="grid items-center gap-8 lg:grid-cols-[1.1fr_1fr]">
         <div>
           <p className="eyebrow">Group trips</p>
