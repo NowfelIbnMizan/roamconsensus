@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { canonical, clip } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { getDestination, getDestinationSlugs, getStays } from "@/lib/data";
@@ -41,6 +42,13 @@ export default async function BudgetPage({ params }: PageProps<"/destinations/[s
       <h2 className="text-xl font-semibold">How much does {d.name} cost?</h2>
       <p className="mt-1 text-sm text-muted">Set your days and people, then compare travel styles.</p>
       <BudgetCalculator guide={guide} stays={stays} place={d.name} />
+      <p className="mt-6 text-sm text-muted">
+        Going with friends?{" "}
+        <Link href="/split-travel-costs" className="underline">
+          Split the costs as you go
+        </Link>
+        : who paid what, in any currency.
+      </p>
     </>
   );
 }
