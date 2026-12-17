@@ -60,7 +60,7 @@ export function destinationFaq(d: Destination, esimPlans: EsimPlanRow[]): Faq[] 
   if (best) {
     faq.push({
       q: `When is the best time to visit ${d.name}?`,
-      a: `The best months for ${d.name} are ${best}, based on rainfall, temperature and crowds month by month.`,
+      a: `The best months for ${d.name} are ${best}, based on rainfall and temperature month by month.`,
     });
   }
 

@@ -29,7 +29,7 @@ import {
   hasPin,
 } from "@/lib/map";
 import { placeHref, placePhotoKey, placeQuery } from "@/lib/place";
-import { breadcrumbJsonLd, clip, ldJson, canonical, fillDescription } from "@/lib/seo";
+import { breadcrumbJsonLd, clip, ldJson, canonical } from "@/lib/seo";
 
 type Props = PageProps<"/destinations/[slug]/places/[place]">;
 type Mentions = NonNullable<Awaited<ReturnType<typeof getPlace>>>["mentions"];
@@ -52,12 +52,34 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const fits = [base, `${p.name}, ${p.destination.name}`, p.name.replace(/\s*\(.*\)$/, "")].find((t) => t.length <= 58);
   return {
     title: base.length <= 32 ? `${base}: what creators say` : (fits ?? clip(p.name, 58)),
-    description: fillDescription(
-      p.blurb ?? `${p.name} in ${where}.`,
-      `What travel creators say about it, with prices, tips and a map, in ${where}.`,
+    // The search result should answer "is it worth it, what does it cost": who picked it and the price lead.
+    description: clip(
+      [snippetWho(p.mentions), snippetPrice(p.mentions), p.blurb ?? `${p.name} in ${where}.`]
+        .filter(Boolean)
+        .join(" ") + ` What travel creators say, with tips and a map, in ${where}.`,
     ),
     ...canonical(placeHref(p.destination.slug, p.slug)),
   };
+}
+
+type Mention = NonNullable<Awaited<ReturnType<typeof load>>>["mentions"][number];
+
+/** "Picked by Mark Wiens and Bucketlistly." */
+function snippetWho(mentions: Mention[]) {
+  const names = [...new Set(mentions.filter((m) => m.sentiment !== "AVOID").map((m) => m.creator.name))];
+  if (!names.length) return null;
+  const list = names.length > 2 ? `${names.slice(0, 2).join(", ")} and ${names.length - 2} more` : names.join(" and ");
+  return `Picked by ${list}.`;
+}
+
+/** "About $4." or "About 60 THB." from the lowest listed price. */
+function snippetPrice(mentions: Mention[]) {
+  const priced = mentions.filter((m) => m.priceCents != null && m.priceCents > 0);
+  if (!priced.length) return null;
+  const m = priced.reduce((a, b) => (a.priceCents! <= b.priceCents! ? a : b));
+  const n = Number(m.priceCents) / 100;
+  if (m.currency === "USD") return n < 1 ? "Under $1." : `About $${Math.round(n)}.`;
+  return `About ${Math.round(n).toLocaleString("en")} ${m.currency}.`;
 }
 
 const schemaType = { STAY: "LodgingBusiness", FOOD: "Restaurant" } as Record<
