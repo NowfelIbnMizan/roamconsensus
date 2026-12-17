@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronLeft } from "lucide-react";
-import { getClaimProfileOn, getCreator, getCreatorHandles } from "@/lib/data";
+import { getClaimProfileOn, getCreator, getCreatorHandles, getCreators } from "@/lib/data";
+import { SimilarCreators } from "@/components/similar-creators";
 import { CreatorSocials } from "@/components/creator";
 import { CreatorAvatar } from "@/components/creator-avatar";
 import { CreatorTrips } from "@/components/creator-trips";
@@ -39,7 +40,7 @@ export async function generateMetadata({ params }: PageProps<"/creators/[handle]
 
 export default async function CreatorPage({ params }: PageProps<"/creators/[handle]">) {
   const handle = (await params).handle;
-  const [creator, claim] = await Promise.all([getCreator(handle), getClaimProfileOn()]);
+  const [creator, claim, all] = await Promise.all([getCreator(handle), getClaimProfileOn(), getCreators()]);
   if (!creator) notFound();
 
   const trips = creator.itineraries;
@@ -91,6 +92,7 @@ export default async function CreatorPage({ params }: PageProps<"/creators/[hand
         <h2 className="text-lg font-semibold">{cities > 1 ? "Where are you going?" : "Their plan"}</h2>
         <CreatorTrips trips={trips} />
       </section>
+      <SimilarCreators handle={creator.handle} creators={all} />
       {claim && <ClaimProfile name={creator.name} className="mt-10" />}
     </>
   );

@@ -832,7 +832,7 @@ export async function getCreators() {
           title: true,
           tier: true,
           days: true,
-          destination: { select: { slug: true, name: true } },
+          destination: { select: { slug: true, name: true, listed: true } },
         },
       },
     },
