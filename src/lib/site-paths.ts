@@ -25,6 +25,7 @@ export async function sitePaths() {
     "/",
     "/visa",
     "/split-travel-costs",
+    "/split-travel-costs/splitwise-alternative",
     "/about",
     "/contact",
     "/privacy",

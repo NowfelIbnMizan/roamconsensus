@@ -9,9 +9,9 @@ import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
   ...canonical("/split-travel-costs"),
-  title: "Split travel costs with friends: free, no sign-up",
+  title: "Split costs calculator for trips: free, no sign-up",
   description:
-    "Add names, log who paid what in any currency, and see the fewest payments to settle up. Free, in your browser, no account needed: share one link with your group.",
+    "Free split costs calculator for group trips: add names, log who paid what in any currency, see who owes whom in the fewest payments. No app, no account: share one link.",
 };
 
 const steps = [
@@ -75,7 +75,7 @@ const faq: Faq[] = [
 const appJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  name: "Creatour Split costs",
+  name: "Creatour split costs calculator",
   url: `${siteUrl()}/split-travel-costs`,
   applicationCategory: "FinanceApplication",
   operatingSystem: "Any (in the browser)",
@@ -103,10 +103,10 @@ export default function SplitCostsPage() {
         <div>
           <p className="eyebrow">Group trips</p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
-            Split travel costs with friends
+            Split travel costs calculator
           </h1>
           <p className="mt-3 max-w-xl text-lg text-muted">
-            Who paid what, in any currency, and the fewest payments to settle up. Free, in your browser. Friends don&apos;t
+            For trips with friends. Who paid what, in any currency, and the fewest payments to settle up. Free, in your browser. Friends don&apos;t
             need to sign up.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -184,6 +184,12 @@ export default function SplitCostsPage() {
       </section>
 
       <FaqList title="Questions" faq={faq} />
+      <p className="mt-4 text-sm text-muted">
+        Used Splitwise before?{" "}
+        <Link href="/split-travel-costs/splitwise-alternative" className="underline">
+          How this compares for trips
+        </Link>
+      </p>
 
       <section className="mt-12 rounded-2xl border border-line bg-card p-6 text-center">
         <p className="text-lg font-semibold">Going away with friends?</p>
