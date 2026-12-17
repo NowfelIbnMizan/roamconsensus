@@ -1,27 +1,29 @@
 import type { Metadata } from "next";
-import { canonical } from "@/lib/seo";
+import { breadcrumbJsonLd, canonical, ldJson } from "@/lib/seo";
+import { siteUrl } from "@/lib/email";
 import Link from "next/link";
 import { ArrowRight, Coins, PiggyBank, Receipt, Scale, UserPlus, Users } from "lucide-react";
 import { FaqList } from "@/components/faq-list";
+import { QuickSplit } from "./quick-split";
 import type { Faq } from "@/lib/faq";
 
 export const metadata: Metadata = {
   ...canonical("/split-travel-costs"),
-  title: "Split travel costs with friends, free",
+  title: "Split costs calculator for trips: free, no sign-up",
   description:
-    "Log who paid what on a group trip, in any currency, and see the fewest payments to settle up. Free, in your browser, and friends don't need to sign up.",
+    "Free split costs calculator for group trips: add names, log who paid what in any currency, see who owes whom in the fewest payments. No app, no account: share one link.",
 };
 
 const steps = [
-  { icon: Users, title: "Start a group trip", text: "Sign in once with Google and name the trip." },
-  { icon: UserPlus, title: "Add your friends", text: "Share the invite link, or just type a friend's name." },
+  { icon: Users, title: "Add who's going", text: "Type each friend's name. No accounts, no app to install." },
+  { icon: UserPlus, title: "Share one link", text: "Everyone opens the same split. Or start a group trip to sync phones." },
   { icon: Receipt, title: "Log costs as you go", text: "Who paid, how much, and who it's split between." },
 ];
 
 const features = [
   { icon: Coins, title: "Any currency", text: "Pay in baht, yen or rupiah. Balances show in your own currency." },
   { icon: Scale, title: "Fewest payments", text: "Settle up in as few transfers as possible, then tap Mark paid." },
-  { icon: UserPlus, title: "No sign-up wall", text: "Friends without an account are added by name and still count." },
+  { icon: UserPlus, title: "No sign-up", text: "Start splitting in seconds. Sign in only if you want it synced." },
   { icon: PiggyBank, title: "Budget vs spent", text: "Set a shared budget and watch the bar fill as costs come in." },
 ];
 
@@ -33,12 +35,24 @@ const example = [
 
 const faq: Faq[] = [
   {
+    q: "How do you split travel costs fairly with friends?",
+    a: "Log each cost with who paid and who it's for, then add up what each person paid minus their share. Whoever is down pays whoever is up. This page does the sums for you and finds the fewest payments to settle everyone.",
+  },
+  {
+    q: "What if one person pays for everything?",
+    a: "Log each cost as paid by them and split between everyone who joined in. The settle-up list then shows how much each friend owes them, in one payment each.",
+  },
+  {
+    q: "Can I split a cost between only some of the group?",
+    a: "Yes. When you add a cost, tick only the people it was for, for example the three who went diving. The others aren't charged for it.",
+  },
+  {
     q: "Is it free?",
     a: "Yes. Splitting costs is part of group trips on Creatour, which is free. There is no paid plan.",
   },
   {
     q: "Does everyone need an account?",
-    a: "No. The person who starts the group trip signs in with Google. Friends can join with the invite link, or be added by name as guests who never sign up. Anyone in the trip can log costs for a guest.",
+    a: "No. The quick split on this page needs no account at all: it's saved on your device and in a share link. If you'd rather everyone adds costs from their own phone, one person starts a group trip with Google and friends join with the invite link or as guests.",
   },
   {
     q: "Can we pay in different currencies?",
@@ -58,28 +72,52 @@ const faq: Faq[] = [
   },
 ];
 
+const appJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  name: "Creatour split costs calculator",
+  url: `${siteUrl()}/split-travel-costs`,
+  applicationCategory: "FinanceApplication",
+  operatingSystem: "Any (in the browser)",
+  description:
+    "Split travel costs with friends: log who paid what in any currency and see the fewest payments to settle up. No sign-up.",
+  offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+  featureList: [
+    "No sign-up needed",
+    "Any currency, converted at today's rate",
+    "Fewest payments to settle up",
+    "Share one link with the group",
+    "Uneven splits",
+  ],
+};
+
 export default function SplitCostsPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldJson(appJsonLd)} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={ldJson(breadcrumbJsonLd([["Home", "/"], ["Split travel costs", "/split-travel-costs"]]))}
+      />
       <section className="grid items-center gap-8 lg:grid-cols-[1.1fr_1fr]">
         <div>
           <p className="eyebrow">Group trips</p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
-            Split travel costs with friends
+            Split travel costs calculator
           </h1>
           <p className="mt-3 max-w-xl text-lg text-muted">
-            Who paid what, in any currency, and the fewest payments to settle up. Free, in your browser. Friends don&apos;t
+            For trips with friends. Who paid what, in any currency, and the fewest payments to settle up. Free, in your browser. Friends don&apos;t
             need to sign up.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
-            <Link
-              href="/my-trips#groups"
+            <a
+              href="#try"
               className="inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 font-medium text-background"
             >
-              Start a group trip <ArrowRight className="size-4" aria-hidden />
-            </Link>
-            <Link href="/itineraries" className="text-sm underline">
-              Or find a route first
+              Split costs now <ArrowRight className="size-4" aria-hidden />
+            </a>
+            <Link href="/my-trips#groups" className="text-sm underline">
+              Or start a group trip
             </Link>
           </div>
         </div>
@@ -109,6 +147,8 @@ export default function SplitCostsPage() {
           <figcaption className="fine-print mt-3">Example. Names and amounts are made up.</figcaption>
         </figure>
       </section>
+
+      <QuickSplit />
 
       <section className="mt-14">
         <h2 className="text-xl font-semibold">How it works</h2>
@@ -144,15 +184,21 @@ export default function SplitCostsPage() {
       </section>
 
       <FaqList title="Questions" faq={faq} />
+      <p className="mt-4 text-sm text-muted">
+        Used Splitwise before?{" "}
+        <Link href="/split-travel-costs/splitwise-alternative" className="underline">
+          How this compares for trips
+        </Link>
+      </p>
 
       <section className="mt-12 rounded-2xl border border-line bg-card p-6 text-center">
         <p className="text-lg font-semibold">Going away with friends?</p>
-        <Link
-          href="/my-trips#groups"
+        <a
+          href="#try"
           className="mt-3 inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 font-medium text-background"
         >
-          Start a group trip <ArrowRight className="size-4" aria-hidden />
-        </Link>
+          Split costs now <ArrowRight className="size-4" aria-hidden />
+        </a>
       </section>
     </>
   );

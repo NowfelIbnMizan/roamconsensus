@@ -490,6 +490,12 @@ export default async function ItineraryPage({
             <p className="mt-2 text-sm text-muted">
               Or tap <span className="font-semibold text-accent">+</span> on a stop to add just that one.
             </p>
+            <p className="mt-1 text-sm text-muted">
+              Going with friends?{" "}
+              <Link href="/split-travel-costs" className="underline">
+                Split the costs
+              </Link>
+            </p>
           </div>
           <a
             href={it.sourceUrl}

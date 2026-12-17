@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonical } from "@/lib/seo";
+import { canonical, clip } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { getDestination, getDestinationSlugs, getEsimPlans } from "@/lib/data";
 import { getEsimGuide, type EsimGuide } from "@/lib/esim-guides";
@@ -15,14 +15,22 @@ export async function generateMetadata({
   params,
 }: PageProps<"/destinations/[slug]/esim">): Promise<Metadata> {
   const d = await getDestination((await params).slug);
-  return d
-    ? {
-        // Cities in one country share the plans, so the city name keeps each title its own.
-        title: `${d.name} eSIM: ${d.country} data plans compared`,
-        description: `Compare ${d.country} eSIM data plans for ${d.name} by price, data and days, and check your phone works with eSIM before you buy one.`,
-        ...canonical(`/destinations/${d.slug}/esim`),
-      }
-    : {};
+  if (!d) return {};
+  // Lead the search result with the cheapest plan: that is what people searching "esim osaka" compare.
+  const plans = await getEsimPlans(d.country);
+  const cheap = plans.find((p) => p.currency === "USD");
+  const from = cheap && `$${(cheap.priceCents / 100).toFixed(2).replace(/\.00$/, "")}`;
+  const size = cheap && (cheap.dataMb == null ? "unlimited data" : cheap.dataMb >= 1024 ? `${Math.round((cheap.dataMb / 1024) * 10) / 10} GB` : `${cheap.dataMb} MB`);
+  return {
+    // Cities in one country share the plans, so the city name keeps each title its own.
+    title: from ? `${d.name} eSIM: ${plans.length} ${d.country} plans from ${from}` : `${d.name} eSIM: ${d.country} data plans compared`,
+    description: from
+      ? clip(
+          `${plans.length} ${d.country} eSIM plans for ${d.name} compared by price, data and days. Cheapest: ${from} for ${size}, ${cheap.days} ${cheap.days === 1 ? "day" : "days"} (${cheap.provider}). Check your phone works with eSIM before you buy.`,
+        )
+      : `Compare ${d.country} eSIM data plans for ${d.name} by price, data and days, and check your phone works with eSIM before you buy one.`,
+    ...canonical(`/destinations/${d.slug}/esim`),
+  };
 }
 
 export default async function EsimPage({

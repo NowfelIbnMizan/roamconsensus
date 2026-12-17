@@ -50,7 +50,8 @@ export async function GET() {
     `- [All creators](${base}/creators)`,
     `- [Trip finder by length and budget](${base}/itineraries)`,
     `- [Visa checker](${base}/visa)`,
-    `- [Split travel costs with friends](${base}/split-travel-costs)`,
+    `- [Split travel costs calculator (free, no sign-up)](${base}/split-travel-costs)`,
+    `- [Free Splitwise alternative for trips](${base}/split-travel-costs/splitwise-alternative)`,
     `- [About](${base}/about)`,
     "",
   );

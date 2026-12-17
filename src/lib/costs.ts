@@ -18,3 +18,8 @@ export function costGuideOf(d: { costGuide?: unknown }): CostGuide | null {
   const g = d.costGuide as CostGuide | null | undefined;
   return g && g.styles ? g : null;
 }
+
+/** One person travelling alone, per day: their food, transport and sights plus a whole room. */
+export function soloPerDay(c: DailyCosts) {
+  return Math.round(c.food + c.localTransport + c.activities + c.stayPerNight);
+}

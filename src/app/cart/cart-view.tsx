@@ -203,6 +203,9 @@ export function CartView({ canEmail = false }: { canEmail?: boolean }) {
                 (nights >= days - 1 ? " · all hotel nights included" : ` · ${nights} of ${days - 1} hotel nights included`)}
             </p>
             <p className="text-xs text-muted">Estimate per person from creators&apos; and listed prices. No flights.</p>
+            <Link href="/split-travel-costs" className="mt-1 inline-block text-xs underline">
+              Going with friends? Split costs as you go
+            </Link>
           </div>
           <div className="ml-auto flex flex-wrap items-center gap-2">
             <Link

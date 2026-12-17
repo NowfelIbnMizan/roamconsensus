@@ -9,6 +9,7 @@ export const FUNNEL = [
   { event: "trip-shared", label: "Shared a trip" },
   { event: "trip-exported", label: "Exported (calendar, print, checklist)" },
   { event: "trip-saved", label: "Saved a trip to their account" },
+  { event: "split-used", label: "Logged a cost in Split costs" },
 ] as const;
 
 export type FunnelEvent = (typeof FUNNEL)[number]["event"];

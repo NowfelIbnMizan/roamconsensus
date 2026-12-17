@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { canonical } from "@/lib/seo";
+import { canonical, clip } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { Sun } from "lucide-react";
 import { getDestination, getDestinationSlugs } from "@/lib/data";
 import { LiveWeather } from "@/components/live-weather";
-import { bestMonths } from "@/lib/seasons";
+import { bestMonths, monthNames } from "@/lib/seasons";
 import { MonthPicker } from "./month-picker";
 
 export async function generateStaticParams() {
@@ -13,10 +13,20 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/destinations/[slug]/when">): Promise<Metadata> {
   const d = await getDestination((await params).slug);
+  if (!d) return {};
+  // Put the answer in the search result itself: the months, and the month to avoid.
+  const best = bestMonths(d.months);
+  const wettest = d.months.filter((m) => m.rainMm != null).sort((a, b) => b.rainMm! - a.rainMm!)[0];
+  const answer = [
+    best && `Best months to visit ${d.name}: ${best}.`,
+    wettest && `Wettest: ${monthNames[wettest.month - 1]} (${wettest.rainMm} mm of rain).`,
+  ].filter(Boolean);
   return d
     ? {
-        title: `Best time to visit ${d.name}`,
-        description: `${d.name} weather, rain and crowds month by month, and the best months to go, so you can pick your dates before you plan the route.`,
+        title: best ? `Best time to visit ${d.name}: ${best}` : `Best time to visit ${d.name}`,
+        description: clip(
+          `${answer.join(" ")} ${d.name} weather, rain and crowds month by month, so you can pick your dates before you plan the route.`.trim(),
+        ),
         ...canonical(`/destinations/${d.slug}/when`),
       }
     : {};
