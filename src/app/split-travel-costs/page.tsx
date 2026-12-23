@@ -112,7 +112,7 @@ export default function SplitCostsPage() {
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <a
               href="#try"
-              className="inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 font-medium text-background"
+              className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-medium text-background"
             >
               Split costs now <ArrowRight className="size-4" aria-hidden />
             </a>
@@ -195,7 +195,7 @@ export default function SplitCostsPage() {
         <p className="text-lg font-semibold">Going away with friends?</p>
         <a
           href="#try"
-          className="mt-3 inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 font-medium text-background"
+          className="mt-3 inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-medium text-background"
         >
           Split costs now <ArrowRight className="size-4" aria-hidden />
         </a>

@@ -1,4 +1,5 @@
 import { cacheLife, cacheTag } from "next/cache";
+import { CONTENT_TAG, photoCity, tags } from "@/lib/content-tags";
 import { db } from "@/lib/db";
 import { getEmbed } from "@/lib/oembed";
 import type { PhotoSource } from "@/generated/prisma/enums";
@@ -328,15 +329,14 @@ export async function cachedPhotoUrls(keys: string[]) {
 export async function cachedPhotoPairs(keys: string[]) {
   "use cache";
   cacheLife("max");
-  cacheTag("content");
+  cacheTag(CONTENT_TAG, ...new Set(keys.map((k) => tags.photos(photoCity(k)))));
   return [...(await cachedPhotoUrls(keys))];
 }
 
 /** Cached lookup for server components, so prerendered pages don't re-query providers. */
 export async function getPhoto(lookup: Lookup): Promise<Photo> {
   "use cache";
-  // Same tag as CONTENT_TAG in data.ts (not imported: data.ts imports this file), so a photo picked in admin shows at once.
-  cacheTag("content");
+  cacheTag(CONTENT_TAG, tags.photos(photoCity(lookup.key)));
   const photo = await findPhoto(lookup);
   // Every page keeps the shortest lifetime of what it shows, and each rebuild of a page counts against Vercel's ISR
   // write quota. So a found photo keeps until admin changes content (or the next deploy); a stored "no stock photo

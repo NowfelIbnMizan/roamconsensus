@@ -8,10 +8,10 @@ import { vibesOf, type VibeKey } from "@/lib/vibes";
 import { cachedPhotoUrls } from "@/lib/photos";
 import { placePhotoKey } from "@/lib/place";
 import { convertCents, FALLBACK_RATES } from "@/lib/currency";
+import { POSTS_BEFORE_BLOG_LINK } from "@/lib/post-kinds";
 import { priceScope } from "@/lib/price-scope";
+import { CONTENT_TAG, tags } from "@/lib/content-tags";
 
-/** On every cached read of site content; admin saves invalidate it so edits show at once. */
-export const CONTENT_TAG = "content";
 
 const couponSelect = {
   vendorId: true,
@@ -53,8 +53,7 @@ function offerFor(
 export async function getDestinations() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
-  cacheTag("destinations");
+  cacheTag(CONTENT_TAG, tags.destinations);
   return db.destination.findMany({
     // Unlisted ones hold multi-city trips and have no city page.
     where: { listed: true },
@@ -74,8 +73,24 @@ export async function getDestinations() {
 export async function getDestinationSlugs() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.cities);
   return db.destination.findMany({ where: { listed: true }, select: { slug: true } });
+}
+
+/** City names for the footer. Its own small read: the footer is on every page, and route counts change more often. */
+export async function getCityNames() {
+  "use cache";
+  cacheLife("max");
+  cacheTag(CONTENT_TAG, tags.cities);
+  return db.destination.findMany({ where: { listed: true }, orderBy: { name: "asc" }, select: { slug: true, name: true } });
+}
+
+/** True once there are enough posts to link the blog from the footer: a link to an empty page costs a visitor a tap. */
+export async function getShowBlogLink() {
+  "use cache";
+  cacheLife("max");
+  cacheTag(CONTENT_TAG, tags.blogLink);
+  return (await db.post.count({ where: { published: true } })) >= POSTS_BEFORE_BLOG_LINK;
 }
 
 type Costed = {
@@ -134,15 +149,27 @@ type PlaceWithItems = Prisma.PlaceGetPayload<{
 }>;
 
 /**
+ * Hands back one shared object per creator. The database gives every stop its own copy, and a page sends each copy
+ * (bio, links and all) to the browser; the same object is sent once and pointed to after that.
+ */
+function shareCreators() {
+  const seen = new Map<string, unknown>();
+  return <T extends { handle: string }>(creator: T): T => {
+    if (!seen.has(creator.handle)) seen.set(creator.handle, creator);
+    return seen.get(creator.handle) as T;
+  };
+}
+
+/**
  * A place as the consensus list shows it. Consensus: how many distinct creators recommend it; AVOID items count
  * against it instead of for it.
  */
-function placeSummary(place: PlaceWithItems) {
+function placeSummary(place: PlaceWithItems, share = shareCreators()) {
   const byCreator = (avoid: boolean) =>
     new Map(
       place.items
         .filter((i) => (i.sentiment === "AVOID") === avoid)
-        .map((i) => [i.itinerary.creator.handle, i.itinerary.creator]),
+        .map((i) => [i.itinerary.creator.handle, share(i.itinerary.creator)]),
     );
   const toList = <T>(m: Map<string, T>) => [...m.values()];
   // The cheapest priced recommendation stands in for the place: its price anchors the card
@@ -223,34 +250,17 @@ function center(places: { lat: number | null; lng: number | null }[]) {
   };
 }
 
-/** Each destination's middle, for the home page map. Destinations without pins are left out. */
-export async function getDestinationCenters() {
-  "use cache";
-  cacheLife("max");
-  cacheTag(CONTENT_TAG);
-  const places = await db.place.findMany({
-    where: { lat: { not: null }, lng: { not: null }, destination: { listed: true } },
-    select: { lat: true, lng: true, destination: { select: { slug: true } } },
-  });
-  const by = new Map<string, typeof places>();
-  for (const p of places)
-    by.set(p.destination.slug, [...(by.get(p.destination.slug) ?? []), p]);
-  return Object.fromEntries(
-    [...by].map(([slug, pins]) => [slug, center(pins)!]),
-  );
-}
-
 export async function getDestination(slug: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
-  cacheTag(`destination:${slug}`);
+  cacheTag(CONTENT_TAG, tags.city(slug));
 
   const destination = await db.destination.findUnique({
     where: { slug, listed: true },
     include: {
       itineraries: {
-        orderBy: { tier: "asc" },
+        // Days and title break ties: without them the database may swap two routes from one rebuild to the next.
+        orderBy: [{ tier: "asc" }, { days: "asc" }, { title: "asc" }],
         include: {
           creator: { select: { ...creatorLinkSelect, platform: true } },
           items: {
@@ -289,8 +299,9 @@ export async function getDestination(slug: string) {
   const creatorCount = new Set(destination.itineraries.map((i) => i.creatorId))
     .size;
 
+  const share = shareCreators();
   const consensus = destination.places
-    .map(placeSummary)
+    .map((p) => placeSummary(p, share))
     .filter((p) => p.creators.length > 0 || p.skippedBy.length > 0)
     .sort(
       (a, b) =>
@@ -382,7 +393,7 @@ export async function getDestination(slug: string) {
 export async function getPlaceParams() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.index);
   const places = await db.place.findMany({
     where: { items: { some: {} }, destination: { listed: true } },
     select: { slug: true, destination: { select: { slug: true } } },
@@ -394,8 +405,7 @@ export async function getPlaceParams() {
 export async function getPlace(destinationSlug: string, placeSlug: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
-  cacheTag(`place:${destinationSlug}:${placeSlug}`);
+  cacheTag(CONTENT_TAG, tags.places(destinationSlug));
 
   const place = await db.place.findFirst({
     where: { slug: placeSlug, destination: { slug: destinationSlug, listed: true } },
@@ -453,7 +463,7 @@ export async function getPlace(destinationSlug: string, placeSlug: string) {
 async function getPinnedPlaces(destinationSlug: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.places(destinationSlug));
 
   const places = await db.place.findMany({
     where: {
@@ -467,8 +477,9 @@ async function getPinnedPlaces(destinationSlug: string) {
   const photos = await cachedPhotoUrls(
     places.map((p) => placePhotoKey(destinationSlug, p)),
   );
+  const share = shareCreators();
   return places.map((p) => ({
-    ...placeSummary(p),
+    ...placeSummary(p, share),
     lat: p.lat!,
     lng: p.lng!,
     photoUrl: photos.get(placePhotoKey(destinationSlug, p)) ?? null,
@@ -479,7 +490,7 @@ async function getPinnedPlaces(destinationSlug: string) {
 export async function getQuizData() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.routes);
 
   const itineraries = await db.itinerary.findMany({
     // Multi-city trips aren't one city's route; they show on country and city pages instead.
@@ -534,6 +545,7 @@ export async function getQuizData() {
       creators: Set<string>;
     }
   >();
+  const share = shareCreators();
   const routes = itineraries.map((it) => {
     const counts: Record<string, number> = {};
     const kept = it.items.filter((i) => i.sentiment !== "AVOID");
@@ -579,7 +591,7 @@ export async function getQuizData() {
       tier: it.tier,
       days: it.days,
       destination: it.destination,
-      creator: it.creator,
+      creator: share(it.creator),
       totalCents: it.items.reduce((sum, i) => sum + itemTotal(i), 0),
       unpricedCount: kept.filter(isUnpriced).length,
       stops: kept.filter(counted).length,
@@ -618,7 +630,7 @@ export type QuizData = Awaited<ReturnType<typeof getQuizData>>;
 export async function getSearchIndex() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.index);
   const [destinations, places, creators, itineraries] = await Promise.all([
     db.destination.findMany({
       where: { listed: true },
@@ -687,15 +699,23 @@ export type SearchEntry = Awaited<ReturnType<typeof getSearchIndex>>[number];
 export async function getItinerarySlugs() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.index);
   return db.itinerary.findMany({ select: { slug: true } });
+}
+
+/** When each route last changed, as ISO dates, for the sitemap. */
+export async function getItineraryDates() {
+  "use cache";
+  cacheLife("max");
+  cacheTag(CONTENT_TAG, tags.index);
+  const rows = await db.itinerary.findMany({ select: { slug: true, updatedAt: true } });
+  return rows.map((r) => ({ slug: r.slug, updatedAt: r.updatedAt.toISOString() }));
 }
 
 export async function getItinerary(slug: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
-  cacheTag(`itinerary:${slug}`);
+  cacheTag(CONTENT_TAG, tags.route(slug));
 
   const it = await db.itinerary.findUnique({
     where: { slug },
@@ -817,7 +837,7 @@ export async function getItinerary(slug: string) {
 export async function getCreators() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.creators);
   const creators = await db.creator.findMany({
     where: { itineraries: { some: {} } },
     orderBy: { name: "asc" },
@@ -858,7 +878,7 @@ export async function getCreators() {
 export async function getSiteStats() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.routes);
   const [cities, trips, creators, places, stops, faces] = await Promise.all([
     db.destination.count({ where: { listed: true } }),
     db.itinerary.count(),
@@ -882,7 +902,7 @@ export async function getSiteStats() {
 export async function getClaimProfileOn() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.claim);
   const row = await db.siteSetting.findUnique({ where: { key: "claimProfile" } });
   return row?.value !== false;
 }
@@ -890,15 +910,14 @@ export async function getClaimProfileOn() {
 export async function getCreatorHandles() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.index);
   return db.creator.findMany({ select: { handle: true } });
 }
 
 export async function getCreator(handle: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
-  cacheTag(`creator:${handle}`);
+  cacheTag(CONTENT_TAG, tags.creator(handle));
   const creator = await db.creator.findUnique({
     where: { handle },
     select: {
@@ -960,8 +979,7 @@ export async function getCreator(handle: string) {
 export async function getEsimPlans(country: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
-  cacheTag(`esim:${country}`);
+  cacheTag(CONTENT_TAG, tags.esim(country));
   return db.esimPlan.findMany({
     where: { country },
     orderBy: { priceCents: "asc" },
@@ -990,8 +1008,7 @@ export type EsimPlanRow = Awaited<ReturnType<typeof getEsimPlans>>[number];
 export async function getStays(slug: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
-  cacheTag(`destination:${slug}`);
+  cacheTag(CONTENT_TAG, tags.city(slug));
   const items = await db.item.findMany({
     where: {
       category: "STAY",
@@ -1045,7 +1062,7 @@ const postDates = <T extends { publishedAt: Date | null; updatedAt: Date }>(
 export async function getPosts(destinationSlug?: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, destinationSlug ? tags.cityPosts(destinationSlug) : tags.posts);
   const posts = await db.post.findMany({
     where: {
       published: true,
@@ -1060,7 +1077,7 @@ export async function getPosts(destinationSlug?: string) {
 export async function getPost(slug: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.post(slug));
   const post = await db.post.findUnique({
     where: { slug },
     select: { ...postSelect, body: true, published: true, itinerary: routeRef, otherItinerary: routeRef },
@@ -1072,7 +1089,7 @@ export async function getPost(slug: string) {
 export async function getPostsForRoute(itinerarySlug: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.routePosts(itinerarySlug));
   const posts = await db.post.findMany({
     where: {
       published: true,
@@ -1091,7 +1108,7 @@ export async function getPostsForRoute(itinerarySlug: string) {
 export async function getTrips() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.trips);
   const trips = await db.itinerary.findMany({
     where: { destination: { listed: false } },
     orderBy: [{ days: "asc" }, { title: "asc" }],

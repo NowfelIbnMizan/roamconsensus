@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Camera } from "lucide-react";
+import { boxedImage } from "@/lib/image-size";
 import { getPhoto, type PlaceholderCategory } from "@/lib/photos";
 
 type Props = {
@@ -44,11 +45,9 @@ export async function Photo({
         <Image
           src={photo.url}
           alt={alt}
-          fill
-          sizes={sizes}
+          {...boxedImage(sizes)}
           priority={priority}
           unoptimized={unoptimized}
-          className="object-cover"
         />
       )}
       {photo.attribution &&

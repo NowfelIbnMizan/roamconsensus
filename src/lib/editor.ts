@@ -1,6 +1,6 @@
 import { cacheLife, cacheTag } from "next/cache";
 import { db } from "@/lib/db";
-import { CONTENT_TAG } from "@/lib/data";
+import { CONTENT_TAG, tags } from "@/lib/content-tags";
 
 export type Editor = {
   name: string;
@@ -34,7 +34,7 @@ export async function loadEditor(): Promise<Editor> {
 export async function getEditor(): Promise<Editor> {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.editor);
   return loadEditor();
 }
 
@@ -48,6 +48,6 @@ export const paragraphs = (text: string) =>
 export async function getAboutPhotos() {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.aboutPhotos);
   return db.aboutPhoto.findMany({ orderBy: { position: "asc" }, select: { src: true, alt: true, caption: true, wide: true } });
 }

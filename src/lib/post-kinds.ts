@@ -1,5 +1,8 @@
 import type { PostKind } from "@/generated/prisma/enums";
 
+/** The footer links the blog once this many posts are live. */
+export const POSTS_BEFORE_BLOG_LINK = 3;
+
 /** Admin wording for each post type, and the questions that help the owner write it in his own words. */
 export const POST_KINDS: Record<PostKind, { label: string; hint: string; questions: string[] }> = {
   GENERAL: {

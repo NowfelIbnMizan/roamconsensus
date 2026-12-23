@@ -1,7 +1,8 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { cacheLife, cacheTag } from "next/cache";
 import { db } from "@/lib/db";
-import { CONTENT_TAG, getDestination, getDestinations } from "@/lib/data";
+import { CONTENT_TAG, tags } from "@/lib/content-tags";
+import { getDestination, getDestinations } from "@/lib/data";
 import {
   budgetRoutes,
   cityCollections,
@@ -20,7 +21,7 @@ import { tierLabel } from "@/lib/format";
 export async function getIntro(path: string) {
   "use cache";
   cacheLife("max");
-  cacheTag(CONTENT_TAG);
+  cacheTag(CONTENT_TAG, tags.intro(path));
   const row = await db.pageIntro.findUnique({ where: { path }, select: { text: true } });
   return row?.text ?? null;
 }

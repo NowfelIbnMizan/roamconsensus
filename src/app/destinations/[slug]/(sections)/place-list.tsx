@@ -1,7 +1,3 @@
-import Link from "next/link";
-import { AgreePill } from "@/components/agree-pill";
-import { AddItemButton } from "@/components/add-to-cart";
-import { FavouriteButton } from "@/components/favourite-button";
 import { Photo } from "@/components/photo";
 import { TripMap, type MapStop } from "@/components/trip-map";
 import type { getDestination } from "@/lib/data";
@@ -11,47 +7,12 @@ import { placeHref, placePhotoKey, placeQuery } from "@/lib/place";
 import type { ItemCategory } from "@/generated/prisma/enums";
 import { ConsensusFilter } from "./consensus-filter";
 import { CONSENSUS_PREVIEW } from "./preview";
-import { PlaceHover } from "@/components/place-hover";
-import { FromPrice, MiniCard } from "./place-mini-card";
+import { PlaceCard } from "./place-card";
 
 type Destination = NonNullable<Awaited<ReturnType<typeof getDestination>>>;
 
 /** Cards kept per category on the city page, so a filter chip still shows a handful before "See all". */
 const PER_CATEGORY = 8;
-
-type Place = Destination["consensus"][number];
-
-/**
- * The mini profile a place card shows on hover (sheet on phones): city page grid and its Top 5. Only the text it
- * needs goes to the browser; a server-rendered card per place doubled the page size.
- */
-export function PlaceMiniCard({
-  p,
-  destination,
-  creatorCount,
-}: {
-  p: Place;
-  destination: string;
-  creatorCount: number;
-}) {
-  return (
-    <MiniCard
-      eyebrow={[p.area, categoryName[p.category]].filter(Boolean).join(" · ")}
-      name={p.name}
-      fromPrice={p.fromPrice}
-      blurb={p.blurb}
-      tip={p.tip}
-      picked={
-        p.creators.length === 0
-          ? null
-          : creatorCount > 1
-            ? `${p.creators.length} of ${creatorCount} creators recommend it`
-            : `Picked by ${p.creators[0].name}`
-      }
-      href={placeHref(destination, p.slug)}
-    />
-  );
-}
 
 /**
  * The map and photo grid of every place creators recommend, most agreed-on first, with category chips.
@@ -92,7 +53,8 @@ export function PlaceList({ destination, limit = false }: { destination: Destina
     cartId: p.cartItem?.id,
   }));
 
-
+  // One object for every card, so the page carries it once.
+  const city = { slug: destination.slug, name: destination.name };
   const allHref = `/destinations/${destination.slug}/places`;
   const seen: Record<string, number> = {};
   const shown = limit
@@ -130,76 +92,28 @@ export function PlaceList({ destination, limit = false }: { destination: Destina
         }`}
       >
         {shown.map((p) => {
-          const photo = (
-            <Photo
-              photoKey={placePhotoKey(destination.slug, p)}
-              query={placeQuery(p.name, destination.name)}
-              category={p.category}
-              website={p.website}
-              alt={p.name}
-              sizes="(min-width: 1024px) 240px, (min-width: 640px) 33vw, 50vw"
-              credit={false}
-              className="aspect-square w-full sm:aspect-[4/3]"
-            />
-          );
+          const { slug, name, category, area, blurb, tip, fromPrice, creators, skippedBy, cartItem } = p;
           return (
-            <li
-              key={p.slug}
-              data-cat={p.category}
-              className={`cv-row flex ${limit ? "flex-col" : "items-start gap-3 sm:flex-col sm:gap-0"}`}
-              style={{ containIntrinsicSize: `auto ${limit ? 300 : 110}px` }}
+            <PlaceCard
+              key={slug}
+              // Only what the card shows: the whole place row, times a hundred places, would be sent to every phone.
+              p={{ slug, name, category, area, blurb, tip, fromPrice, creators, skippedBy, cartItem }}
+              pin={hasPin(p) ? rank.get(slug)! : null}
+              city={city}
+              creatorCount={creatorCount}
+              limit={limit}
             >
-              <div className={`relative ${limit ? "" : "w-28 shrink-0 sm:w-auto sm:self-stretch"}`}>
-                <PlaceHover
-                  href={placeHref(destination.slug, p.slug)}
-                  name={p.name}
-                  card={<PlaceMiniCard p={p} destination={destination.slug} creatorCount={creatorCount} />}
-                >
-                  {photo}
-                </PlaceHover>
-                {hasPin(p) && (
-                  <span
-                    className="pointer-events-none absolute top-2 left-2 z-[3] inline-flex size-6 items-center justify-center rounded-full text-xs font-semibold text-white ring-2 ring-white/80"
-                    style={{ background: categoryHex[p.category] }}
-                    title="Pin number on the map"
-                  >
-                    {rank.get(p.slug)}
-                  </span>
-                )}
-                <div className="absolute top-1.5 right-1.5 z-[3] flex items-center rounded-full bg-card/90 px-1 backdrop-blur">
-                  <FavouriteButton
-                    destination={destination.slug}
-                    place={p.slug}
-                    name={p.name}
-                  />
-                  {p.cartItem && (
-                    <AddItemButton item={p.cartItem} />
-                  )}
-                </div>
-              </div>
-              <div className="min-w-0 flex-1">
-                <p className={`eyebrow truncate ${limit ? "mt-2.5" : "sm:mt-2.5"}`}>
-                  {p.area ?? categoryName[p.category]}
-                </p>
-                <Link
-                  href={placeHref(destination.slug, p.slug)}
-                  className="mt-0.5 block font-semibold leading-snug hover:text-accent hover:underline"
-                >
-                  {p.name}
-                </Link>
-                {p.fromPrice && (
-                  <p className="mt-0.5 text-sm text-muted tabular-nums">
-                    <FromPrice p={p.fromPrice} />
-                  </p>
-                )}
-                <AgreePill
-                  className="mt-1"
-                  creators={p.creators}
-                  total={creatorCount}
-                  skippedBy={p.skippedBy}
-                />
-              </div>
-            </li>
+              <Photo
+                photoKey={placePhotoKey(destination.slug, p)}
+                query={placeQuery(name, destination.name)}
+                category={category}
+                website={p.website}
+                alt={name}
+                sizes="300px"
+                credit={false}
+                className="aspect-square w-full sm:aspect-[4/3]"
+              />
+            </PlaceCard>
           );
         })}
       </ul>

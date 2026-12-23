@@ -35,7 +35,7 @@ Read this first. It replaces the project memory that plain sessions can't see. L
 1. **Preview builds use a Neon branch** (Neon integration sets `DATABASE_URL` / `DATABASE_URL_UNPOOLED` per git branch; `prisma.config.ts` migrates `DATABASE_URL_UNPOOLED` on previews since PR #109). Before #109 preview migrations hit the LIVE database. The branch is a copy from when the git branch first deployed, so preview data can be stale.
 2. **Prefer merging after the PR's Vercel preview is "Ready".** Both builds run migrations; overlap = advisory lock error (P1002). `scripts/migrate-deploy.sh` now retries P1002 (5x, 30s) so early merges usually survive (owner often merges early). If prod still fails: redeploy production.
 3. Keep the `<Suspense>` around `{children}` in `src/app/layout.tsx`. Removing it brought back runtime 500s (`NEXT_STATIC_GEN_BAILOUT`).
-4. Never add `revalidatePath("/", "layout")`. It breaks runtime regen of `/itineraries/[slug]`. Admin saves use `updateTag("content")`.
+4. Never add `revalidatePath("/", "layout")`. It breaks runtime regen of `/itineraries/[slug]`. Admin saves refresh only the pages that show the edited thing: every cached read in `src/lib/data.ts` etc. carries tags from `src/lib/content-tags.ts`, and `src/lib/admin/refresh.ts` works out which tags a save touches. **A new cached read needs its tags; a new admin save needs `published(tags, paths)`.** Tag by city, route or creator, never by place (Vercel allows 128 tags per page). `CONTENT_TAG` (everything) is only for a new, renamed or deleted city, a deleted creator and the photo recheck.
 5. **Never re-enable the Vercel image optimizer.** Custom loader `src/lib/image-loader.ts` resizes via Unsplash/Pexels URL params. Default optimizer blew the quota.
 6. No prettier config. Never run prettier on all of `src`. Match each file's existing style and width.
 7. Zod nested objects need `.passthrough()` or fields get stripped.
@@ -49,7 +49,7 @@ Read this first. It replaces the project memory that plain sessions can't see. L
 15. **Every admin page calls `requireAdmin()` itself** (the layout check alone leaked page data, PR #132). Never derive a public value from `ADMIN_PASSWORD`.
 16. Saved trips (device storage, account, group stops) pass through `cleanCart` / `CartItemSchema` before use. New item fields that pages read without checking belong in both. Signing out with the button clears the trip from the device (`signOutHere`); the account keeps it.
 17. Money in a non-USD currency can exceed a Postgres `Int` (30M VND = 3 billion "cents"): use `BigInt` columns for amounts users type.
-18. **Keep page lifetimes long (ISR writes).** Every rebuild of a page writes it to Vercel's ISR cache (HTML + RSC + segments, ~25-40 units of 8 KB). The project hit 174K of the Hobby 200K/month in Dec 2026 because content used `cacheLife("hours")` (every page rebuilt hourly) and the root layout's rates used `"days"`. Content now uses `cacheLife("max")` (admin saves still `updateTag` at once; deploys rebuild everything). Anything that changes by the hour (weather, exchange rates) loads in the browser from a CDN-cached API route (`/api/today`, `/api/rates`), never in a page's server render. Check after a build: the route table's Revalidate column should read `30d` for content pages.
+18. **Keep page lifetimes long (ISR writes).** Every rebuild of a page writes it to Vercel's ISR cache (HTML + RSC + segments, ~25-40 units of 8 KB). The project hit 174K of the Hobby 200K/month in Dec 2026 because content used `cacheLife("hours")` (every page rebuilt hourly) and the root layout's rates used `"days"`. Content now uses `cacheLife("max")` (admin saves refresh the affected pages at once, see gotcha 4; deploys rebuild everything). Anything that changes by the hour (weather, exchange rates) loads in the browser from a CDN-cached API route (`/api/today`, `/api/rates`), never in a page's server render. Check after a build: the route table's Revalidate column should read `30d` for content pages.
 
 ## Limits and batching (owner rule, 2026-10-27)
 
@@ -95,7 +95,7 @@ Every push to any branch = a Vercel build = migrations + seed + full prerender r
 
 ## Redesign rounds done (pick = merged)
 
-- Home map-first (#57), no stats line under map (#81) · city place photo grid (#58) · route page folds (#61) · cart B (#62) · finder B (#63) · place page B (#64) · creator page B (#65).
+- Home "pick a city" (Nov 2026 design + SEO PR; replaced map-first #57): six city photo tiles by route count, other cities as pills, search under them, ready routes, one city's most-picked places, how it works, quiz band. Sections in `src/components/home-sections.tsx`. · city place photo grid (#58) · route page folds (#61) · cart B (#62) · finder B (#63) · place page B (#64) · creator page B (#65).
 - Trip mode `/today` = Up next card + tick list + day arrows (#67). Phone Trip tab = menu (cart / Trip mode / My trips); desktop "Today" link while travelling (#68).
 - Header one line (#69). Site width `max-w-[96rem]` (1536px) since wide-desktop PR; wide screens get 2-column headers on creator, place and route pages and extra grid columns at `2xl`. Route + cart 2-col at `lg` with sticky map right (#70).
 - City tabs: Before-you-go list + "Once you land" fold (#71) · When-to-go 12 month tiles (#72) · Budget 3 style cards + stacked bar (#73) · eSIM 2 questions -> 3 picks (#74) · Compare all-routes table, tick 2 to diff (#75) · Where to stay area list + sticky map, one hotel per row (#77, #79) · Top picks podium + add buttons (#78).
@@ -114,6 +114,10 @@ Every push to any branch = a Vercel build = migrations + seed + full prerender r
 
 - Pages: `src/app/` (`destinations/[slug]/(sections)` = city tabs, `itineraries`, `cart`, `creators`, `today`, `admin`).
 - Data access: `src/lib/data.ts`, `src/lib/place.ts`, `src/lib/trip.ts`; content schema/check/load in `src/lib/content-*.ts`.
-- Key components: `home-search`, `city-map`, `stop-details`, `day-plan`, `creator-hover`, `creator-trips`, `agree-pill`, `read-more`, `page-guide`, `photo`/`thumb`.
+- Key components: `home-search`, `home-sections`, `stop-details`, `day-plan`, `creator-hover`, `creator-trips`, `agree-pill`, `read-more`, `page-guide`, `photo`/`thumb`.
 - Page tips text: `src/lib/guides.ts` (new tabs/pages need an entry).
+- SEO pages built from counts only (never our opinion): "Is X worth it?" box + title on place pages where 3+ creators weigh in (`src/lib/verdict.ts`); city-vs-city pages at `/compare/a-vs-b` (pairs listed in `src/lib/versus.ts`; adding a pair adds its page, sitemap entry and city-page links); budget tab and "N days in" / "on a budget" lists lead with real route costs (`costSpan`, `fullyCosted` in `src/lib/collections.ts`).
+- One rule set: main action buttons are teal (`bg-accent text-background`); dark (`bg-foreground`) is for the selected pill in a filter row. Headings: page section `text-2xl`, sub-section `text-xl`, card title `text-lg`. Touch-only sizing uses the `pointer-coarse:` variant.
+- Footer: Blog link shows only once 3 posts are published (`POSTS_BEFORE_BLOG_LINK` in `src/lib/post-kinds.ts`); the email box on a city page saves `footer:<city>` as the sign-up source.
+- Page weight: props sent to client components are copied into the HTML a second time. Long lists use small client cards (`(sections)/place-card.tsx`, `itineraries/[slug]/stop-card.tsx`), `AgreePill lazy` (names drawn on open) and one-size images (`src/lib/image-size.ts`).
 - City place grid: `(sections)/place-list.tsx`. The city page renders only the top 20 + top 8 per category and links to `/destinations/[slug]/places` (full list) to keep big cities light on phones.

@@ -9,12 +9,17 @@ const nextConfig: NextConfig = {
     // Unsplash and Pexels resize on their own CDNs (src/lib/image-loader.ts), so Vercel's optimizer quota isn't used.
     loader: "custom",
     loaderFile: "./src/lib/image-loader.ts",
+    // Every photo lists each of these widths in the page, twice. Next's 16 defaults added about 2 KB per photo.
+    deviceSizes: [640, 828, 1200, 1920, 2560],
+    imageSizes: [64, 128, 256, 384],
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "images.pexels.com" },
     ],
   },
-  partialPrefetching: true,
+  // Off on purpose: with it on, a page rendered at request time (after an admin save) carried a second copy of its
+  // data, and Vercel cached the doubled page (Bing: "HTML size is too long"). Next asks for an explicit value.
+  partialPrefetching: false,
   // Other sites can't show Creatour inside a frame (stops click-tricks on buttons like "Delete account").
   headers: async () => [
     {
