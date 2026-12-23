@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
     // Unsplash and Pexels resize on their own CDNs (src/lib/image-loader.ts), so Vercel's optimizer quota isn't used.
     loader: "custom",
     loaderFile: "./src/lib/image-loader.ts",
+    // Every photo lists each of these widths in the page, twice. Next's 16 defaults added about 2 KB per photo.
+    deviceSizes: [640, 828, 1200, 1920, 2560],
+    imageSizes: [64, 128, 256, 384],
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "images.pexels.com" },

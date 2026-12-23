@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { BedDouble, Bus, Package, Smartphone, Ticket, Utensils, type LucideIcon } from "lucide-react";
+import { boxedImage } from "@/lib/image-size";
 import type { ItemCategory } from "@/generated/prisma/enums";
 
 export const categoryIcon: Record<ItemCategory, LucideIcon> = {
@@ -44,11 +45,9 @@ export function Thumb({
         <Image
           src={url}
           alt={alt}
-          fill
-          sizes={sizes}
+          {...boxedImage(sizes)}
           priority={priority}
           unoptimized={!optimized(url)}
-          className="object-cover"
         />
       ) : (
         <Icon className="absolute inset-0 m-auto size-1/3" strokeWidth={1.25} aria-hidden />

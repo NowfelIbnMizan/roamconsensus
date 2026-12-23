@@ -29,7 +29,7 @@ import {
   hasPin,
 } from "@/lib/map";
 import { placeHref, placePhotoKey, placeQuery } from "@/lib/place";
-import { breadcrumbJsonLd, clip, ldJson, canonical, fillDescription } from "@/lib/seo";
+import { breadcrumbJsonLd, clip, ldJson, canonical } from "@/lib/seo";
 import { placeVerdict } from "@/lib/verdict";
 import { faqJsonLd } from "@/lib/faq";
 

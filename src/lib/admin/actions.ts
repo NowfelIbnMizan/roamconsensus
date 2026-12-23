@@ -6,7 +6,8 @@ import { redirect } from "next/navigation";
 import { after } from "next/server";
 import { db } from "@/lib/db";
 import { postKindFields } from "@/lib/post-form";
-import { CONTENT_TAG } from "@/lib/data";
+import { CONTENT_TAG, tags } from "@/lib/content-tags";
+import { creatorTags, placeTags, postTags, routeTags, stopTags, unique } from "@/lib/admin/refresh";
 import { logIn, logOut, requireAdmin } from "@/lib/admin/auth";
 import { SOCIALS, type SocialKey } from "@/lib/creator-links";
 import { submitToIndexNow } from "@/lib/indexnow";
@@ -51,32 +52,34 @@ const slugify = (s: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-/** Every save ends here: refresh the public site's cached pages, then tell Bing which pages changed. */
-function published(paths: string[] = []) {
-  updateTag(CONTENT_TAG);
+/**
+ * Every save ends here: refresh the pages that show what changed, then tell Bing about them. Each refreshed page costs
+ * a rebuild, so pass CONTENT_TAG (the whole site) only for changes that really show everywhere.
+ */
+function published(changed: string[], paths: string[] = []) {
+  for (const tag of unique(changed)) updateTag(tag);
   if (paths.length) after(() => submitToIndexNow(paths));
 }
 
-/** Marks a destination as just updated (its pages show "Updated <date>") and returns its page paths. */
+/** Marks a destination as just updated (its pages show "Updated <date>"); returns its cache tags and page paths. */
 async function destinationChanged(id: string) {
   const { slug } = await db.destination.update({
     where: { id },
     data: { updatedAt: new Date() },
     select: { slug: true },
   });
-  return destinationPaths(slug);
+  return { changed: [tags.city(slug), tags.index], paths: destinationPaths(slug) };
 }
 
+/** The same for a route whose stops changed, and for its city. */
 async function itineraryChanged(id: string) {
   const it = await db.itinerary.update({
     where: { id },
     data: { updatedAt: new Date() },
     select: { slug: true, destinationId: true },
   });
-  return [
-    `/itineraries/${it.slug}`,
-    ...(await destinationChanged(it.destinationId)),
-  ];
+  const { changed, paths } = await destinationChanged(it.destinationId);
+  return { changed, paths: [`/itineraries/${it.slug}`, ...paths] };
 }
 
 /** Admin button: send every public page to IndexNow, e.g. after moving to a new domain. */
@@ -111,17 +114,25 @@ export async function saveDestination(fd: FormData) {
     summary: text(fd, "summary"),
     isSample: checkbox(fd, "isSample"),
   };
+  const before = id ? await db.destination.findUnique({ where: { id } }) : null;
   const row = id
     ? await db.destination.update({ where: { id }, data })
     : await db.destination.create({ data });
-  published(["/", ...destinationPaths(row.slug)]);
+  // A new city, a new name or address shows all over the site; a reworded summary only on the city and in lists.
+  const summaryOnly =
+    before &&
+    (["slug", "name", "country", "isSample"] as const).every((k) => before[k] === row[k]);
+  published(
+    summaryOnly ? [tags.city(row.slug), tags.destinations, tags.index] : [CONTENT_TAG],
+    ["/", ...destinationPaths(row.slug)],
+  );
   if (!id) redirect(`/admin/destinations/${row.id}`);
 }
 
 export async function deleteDestination(fd: FormData) {
   await requireAdmin();
   await db.destination.delete({ where: { id: text(fd, "id") } });
-  published();
+  published([CONTENT_TAG]);
   redirect("/admin");
 }
 
@@ -153,7 +164,8 @@ export async function saveMonths(fd: FormData) {
         update: data,
       });
   }
-  published(await destinationChanged(destinationId));
+  const { changed, paths } = await destinationChanged(destinationId);
+  published(changed, paths);
 }
 
 // Before you go
@@ -173,13 +185,15 @@ export async function saveTip(fd: FormData) {
     : await db.destinationTip.create({
         data: { ...data, destinationId: text(fd, "destinationId") },
       });
-  published(await destinationChanged(tip.destinationId));
+  const { changed, paths } = await destinationChanged(tip.destinationId);
+  published(changed, paths);
 }
 
 export async function deleteTip(fd: FormData) {
   await requireAdmin();
   const tip = await db.destinationTip.delete({ where: { id: text(fd, "id") } });
-  published(await destinationChanged(tip.destinationId));
+  const { changed, paths } = await destinationChanged(tip.destinationId);
+  published(changed, paths);
 }
 
 // Places
@@ -205,19 +219,29 @@ export async function savePlace(fd: FormData) {
     hidePhoto: checkbox(fd, "hidePhoto"),
     ...(checkbox(fd, "checkedNow") && { checkedAt: new Date() }),
   };
+  const before = id ? await db.place.findUnique({ where: { id } }) : null;
   const place = id
     ? await db.place.update({ where: { id }, data })
     : await db.place.create({
         data: { ...data, destinationId: text(fd, "destinationId") },
       });
-  await saveOwnPhoto(place);
-  published(await destinationChanged(place.destinationId));
+  const city = await saveOwnPhoto(place);
+  // Photo lookups are kept per city, so drop them only when this save can change the photo.
+  const photoChanged =
+    !before ||
+    (["slug", "name", "category", "website", "hidePhoto"] as const).some((k) => before[k] !== place[k]) ||
+    before.photos.join() !== place.photos.join();
+  const { changed, paths } = await destinationChanged(place.destinationId);
+  published([...changed, ...(await placeTags(place.id)), ...(photoChanged ? [tags.photos(city)] : [])], paths);
 }
 
 // Hidden-photo rows are dated far in the future; anything after this is one.
 const HIDDEN_UNTIL = new Date("9000-01-01T00:00:00Z");
 
-/** The first photo link typed in admin replaces the stock photo; clearing the links lets the stock search run again. */
+/**
+ * The first photo link typed in admin replaces the stock photo; clearing the links lets the stock search run again.
+ * Returns the city's slug.
+ */
 async function saveOwnPhoto(place: {
   slug: string;
   destinationId: string;
@@ -263,14 +287,14 @@ async function saveOwnPhoto(place: {
         db.photoCache.deleteMany({ where: { key: { startsWith: `${key}#` } } }),
       ),
     ]);
-    return;
+    return slug;
   }
   const [url] = place.photos;
   if (!url) {
     await db.photoCache.deleteMany({
       where: { key: { in: keys }, source: "MANUAL" },
     });
-    return;
+    return slug;
   }
   const row = {
     url,
@@ -288,6 +312,7 @@ async function saveOwnPhoto(place: {
       }),
     ),
   );
+  return slug;
 }
 
 /** Photos found before the match check, re-searched in small batches so the free Unsplash limit isn't hit. */
@@ -352,7 +377,7 @@ export async function recheckPhotos(_: string | null) {
     done++;
   }
   const left = await db.photoCache.count({ where: stale });
-  if (done) published([]);
+  if (done) published([CONTENT_TAG]);
   if (!done && rows.length)
     return "Photo search is busy (free limit). Try again in an hour.";
   return left
@@ -394,8 +419,12 @@ async function mapPin(
 
 export async function deletePlace(fd: FormData) {
   await requireAdmin();
-  const place = await db.place.delete({ where: { id: text(fd, "id") } });
-  published(await destinationChanged(place.destinationId));
+  const id = text(fd, "id");
+  // Once the place is gone, nothing says which routes it was on.
+  const before = await placeTags(id);
+  const place = await db.place.delete({ where: { id } });
+  const { changed, paths } = await destinationChanged(place.destinationId);
+  published([...before, ...changed], paths);
 }
 
 // Creators
@@ -425,9 +454,12 @@ export async function saveCreator(fd: FormData) {
       SOCIALS.map((s) => socials[s.key]).find(Boolean) ||
       "",
   };
-  if (id) await db.creator.update({ where: { id }, data });
-  else await db.creator.create({ data });
-  published(["/creators", `/creators/${data.handle}`]);
+  // The old handle's page goes stale too when the handle changes.
+  const before = id ? await creatorTags(id) : [];
+  const row = id
+    ? await db.creator.update({ where: { id }, data })
+    : await db.creator.create({ data });
+  published([...before, ...(await creatorTags(row.id))], ["/creators", `/creators/${data.handle}`]);
 }
 
 /** Admin > Creators: the row of creator photos above the home page heading. */
@@ -439,7 +471,7 @@ export async function saveHomeFaces(fd: FormData) {
     create: { key: "homeCreatorFaces", value },
     update: { value },
   });
-  published();
+  published([tags.routes]);
 }
 
 /** Admin > Creators: the "Claim this profile" box at the bottom of every creator page. */
@@ -451,7 +483,7 @@ export async function saveClaimProfile(fd: FormData) {
     create: { key: "claimProfile", value },
     update: { value },
   });
-  published();
+  published([tags.claim]);
 }
 
 export async function deleteCreator(fd: FormData) {
@@ -463,7 +495,7 @@ export async function deleteCreator(fd: FormData) {
     db.affiliateLink.deleteMany({ where: { creatorId: id } }),
     db.creator.delete({ where: { id } }),
   ]);
-  published();
+  published([CONTENT_TAG]);
 }
 
 // Itineraries
@@ -483,25 +515,30 @@ export async function saveItinerary(fd: FormData) {
     editorCons: optional(fd, "editorCons"),
     creatorId: text(fd, "creatorId"),
   };
+  const before = id ? await routeTags({ id }) : [tags.destinations];
   const row = id
     ? await db.itinerary.update({ where: { id }, data })
     : await db.itinerary.create({
         data: { ...data, destinationId: text(fd, "destinationId") },
       });
-  published([
-    `/itineraries/${row.slug}`,
-    ...(await destinationChanged(row.destinationId)),
-  ]);
+  const city = await destinationChanged(row.destinationId);
+  published(
+    [...before, ...city.changed, ...(await routeTags({ id: row.id })), tags.creators],
+    [`/itineraries/${row.slug}`, ...city.paths],
+  );
   if (!id) redirect(`/admin/itineraries/${row.id}`);
 }
 
 export async function deleteItinerary(fd: FormData) {
   await requireAdmin();
-  const row = await db.itinerary.delete({ where: { id: text(fd, "id") } });
-  published([
-    `/itineraries/${row.slug}`,
-    ...(await destinationChanged(row.destinationId)),
-  ]);
+  const id = text(fd, "id");
+  const before = await routeTags({ id });
+  const row = await db.itinerary.delete({ where: { id } });
+  const city = await destinationChanged(row.destinationId);
+  published(
+    [...before, ...city.changed, tags.creators, tags.destinations],
+    [`/itineraries/${row.slug}`, ...city.paths],
+  );
   redirect(`/admin/destinations/${row.destinationId}`);
 }
 
@@ -548,6 +585,8 @@ export async function saveItem(fd: FormData) {
       ? before.priceCheckedAt
       : new Date();
 
+  // The place the stop was at before this save changes too, when it moves to another one.
+  const tagsBefore = id ? await stopTags(id) : [];
   const itemId = id
     ? (
         await db.item.update({
@@ -571,7 +610,8 @@ export async function saveItem(fd: FormData) {
   await db.affiliateLink.deleteMany({ where: { itemId, creatorId: null } });
   if (ourUrl && vendorId)
     await db.affiliateLink.create({ data: { itemId, vendorId, url: ourUrl } });
-  published(await itineraryChanged(itineraryId));
+  const { changed, paths } = await itineraryChanged(itineraryId);
+  published([...tagsBefore, ...(await stopTags(itemId)), ...changed], paths);
 }
 
 async function freeItemId(itineraryId: string, name: string) {
@@ -595,8 +635,11 @@ async function freeItemId(itineraryId: string, name: string) {
 
 export async function deleteItem(fd: FormData) {
   await requireAdmin();
-  const item = await db.item.delete({ where: { id: text(fd, "id") } });
-  published(await itineraryChanged(item.itineraryId));
+  const id = text(fd, "id");
+  const before = await stopTags(id);
+  const item = await db.item.delete({ where: { id } });
+  const { changed, paths } = await itineraryChanged(item.itineraryId);
+  published([...before, ...changed], paths);
 }
 
 // Vendors
@@ -611,19 +654,20 @@ export async function saveVendor(fd: FormData) {
   };
   if (id) await db.vendor.update({ where: { id }, data });
   else await db.vendor.create({ data });
-  published();
+  published(id ? await routeTags({ items: { some: { vendorId: id } } }) : []);
 }
 
 export async function deleteVendor(fd: FormData) {
   await requireAdmin();
   const id = text(fd, "id");
+  const before = await routeTags({ items: { some: { vendorId: id } } });
   await db.$transaction([
     db.item.updateMany({ where: { vendorId: id }, data: { vendorId: null } }),
     db.affiliateLink.deleteMany({ where: { vendorId: id } }),
     db.coupon.deleteMany({ where: { vendorId: id } }),
     db.vendor.delete({ where: { id } }),
   ]);
-  published();
+  published(before);
 }
 
 // Coupons
@@ -641,16 +685,21 @@ export async function saveCoupon(fd: FormData) {
     validTo: date(fd, "validTo"),
     active: checkbox(fd, "active"),
   };
+  const before = id ? await db.coupon.findUnique({ where: { id }, select: { vendorId: true } }) : null;
   if (id) await db.coupon.update({ where: { id }, data });
   else await db.coupon.create({ data });
-  published();
+  published(await couponTags(data.vendorId, before?.vendorId));
 }
 
 export async function deleteCoupon(fd: FormData) {
   await requireAdmin();
-  await db.coupon.delete({ where: { id: text(fd, "id") } });
-  published();
+  const row = await db.coupon.delete({ where: { id: text(fd, "id") } });
+  published(await couponTags(row.vendorId));
 }
+
+/** A coupon shows on every route with a stop booked through its vendor. */
+const couponTags = (...vendorIds: (string | undefined)[]) =>
+  routeTags({ items: { some: { vendorId: { in: vendorIds.filter((v) => v !== undefined) } } } });
 
 // eSIM plans
 
@@ -675,15 +724,16 @@ export async function saveEsimPlan(fd: FormData) {
     sourceUrl: optional(fd, "sourceUrl"),
     checkedAt: new Date(),
   };
+  const before = id ? await db.esimPlan.findUnique({ where: { id }, select: { country: true } }) : null;
   if (id) await db.esimPlan.update({ where: { id }, data });
   else await db.esimPlan.create({ data });
-  published();
+  published([data.country, before?.country].flatMap((c) => (c ? [tags.esim(c)] : [])));
 }
 
 export async function deleteEsimPlan(fd: FormData) {
   await requireAdmin();
-  await db.esimPlan.delete({ where: { id: text(fd, "id") } });
-  published();
+  const row = await db.esimPlan.delete({ where: { id: text(fd, "id") } });
+  published([tags.esim(row.country)]);
 }
 
 // About me
@@ -699,7 +749,7 @@ export async function saveEditor(fd: FormData) {
     instagramUrl: optional(fd, "instagramUrl"),
   };
   await db.editor.upsert({ where: { id: "me" }, create: data, update: data });
-  published();
+  published([tags.editor]);
 }
 
 // Blog
@@ -730,12 +780,21 @@ export async function savePost(fd: FormData) {
     // A guest post that goes live has been reviewed.
     ...(live ? { submittedAt: null, reviewNote: null } : {}),
   };
+  const old = await postTags(id ?? "");
   const row = id
     ? await db.post.update({ where: { id }, data })
     : await db.post.create({ data });
   // Drafts refresh the cache (a post taken offline must disappear) but aren't announced to Bing.
-  published(row.published ? ["/blog", `/blog/${row.slug}`, ...routes.map((r) => `/itineraries/${r.slug}`)] : []);
+  published(await postRefresh(old, row.id), row.published ? ["/blog", `/blog/${row.slug}`, ...routes.map((r) => `/itineraries/${r.slug}`)] : []);
   if (!id) redirect(`/admin/blog/${row.id}`);
+}
+
+type PostRefresh = Awaited<ReturnType<typeof postTags>>;
+
+/** What a post touched before and after a save, plus every page when the footer's Blog link comes or goes. */
+async function postRefresh(old: PostRefresh, id: string) {
+  const now = await postTags(id);
+  return [...old.tags, ...now.tags, ...(old.blogLink !== now.blogLink ? [tags.blogLink] : [])];
 }
 
 /** The review queue's "Approve": saves the owner's edits and publishes the guest's post. */
@@ -747,11 +806,12 @@ export async function approvePost(fd: FormData) {
 /** Sends a guest's post back with a note; it stays hidden and the writer can change it and send it again. */
 export async function rejectPost(fd: FormData) {
   await requireAdmin();
+  const old = await postTags(text(fd, "id"));
   const row = await db.post.update({
     where: { id: text(fd, "id") },
     data: { published: false, submittedAt: null, reviewNote: optional(fd, "note") ?? "Not this time." },
   });
-  published(row.publishedAt ? ["/blog", `/blog/${row.slug}`] : []);
+  published(await postRefresh(old, row.id), row.publishedAt ? ["/blog", `/blog/${row.slug}`] : []);
   redirect("/admin/blog");
 }
 
@@ -778,8 +838,9 @@ export async function removeWriter(fd: FormData) {
 
 export async function deletePost(fd: FormData) {
   await requireAdmin();
+  const old = await postTags(text(fd, "id"));
   const row = await db.post.delete({ where: { id: text(fd, "id") } });
-  published(["/blog", `/blog/${row.slug}`]);
+  published(await postRefresh(old, row.id), ["/blog", `/blog/${row.slug}`]);
   redirect("/admin/blog");
 }
 
@@ -946,10 +1007,16 @@ export async function importItineraries(
     data: itineraries.map((it) => ({ key: `itinerary:${it.slug}` })),
     skipDuplicates: true,
   });
-  published([
-    ...itineraries.map((it) => `/itineraries/${it.slug}`),
-    ...(await destinationChanged(dest.id)),
-  ]);
+  const city = await destinationChanged(dest.id);
+  published(
+    [
+      ...city.changed,
+      ...(await routeTags({ slug: { in: itineraries.map((it) => it.slug) } })),
+      tags.creators,
+      tags.destinations,
+    ],
+    [...itineraries.map((it) => `/itineraries/${it.slug}`), ...city.paths],
+  );
   return {
     problems: [],
     warnings: quality.warnings,
@@ -989,7 +1056,8 @@ export async function saveCostGuide(fd: FormData) {
     where: { id },
     data: { costGuide: empty ? Prisma.DbNull : { checked: text(fd, "checked"), styles, sources: lines(fd, "sources") } },
   });
-  published(await destinationChanged(id));
+  const { changed, paths } = await destinationChanged(id);
+  published(changed, paths);
 }
 
 export async function saveEsimGuide(fd: FormData) {
@@ -1016,7 +1084,7 @@ export async function saveEsimGuide(fd: FormData) {
       .map(([q, ...a]) => ({ q: q.replace(/^Q:\s*/i, "").trim(), a: a.join(" ").replace(/^A:\s*/i, "").trim() })),
   };
   await db.esimGuide.upsert({ where: { country }, create: { country, data }, update: { data } });
-  published();
+  published([tags.esim(country)]);
 }
 
 export async function saveAboutPhoto(fd: FormData) {
@@ -1032,11 +1100,11 @@ export async function saveAboutPhoto(fd: FormData) {
   if (!data.src) return;
   if (id) await db.aboutPhoto.update({ where: { id }, data });
   else await db.aboutPhoto.create({ data });
-  published();
+  published([tags.aboutPhotos]);
 }
 
 export async function deleteAboutPhoto(fd: FormData) {
   await requireAdmin();
   await db.aboutPhoto.delete({ where: { id: text(fd, "id") } });
-  published();
+  published([tags.aboutPhotos]);
 }

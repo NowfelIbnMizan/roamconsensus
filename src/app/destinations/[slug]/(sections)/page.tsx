@@ -29,7 +29,8 @@ import { placeHref, placePhotoKey, placeQuery } from "@/lib/place";
 import { Thumb } from "@/components/thumb";
 import { TripCard } from "@/components/trip-card";
 import { PlaceHover } from "@/components/place-hover";
-import { PlaceList, PlaceMiniCard } from "./place-list";
+import { PlaceList } from "./place-list";
+import { PlaceMiniCard } from "./place-profile";
 import type { ItemCategory } from "@/generated/prisma/enums";
 
 /** One line in place of the full bar legend: where most of the money goes. */
@@ -222,7 +223,7 @@ export default async function DestinationPage({
                       category={p.category}
                       website={p.website}
                       alt={p.name}
-                      sizes="(min-width: 640px) 220px, 160px"
+                      sizes="260px"
                       credit={false}
                       className="size-full transition duration-300 group-hover:scale-105"
                     />

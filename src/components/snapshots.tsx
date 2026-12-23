@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { PlaceHover } from "@/components/place-hover";
 import { ScrollRow } from "@/components/scroll-row";
 import { optimized } from "@/components/thumb";
+import { boxedImage } from "@/lib/image-size";
 
 export type Snapshot = {
   id: string;
@@ -32,10 +33,8 @@ export function Snapshots({ shots: all, className = "" }: { shots: Snapshot[]; c
               <Image
                 src={s.url}
                 alt={s.caption}
-                fill
-                sizes="176px"
+                {...boxedImage("176px")}
                 unoptimized={!optimized(s.url)}
-                className="object-cover"
               />
             </div>
           </>
@@ -78,7 +77,7 @@ export function DayFaces({ urls }: { urls: string[] }) {
     <span className="flex -space-x-2.5" aria-hidden>
       {urls.slice(0, 4).map((url, n) => (
         <span key={n} className="relative size-8 overflow-hidden rounded-full bg-line ring-2 ring-background">
-          <Image src={url} alt="Stop photo" fill sizes="32px" unoptimized={!optimized(url)} className="object-cover" />
+          <Image src={url} alt="Stop photo" {...boxedImage("32px")} unoptimized={!optimized(url)} />
         </span>
       ))}
     </span>

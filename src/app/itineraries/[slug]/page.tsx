@@ -29,6 +29,8 @@ import { getDestination, getItinerary, getItinerarySlugs, getPostsForRoute } fro
 import { type Gap, routeGaps } from "@/lib/gaps";
 import { cachedPhotoPairs } from "@/lib/photos";
 import { GapPicks } from "./gap-picks";
+import { StopCard, StopPreview } from "./stop-card";
+import { stopHref } from "./stop-href";
 import { categoryName, sentimentLabel, tierLabel } from "@/lib/format";
 import { Money, Price } from "@/components/money";
 import {
@@ -39,12 +41,11 @@ import {
   googleMapsRouteUrl,
   hasPin,
 } from "@/lib/map";
-import { DriveSummary, LegHint } from "@/components/road-time";
-import { placeHref, placePhotoKey } from "@/lib/place";
+import { DriveSummary } from "@/components/road-time";
+import { placePhotoKey } from "@/lib/place";
 import { countryHref } from "@/lib/countries";
 import { TripMap, type MapGroup, type MapStop } from "@/components/trip-map";
 import { EditorTake } from "@/components/editor-take";
-import { CouponCode } from "@/components/coupon-code";
 import { getEditor } from "@/lib/editor";
 import { Thumb } from "@/components/thumb";
 import { Snapshots } from "@/components/snapshots";
@@ -87,140 +88,12 @@ function FreeDay({ day, creator }: { day: number; creator: string }) {
   );
 }
 
-type Stop = NonNullable<
-  Awaited<ReturnType<typeof getItinerary>>
->["schedule"][number]["items"][number];
+type Stop = NonNullable<Awaited<ReturnType<typeof getItinerary>>>["schedule"][number]["items"][number];
 
-/** The stop's place page, when its city has pages (a multi-city trip's stop in a small town has none). */
-const stopHref = (i: Stop) => (i.placeSlug && i.city.listed ? placeHref(i.city.slug, i.placeSlug) : undefined);
-
-/** Everything about one stop, shown when its row is tapped. */
-function StopCard({
-  item,
-  leg,
-}: {
-  item: Stop;
-  leg?: { km: number; minutes: number };
-}) {
-  return (
-    <div className="pr-8">
-      <p className="eyebrow">{categoryName[item.category]}</p>
-      <p className="mt-1 font-display text-xl leading-snug font-semibold">
-        {item.name}
-      </p>
-      <p className="mt-1 flex flex-wrap gap-1.5 text-xs">
-        {item.sentiment === "MUST_VISIT" && (
-          <span className="rounded-full bg-accent-soft px-2 py-0.5 font-medium text-accent">
-            {sentimentLabel.MUST_VISIT}
-          </span>
-        )}
-        {item.sentiment === "OPTIONAL" && (
-          <span className="rounded-full bg-line px-2 py-0.5 text-muted">
-            {sentimentLabel.OPTIONAL}
-          </span>
-        )}
-        {item.sentiment === "AVOID" && (
-          <span className="rounded-full bg-red-100 px-2 py-0.5 font-medium text-red-700 dark:bg-red-950 dark:text-red-300">
-            {sentimentLabel.AVOID}
-          </span>
-        )}
-      </p>
-      {item.closedNote && (
-        <p className="mt-2 text-sm font-medium text-red-700 dark:text-red-300">
-          <span className="mr-1.5 rounded-full bg-red-100 px-2 py-0.5 dark:bg-red-950">
-            Closed
-          </span>
-          {item.closedNote !== "Closed" &&
-            item.closedNote !== item.note &&
-            item.closedNote}
-        </p>
-      )}
-      {item.note && <p className="mt-3 text-sm">{item.note}</p>}
-      <LegHint leg={leg} />
-      <div className="mt-4 rounded-2xl bg-background px-4 py-3">
-        <p className="text-lg font-semibold tabular-nums">
-          <Price item={item} />
-          {item.unit && (
-            <span className="ml-1.5 text-sm font-normal text-muted">
-              for {item.quantity} {item.unit}
-              {item.quantity > 1 ? "s" : ""}
-            </span>
-          )}
-        </p>
-        {item.priceCents !== null &&
-          item.priceNote &&
-          // "Free" already says it.
-          !(
-            item.priceCents === 0 && /^free\b.{0,15}$/i.test(item.priceNote)
-          ) && <p className="text-sm text-muted">{item.priceNote}</p>}
-        {item.priceSourceUrl && (
-          <a
-            href={item.priceSourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-1 block text-xs text-muted underline decoration-dotted hover:text-accent"
-          >
-            Typical price from{" "}
-            {new URL(item.priceSourceUrl).hostname.replace(/^www\./, "")}
-            {item.priceCheckedAt &&
-              ` · checked ${new Date(item.priceCheckedAt).toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" })}`}
-          </a>
-        )}
-        {(item.couponCode || item.creditedTo) && (
-          <p className="mt-2 flex flex-wrap items-center gap-2 text-xs">
-            {item.couponCode && (
-              <CouponCode code={item.couponCode} note={item.couponNote} />
-            )}
-            {item.couponNote && (
-              <span className="text-muted">{item.couponNote}</span>
-            )}
-            {item.creditedTo && (
-              <span className="text-muted">
-                via {item.creditedTo}&apos;s link
-              </span>
-            )}
-          </p>
-        )}
-      </div>
-      <div className="mt-4 flex flex-wrap items-center gap-3">
-        {item.bookUrl ? (
-            <a
-              href={item.bookUrl}
-              rel="sponsored noopener noreferrer"
-              target="_blank"
-              className="inline-flex items-center gap-1 rounded-full bg-accent px-4 py-2 text-sm font-medium text-background hover:opacity-90"
-            >
-              {item.bookIsSearch
-                ? `Find on ${item.vendor}`
-                : item.vendor
-                  ? `Book on ${item.vendor}`
-                  : "Book"}{" "}
-              <ExternalLink className="size-3.5" aria-hidden />
-            </a>
-          ) : (
-            item.website && (
-              <a
-                href={item.website}
-                rel="noopener noreferrer"
-                target="_blank"
-                className="inline-flex items-center gap-1 rounded-full border border-line px-4 py-2 text-sm hover:bg-line/50"
-              >
-                Website <ExternalLink className="size-3.5" aria-hidden />
-              </a>
-            )
-          )}
-        {stopHref(item) && (
-          <Link
-            href={stopHref(item)!}
-            className="inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
-          >
-            Open place <ArrowRight className="size-4" aria-hidden />
-          </Link>
-        )}
-      </div>
-    </div>
-  );
-}
+/** "Oct 2026", written on the server: browsers disagree on some month names ("Sep" or "Sept"). */
+const checkedOn = (i: Stop) =>
+  i.priceCheckedAt &&
+  new Date(i.priceCheckedAt).toLocaleDateString("en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
 
 export async function generateStaticParams() {
   return getItinerarySlugs();
@@ -549,32 +422,7 @@ export default async function ItineraryPage({
                   caption: i.name,
                   label: `Day ${day}`,
                   href: stopHref(i),
-                  card: (
-                    <div className="max-h-[60vh] overflow-y-auto">
-                      <p className="eyebrow">
-                        Day {day} · {i.area ? `${i.area} · ` : ""}
-                        {categoryName[i.category]}
-                      </p>
-                      <p className="mt-1 font-display text-lg font-semibold leading-snug">{i.name}</p>
-                      <p className="text-sm text-muted tabular-nums">
-                        <Price item={i} />
-                      </p>
-                      {i.note && (
-                        <p className="mt-2 text-sm">
-                          <span className="font-medium">{it.creator.name}:</span> {i.note}
-                        </p>
-                      )}
-                      {i.blurb && <p className="mt-2 text-sm text-muted">{i.blurb}</p>}
-                      {stopHref(i) && (
-                        <Link
-                          href={stopHref(i)!}
-                          className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline"
-                        >
-                          Open place <ArrowRight className="size-4" aria-hidden />
-                        </Link>
-                      )}
-                    </div>
-                  ),
+                  card: <StopPreview item={i} creator={it.creator.name} />,
                 })),
             )}
           />
@@ -821,13 +669,14 @@ function DayTimeline({
                                     url={item.photoUrl}
                                     alt={item.name}
                                     category={item.category}
+                                    sizes="208px"
                                     className={`mt-2 aspect-[4/3] w-40 rounded-xl sm:w-52 ${skip ? "opacity-50 grayscale" : ""}`}
                                   />
                                 )}
                               </>
                             }
                           >
-                            <StopCard item={item} leg={leg} />
+                            <StopCard item={item} leg={leg} checked={checkedOn(item)} />
                           </StopDetails>
                           {/* "Skip it" stays out of the whole-route bundle, but the traveller can still add it. */}
                           <div className="shrink-0 pt-3">

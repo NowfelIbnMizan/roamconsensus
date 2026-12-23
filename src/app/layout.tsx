@@ -15,7 +15,7 @@ import { CartSync } from "@/components/cart-sync";
 import { googleLoginEnabled } from "@/lib/auth";
 import { VisitorStats } from "@/components/visitor-stats";
 import { EmailSignup, FooterSignup } from "@/components/email-signup";
-import { getDestinations, getPosts } from "@/lib/data";
+import { getCityNames, getShowBlogLink } from "@/lib/data";
 import { getRates } from "@/lib/rates";
 import "./globals.css";
 
@@ -77,13 +77,10 @@ const FOOTER_LINKS = [
   ["/terms", "Terms"],
 ] as const;
 
-// The Blog link waits until there is something to read: a link to an empty page costs a visitor a tap.
-const POSTS_BEFORE_BLOG_LINK = 3;
-
 export default async function RootLayout({ children }: LayoutProps<"/">) {
-  const [{ rates }, cities, posts] = await Promise.all([getRates(), getDestinations(), getPosts()]);
+  const [{ rates }, cities, showBlog] = await Promise.all([getRates(), getCityNames(), getShowBlogLink()]);
   const footerLinks: readonly (readonly [string, string])[] =
-    posts.length >= POSTS_BEFORE_BLOG_LINK
+    showBlog
       ? [...FOOTER_LINKS.slice(0, 3), ["/blog", "Blog"], ...FOOTER_LINKS.slice(3)]
       : FOOTER_LINKS;
   return (
@@ -179,7 +176,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
                   <Suspense
                     fallback={<EmailSignup label="When we add a city or creator route." button="Sign up" />}
                   >
-                    <FooterSignup cities={cities.map(({ slug, name }) => ({ slug, name }))} />
+                    <FooterSignup cities={cities} />
                   </Suspense>
                 </div>
               </div>

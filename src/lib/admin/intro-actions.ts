@@ -4,7 +4,7 @@ import { updateTag } from "next/cache";
 import { redirect } from "next/navigation";
 import { after } from "next/server";
 import { db } from "@/lib/db";
-import { CONTENT_TAG } from "@/lib/data";
+import { tags } from "@/lib/content-tags";
 import { requireAdmin } from "@/lib/admin/auth";
 import { submitToIndexNow } from "@/lib/indexnow";
 import { canDraft, draftIntro, pageFacts } from "@/lib/intros";
@@ -42,7 +42,7 @@ export async function approveIntroAction(fd: FormData) {
     create: { path, text, approvedAt: now },
     update: { text, draft: null, approvedAt: now },
   });
-  updateTag(CONTENT_TAG);
+  updateTag(tags.intro(path));
   after(() => submitToIndexNow([path]));
   back(path, "Live on the page.");
 }
@@ -53,6 +53,6 @@ export async function removeIntroAction(fd: FormData) {
   const path = String(fd.get("path") ?? "");
   const row = await db.pageIntro.findUnique({ where: { path } });
   if (row?.text) await db.pageIntro.update({ where: { path }, data: { draft: row.draft ?? row.text, text: null, approvedAt: null } });
-  updateTag(CONTENT_TAG);
+  updateTag(tags.intro(path));
   back(path, "Taken off the page. The text is kept as a draft.");
 }

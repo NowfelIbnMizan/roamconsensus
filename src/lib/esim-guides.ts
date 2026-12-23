@@ -1,4 +1,5 @@
 import { cacheLife, cacheTag } from "next/cache";
+import { CONTENT_TAG, tags } from "@/lib/content-tags";
 import { db } from "@/lib/db";
 
 /**
@@ -16,7 +17,7 @@ export type EsimGuide = {
 export async function getEsimGuide(country: string): Promise<EsimGuide | null> {
   "use cache";
   cacheLife("max");
-  cacheTag("content");
+  cacheTag(CONTENT_TAG, tags.esim(country));
   const row = await db.esimGuide.findUnique({ where: { country } });
   return (row?.data as EsimGuide | undefined) ?? null;
 }
