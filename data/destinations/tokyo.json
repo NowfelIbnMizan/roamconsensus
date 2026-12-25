@@ -1288,6 +1288,64 @@
       "lat": 35.66008,
       "lng": 139.69718,
       "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "takashimaya-nihonbashi",
+      "name": "Takashimaya Nihonbashi",
+      "category": "FOOD",
+      "area": "Nihonbashi",
+      "blurb": "Grand department store with a basement food hall of bento, sweets and perfect fruit.",
+      "lat": 35.680763,
+      "lng": 139.773529,
+      "website": "https://www.takashimaya-global.com/en/stores/nihombashi/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "kikanbo-kanda",
+      "name": "Kikanbo",
+      "category": "FOOD",
+      "area": "Kanda",
+      "blurb": "Spicy miso ramen: you choose the level of chilli and of numbing sansho pepper.",
+      "lat": 35.693642,
+      "lng": 139.772354,
+      "website": "https://kikanbo.co.jp/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "dozeu-iidaya",
+      "name": "Dozeu Iidaya",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Long-running restaurant for dojo (loach) hot pot.",
+      "tip": "Closed Wednesdays.",
+      "lat": 35.713974,
+      "lng": 139.791565,
+      "website": "http://dozeu-iidaya.com/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "gyorai-koishikawa",
+      "name": "Honkare Chuka Soba Gyorai",
+      "category": "FOOD",
+      "area": "Koishikawa",
+      "blurb": "Ramen shop that brews its fish broth in a coffee siphon.",
+      "tip": "Closed Wednesdays.",
+      "lat": 35.710556,
+      "lng": 139.751755,
+      "website": "https://bond-of-hearts.jp/shop_gyorai.html",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "den-jingumae",
+      "name": "Den",
+      "category": "FOOD",
+      "area": "Jingumae",
+      "blurb": "Zaiyu Hasegawa's playful Japanese restaurant, two Michelin stars in the 2026 guide.",
+      "tip": "Book ahead. Closed Sundays.",
+      "lat": 35.673141,
+      "lng": 139.712692,
+      "website": "https://www.jimbochoden.com/",
+      "checkedAt": "2026-12-25"
     }
   ],
   "creators": [
@@ -1352,6 +1410,14 @@
       "facebookUrl": "https://www.facebook.com/BestEverFoodReviewShow/",
       "youtubeUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
       "bio": "Sonny Side, an American who has lived in Asia for 10 years, hunting down the most unique food in each country."
+    },
+    {
+      "handle": "philrosenthal",
+      "name": "Phil Rosenthal",
+      "platform": "BLOG",
+      "profileUrl": "https://www.philrosenthalworld.com/",
+      "websiteUrl": "https://www.philrosenthalworld.com/",
+      "bio": "TV writer and host of Netflix's Somebody Feed Phil. His site lists where he ate in each city."
     }
   ],
   "itineraries": [
@@ -2648,6 +2714,84 @@
           "note": "Kaminari okoshi sweet rice cracker",
           "price": 2.72,
           "priceNote": "creator: ¥300"
+        }
+      ]
+    },
+    {
+      "slug": "tokyo-food-guide-philrosenthal",
+      "title": "Phil Rosenthal's Tokyo: where Phil ate",
+      "summary": "Where Phil Rosenthal ate in Tokyo for I'll Have What Phil's Having, the PBS show he made before Somebody Feed Phil: two ramen shops, loach hot pot, sushi and two of the city's top tables. His site has a list, not a day plan, so we grouped it by area over three days.",
+      "tier": "MIDRANGE",
+      "days": 3,
+      "creator": "philrosenthal",
+      "sourceUrl": "https://www.philrosenthalworld.com/cities/tokyo",
+      "items": [
+        {
+          "day": 1,
+          "name": "Takashimaya Nihonbashi",
+          "category": "FOOD",
+          "place": "takashimaya-nihonbashi",
+          "note": "Food hall: bento boxes and gift fruit",
+          "price": 0,
+          "priceNote": "free to walk in; food extra"
+        },
+        {
+          "day": 1,
+          "name": "Kikanbo",
+          "category": "FOOD",
+          "place": "kikanbo-kanda",
+          "note": "Extra-spicy ramen",
+          "price": 6.52,
+          "priceNote": "miso ramen ¥1,030",
+          "priceSource": "https://menufans.com/place/kikanbo-kanda-honten-019aea847d1a7283b142ce0e74142b75"
+        },
+        {
+          "day": 1,
+          "name": "Kyubey Ginza",
+          "category": "FOOD",
+          "place": "kyubey-ginza",
+          "note": "Omakase sushi at the counter",
+          "price": 159.08,
+          "priceNote": "average dinner about $159",
+          "priceSource": "https://www.byfood.com/restaurant/ginza-kyubey-1607"
+        },
+        {
+          "day": 2,
+          "name": "Dozeu Iidaya",
+          "category": "FOOD",
+          "place": "dozeu-iidaya",
+          "note": "Loach hot pot",
+          "price": 9.81,
+          "priceNote": "loach pot ¥1,550–1,950",
+          "priceSource": "https://savorjapan.com/0006042832/menus"
+        },
+        {
+          "day": 2,
+          "name": "Gyorai",
+          "category": "FOOD",
+          "place": "gyorai-koishikawa",
+          "note": "Ramen with siphon-brewed broth"
+        },
+        {
+          "day": 3,
+          "name": "Den",
+          "category": "FOOD",
+          "place": "den-jingumae",
+          "note": "\"Den-tucky\" fried chicken, the chef's joke on the fast-food box"
+        },
+        {
+          "day": 3,
+          "name": "Narisawa",
+          "category": "FOOD",
+          "place": "narisawa",
+          "note": "Bread baked at the table, served with \"moss\" butter"
+        },
+        {
+          "day": 3,
+          "name": "Omoide Yokocho (Memory Lane)",
+          "category": "FOOD",
+          "place": "omoide-yokocho",
+          "note": "Grilled eel skewers with TV personality Dave Spector"
         }
       ]
     }

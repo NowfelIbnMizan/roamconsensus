@@ -841,6 +841,71 @@
       "lat": 37.55507,
       "lng": 126.92382,
       "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "mabokrim-tteokbokki",
+      "name": "Mabokrim Tteokbokki",
+      "category": "FOOD",
+      "area": "Sindang",
+      "blurb": "Pan-cooked tteokbokki (spicy rice cakes) on Sindang-dong's tteokbokki street.",
+      "tip": "Closed on the 2nd and 4th Monday of the month.",
+      "lat": 37.563229,
+      "lng": 127.015106,
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "neungra-bapsang",
+      "name": "Neungra Bapsang",
+      "category": "FOOD",
+      "area": "Jongno",
+      "blurb": "North Korean home cooking: soondae (blood sausage) and potato dumplings.",
+      "lat": 37.570755,
+      "lng": 126.989571,
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "samcheongdong-jukkumi-kalguksu",
+      "name": "Samcheongdong Jukkumi Kalguksu",
+      "category": "FOOD",
+      "area": "Jongno-gu (Bukchon)",
+      "blurb": "Knife-cut seafood noodles, spicy webfoot octopus and army stew on Samcheong-ro.",
+      "lat": 37.584578,
+      "lng": 126.982418,
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "chung-mi-shim",
+      "name": "Chung Mi Shim",
+      "category": "FOOD",
+      "area": "Gangnam-gu",
+      "blurb": "Korean BBQ restaurant in Cheongdam.",
+      "tip": "Looks closed: a different BBQ restaurant is listed at this address (Dec 2026).",
+      "lat": 37.526039,
+      "lng": 127.047173,
+      "closed": true,
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "ddobagi-chicken",
+      "name": "Ddobagi Chicken",
+      "category": "FOOD",
+      "area": "Hongdae",
+      "blurb": "Fried chicken and beer near Sangsu Station.",
+      "lat": 37.546722,
+      "lng": 126.923203,
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "jungsik-seoul",
+      "name": "Jungsik",
+      "category": "FOOD",
+      "area": "Gangnam-gu",
+      "blurb": "Modern Korean tasting menus, two Michelin stars in the 2026 guide.",
+      "tip": "Book ahead.",
+      "lat": 37.525646,
+      "lng": 127.041077,
+      "website": "http://www.jungsik.kr/",
+      "checkedAt": "2026-12-25"
     }
   ],
   "creators": [
@@ -886,6 +951,14 @@
       "profileUrl": "https://www.youtube.com/@StrictlyDumpling",
       "youtubeUrl": "https://www.youtube.com/@StrictlyDumpling",
       "bio": "Mike Chen's food channel: cheap eats, buffets and street food around the world."
+    },
+    {
+      "handle": "philrosenthal",
+      "name": "Phil Rosenthal",
+      "platform": "BLOG",
+      "profileUrl": "https://www.philrosenthalworld.com/",
+      "websiteUrl": "https://www.philrosenthalworld.com/",
+      "bio": "TV writer and host of Netflix's Somebody Feed Phil. His site lists where he ate in each city."
     }
   ],
   "itineraries": [
@@ -1904,6 +1977,106 @@
           "category": "FOOD",
           "place": "illu-cafeteria",
           "note": "Korean buffet"
+        }
+      ]
+    },
+    {
+      "slug": "seoul-food-guide-philrosenthal",
+      "title": "Phil Rosenthal's Seoul: Somebody Feed Phil food stops",
+      "summary": "Where Phil Rosenthal ate in the Seoul episode of Somebody Feed Phil: tteokbokki, market pancakes, North Korean dumplings, fried chicken and a two-star tasting menu. His site has a list, not a day plan, so we grouped it by area over three days.",
+      "tier": "MIDRANGE",
+      "days": 3,
+      "creator": "philrosenthal",
+      "sourceUrl": "https://philrosenthalworld.com/cities/seoul",
+      "items": [
+        {
+          "day": 1,
+          "name": "Samcheongdong Jukkumi Kalguksu",
+          "category": "FOOD",
+          "place": "samcheongdong-jukkumi-kalguksu",
+          "note": "Army stew, kimchi dumplings, spicy squid and seafood knife-cut noodles",
+          "price": 15.07,
+          "priceNote": "₩20,000–30,000 a person",
+          "priceSource": "https://eatingseoul.com/ru/restaurants/samcheong/samcheongdong-jukkumi-kalguksu"
+        },
+        {
+          "day": 1,
+          "name": "Bukchon Hanok Village",
+          "category": "EXPERIENCE",
+          "place": "bukchon-hanok-village",
+          "note": "Old hanok lanes. People live here, so keep your voice down.",
+          "price": 0,
+          "priceNote": "free; fines up to 100,000 KRW in the red zone from 5 pm to 10 am"
+        },
+        {
+          "day": 1,
+          "name": "Neungra Bapsang",
+          "category": "FOOD",
+          "place": "neungra-bapsang",
+          "note": "North Korean cooking: soondae and potato dumplings"
+        },
+        {
+          "day": 2,
+          "name": "Gwangjang Market",
+          "category": "FOOD",
+          "place": "gwangjang-market",
+          "note": "Mung bean pancake, knife-cut noodles and live octopus",
+          "price": 3.57,
+          "priceNote": "KRW 5,000, mung bean pancake",
+          "priceSource": "https://www.seoultourism.org/gwangjang-market-food-guide/"
+        },
+        {
+          "day": 2,
+          "name": "Dongdaemun Design Plaza",
+          "category": "EXPERIENCE",
+          "place": "dongdaemun-design-plaza",
+          "note": "A look at the building between meals",
+          "price": 0,
+          "priceNote": "free to walk around; exhibitions extra"
+        },
+        {
+          "day": 2,
+          "name": "Mabokrim Tteokbokki",
+          "category": "FOOD",
+          "place": "mabokrim-tteokbokki",
+          "note": "Spicy tteokbokki, shared with model Irene Kim",
+          "price": 6.4,
+          "priceNote": "half of the ₩17,000 set for two",
+          "priceSource": "https://www.diningcode.com/profile.php?rid=KqVwpKJ07lC2"
+        },
+        {
+          "day": 3,
+          "name": "Noryangjin Fish Market",
+          "category": "FOOD",
+          "place": "noryangjin-fish-market",
+          "note": "Pick your seafood downstairs, have it cooked upstairs. Phil had crab."
+        },
+        {
+          "day": 3,
+          "name": "Ddobagi Chicken",
+          "category": "FOOD",
+          "place": "ddobagi-chicken",
+          "note": "Korean fried chicken",
+          "price": 9.04,
+          "priceNote": "₩12,000 for a chicken",
+          "priceSource": "https://www.diningcode.com/profile.php?rid=g71EeTbKwkdf"
+        },
+        {
+          "day": 3,
+          "name": "Chung Mi Shim",
+          "category": "FOOD",
+          "place": "chung-mi-shim",
+          "note": "Korean BBQ with soju"
+        },
+        {
+          "day": 3,
+          "name": "Jungsik",
+          "category": "FOOD",
+          "place": "jungsik-seoul",
+          "note": "The splurge: a modern Korean tasting menu",
+          "price": 173.27,
+          "priceNote": "lunch ₩230,000; dinner ₩330,000",
+          "priceSource": "https://citiesinsider.com/country/south-korea/seoul/fine-dining-and-fusion/en"
         }
       ]
     }
