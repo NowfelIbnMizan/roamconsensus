@@ -380,6 +380,164 @@
       "checkedAt": "2026-11-02",
       "lat": 33.4895,
       "lng": 126.487
+    },
+    {
+      "slug": "lotte-city-hotel-jeju",
+      "name": "LOTTE City Hotel Jeju",
+      "category": "STAY",
+      "area": "Jeju City",
+      "blurb": "High-rise hotel in the Yeon-dong area.",
+      "lat": 33.490334,
+      "lng": 126.486664,
+      "website": "https://www.lottehotel.com/jeju-city"
+    },
+    {
+      "slug": "gozip-dol-wooluck",
+      "name": "Gozip Dol Wooluck",
+      "category": "FOOD",
+      "area": "Jeju City",
+      "blurb": "Jeju restaurant known for braised rockfish.",
+      "lat": 33.516342,
+      "lng": 126.528023
+    },
+    {
+      "slug": "jung-jong-black-pork",
+      "name": "Jung Jong Jeju Black Pork BBQ",
+      "category": "FOOD",
+      "area": "Jeju City",
+      "blurb": "Black pork barbecue restaurant.",
+      "lat": 33.489468,
+      "lng": 126.502121
+    },
+    {
+      "slug": "tapdong-promenade",
+      "name": "Tapdong Seaside Promenade",
+      "category": "EXPERIENCE",
+      "area": "Jeju City",
+      "blurb": "Seafront walkway in the old town.",
+      "lat": 33.518097,
+      "lng": 126.526756
+    },
+    {
+      "slug": "nuwemaru-street",
+      "name": "Nuwemaru Street",
+      "category": "EXPERIENCE",
+      "area": "Jeju City",
+      "blurb": "Pedestrian shopping and café street in Yeon-dong.",
+      "lat": 33.4884,
+      "lng": 126.4907
+    },
+    {
+      "slug": "jeju-folk-village",
+      "name": "Jeju Folk Village",
+      "category": "EXPERIENCE",
+      "area": "Pyoseon",
+      "blurb": "Open-air museum of traditional Jeju houses.",
+      "lat": 33.324333,
+      "lng": 126.841698,
+      "website": "http://www.jejufolk.com/"
+    },
+    {
+      "slug": "pyoseon-beach",
+      "name": "Pyoseon Beach",
+      "category": "EXPERIENCE",
+      "area": "Pyoseon",
+      "blurb": "Wide, shallow beach by the folk village.",
+      "lat": 33.325871,
+      "lng": 126.842468
+    },
+    {
+      "slug": "jejugot-haemul-ramyeon",
+      "name": "Jejugot Seogwipo Haemul Ramyeon",
+      "category": "FOOD",
+      "area": "Seogwipo",
+      "blurb": "Seafood ramyeon by the Jeongbang Waterfall car park.",
+      "lat": 33.244755,
+      "lng": 126.57341
+    },
+    {
+      "slug": "jeongbang-waterfall",
+      "name": "Jeongbang Waterfall",
+      "category": "EXPERIENCE",
+      "area": "Seogwipo",
+      "blurb": "23 m waterfall that drops almost straight into the sea.",
+      "lat": 33.244854,
+      "lng": 126.571693
+    },
+    {
+      "slug": "arario-museum-tapdong",
+      "name": "Arario Museum Tapdong Cinema",
+      "category": "EXPERIENCE",
+      "area": "Jeju City",
+      "blurb": "Contemporary art in a converted cinema.",
+      "lat": 33.517929,
+      "lng": 126.523926,
+      "website": "http://www.arariomuseum.org"
+    },
+    {
+      "slug": "dombedon",
+      "name": "Dombedon",
+      "category": "FOOD",
+      "area": "Jeju City",
+      "blurb": "Black pork restaurant by Black Pork Street.",
+      "lat": 33.515579,
+      "lng": 126.52668
+    },
+    {
+      "slug": "yongyeon-pond",
+      "name": "Yongyeon Pond",
+      "category": "EXPERIENCE",
+      "area": "Jeju City",
+      "blurb": "Narrow green inlet with a footbridge lit at night.",
+      "lat": 33.514954,
+      "lng": 126.514252
+    },
+    {
+      "slug": "yongduam-rock",
+      "name": "Yongduam Rock",
+      "category": "EXPERIENCE",
+      "area": "Jeju City",
+      "blurb": "Lava formation shaped like a dragon's head.",
+      "lat": 33.515881,
+      "lng": 126.511742
+    },
+    {
+      "slug": "aewol-cafe-street",
+      "name": "Aewol Café Street",
+      "category": "EXPERIENCE",
+      "area": "Aewol",
+      "blurb": "Cluster of cafés above the sea.",
+      "lat": 33.462109,
+      "lng": 126.310768
+    },
+    {
+      "slug": "gwakji-beach",
+      "name": "Gwakji Beach",
+      "category": "EXPERIENCE",
+      "area": "Aewol",
+      "blurb": "Pale sand beach on the west coast.",
+      "lat": 33.45013,
+      "lng": 126.304291
+    },
+    {
+      "slug": "yongmeori-coast",
+      "name": "Yongmeori Coast",
+      "category": "EXPERIENCE",
+      "area": "Andeok",
+      "blurb": "Walk under layered sandstone cliffs at sea level.",
+      "tip": "Open only when tide and weather allow, so check on the day.",
+      "lat": 33.231747,
+      "lng": 126.314682
+    },
+    {
+      "slug": "the-universal-wave",
+      "name": "The Universal Wave (Uzupa)",
+      "category": "FOOD",
+      "area": "Jeju City",
+      "blurb": "Seafront restaurant and bar on Tapdong-ro.",
+      "lat": 33.517681,
+      "lng": 126.516693,
+      "website": "https://www.instagram.com/uzupa_theuniversewave/"
     }
   ],
   "creators": [
@@ -389,6 +547,13 @@
       "platform": "BLOG",
       "profileUrl": "https://www.willflyforfood.net",
       "bio": "Food-focused travel blog by JB and Renée."
+    },
+    {
+      "handle": "destinationlesstravel",
+      "name": "Destinationless Travel",
+      "platform": "BLOG",
+      "profileUrl": "https://destinationlesstravel.com",
+      "bio": "Dan and Bailey, travelling the world full-time for over ten years."
     }
   ],
   "itineraries": [
@@ -564,6 +729,225 @@
           "category": "FOOD",
           "place": "nene-chicken",
           "note": "Dinner: three-flavour fried chicken platter, delivered via hotel reception."
+        }
+      ]
+    },
+    {
+      "slug": "jeju-3-days-destinationlesstravel",
+      "title": "3 days in Jeju with Dan and Bailey",
+      "summary": "The east coast on day one (Seongsan Ilchulbong, Manjanggul and Seopjikoji), a taxi day to the folk village, Jeongbang Waterfall and Jeju City on day two, then the west: Aewol cafés, Gwakji Beach and the Yongmeori cliffs.",
+      "tier": "MIDRANGE",
+      "days": 3,
+      "creator": "destinationlesstravel",
+      "sourceUrl": "https://destinationlesstravel.com/three-days-in-jeju-south-korea-itinerary/",
+      "items": [
+        {
+          "day": 1,
+          "name": "LOTTE City Hotel Jeju",
+          "category": "STAY",
+          "place": "lotte-city-hotel-jeju",
+          "note": "The creators' mid-range pick. Or Hotel Regent Marine The Blue (budget) or Grand Hyatt Jeju (luxury).",
+          "price": 100,
+          "priceNote": "creator: about $100–250 a night",
+          "unit": "night",
+          "quantity": 2
+        },
+        {
+          "day": 1,
+          "name": "Seongsan Ilchulbong",
+          "category": "EXPERIENCE",
+          "place": "seongsan-ilchulbong",
+          "note": "Climb the crater for the coast views",
+          "price": 3.77,
+          "priceNote": "KRW 5,000 per adult",
+          "priceSource": "https://www.ktriptips.com/eng/tourspot/335389"
+        },
+        {
+          "day": 1,
+          "name": "Manjanggul Lava Tube",
+          "category": "EXPERIENCE",
+          "place": "manjanggul-lava-tube",
+          "note": "Walk through a long lava cave",
+          "price": 3.01,
+          "priceNote": "KRW 4,000 per adult",
+          "priceSource": "https://jeju-island.org/manjanggul-cave/"
+        },
+        {
+          "day": 1,
+          "name": "Seopjikoji",
+          "category": "EXPERIENCE",
+          "place": "seopjikoji",
+          "note": "Breezy cliff walk to a lighthouse",
+          "price": 0,
+          "priceNote": "free",
+          "priceSource": "https://www.ktriptips.com/eng/tourspot/335533"
+        },
+        {
+          "day": 1,
+          "name": "Gozip Dol Wooluck",
+          "category": "FOOD",
+          "place": "gozip-dol-wooluck",
+          "note": "Dinner downtown"
+        },
+        {
+          "day": 1,
+          "name": "Jung Jong Jeju Black Pork BBQ",
+          "category": "FOOD",
+          "place": "jung-jong-black-pork",
+          "note": "Or black pork here instead",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 1,
+          "name": "Tapdong Seaside Promenade",
+          "category": "EXPERIENCE",
+          "place": "tapdong-promenade",
+          "note": "Evening walk by the sea",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Nuwemaru Street",
+          "category": "EXPERIENCE",
+          "place": "nuwemaru-street",
+          "note": "Or neon lights, cafés and desserts",
+          "price": 0,
+          "priceNote": "free to walk",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 2,
+          "name": "Taxi for the day",
+          "category": "TRANSIT",
+          "place": "jeju-private-driver",
+          "note": "Arrange it the day before",
+          "price": 45.2,
+          "priceNote": "creator: KRW 60,000–90,000"
+        },
+        {
+          "day": 2,
+          "name": "Cafe Muro",
+          "category": "FOOD",
+          "note": "Breakfast with a view. Opens at 9 am."
+        },
+        {
+          "day": 2,
+          "name": "Jeju Folk Village",
+          "category": "EXPERIENCE",
+          "place": "jeju-folk-village",
+          "note": "Open-air museum",
+          "price": 11.3,
+          "priceNote": "creator: KRW 15,000"
+        },
+        {
+          "day": 2,
+          "name": "Pyoseon Beach",
+          "category": "EXPERIENCE",
+          "place": "pyoseon-beach",
+          "note": "Short stroll next door",
+          "price": 0,
+          "priceNote": "free",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 2,
+          "name": "Jejugot Seogwipo Haemul Ramyeon",
+          "category": "FOOD",
+          "place": "jejugot-haemul-ramyeon",
+          "note": "Seafood ramyeon for lunch"
+        },
+        {
+          "day": 2,
+          "name": "Jeongbang Waterfall",
+          "category": "EXPERIENCE",
+          "place": "jeongbang-waterfall",
+          "note": "Falls into the sea",
+          "price": 1.51,
+          "priceNote": "creator: KRW 2,000"
+        },
+        {
+          "day": 2,
+          "name": "Arario Museum Tapdong Cinema",
+          "category": "EXPERIENCE",
+          "place": "arario-museum-tapdong",
+          "note": "Contemporary art",
+          "price": 15.07,
+          "priceNote": "creator: KRW 20,000"
+        },
+        {
+          "day": 2,
+          "name": "Dongmun Traditional Market",
+          "category": "FOOD",
+          "place": "dongmun-market",
+          "note": "Street food and snacks"
+        },
+        {
+          "day": 2,
+          "name": "Dombedon",
+          "category": "FOOD",
+          "place": "dombedon",
+          "note": "Charcoal black pork"
+        },
+        {
+          "day": 2,
+          "name": "Yongyeon Pond",
+          "category": "EXPERIENCE",
+          "place": "yongyeon-pond",
+          "note": "Evening walk over the footbridge",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 2,
+          "name": "Yongduam Rock",
+          "category": "EXPERIENCE",
+          "place": "yongduam-rock",
+          "note": "Lit up at night",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 3,
+          "name": "Aewol Café Street",
+          "category": "EXPERIENCE",
+          "place": "aewol-cafe-street",
+          "note": "Coffee with an ocean view",
+          "price": 0,
+          "priceNote": "free to walk; drinks extra"
+        },
+        {
+          "day": 3,
+          "name": "Gwakji Beach",
+          "category": "EXPERIENCE",
+          "place": "gwakji-beach",
+          "note": "Stroll or paddle",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 3,
+          "name": "Sanbangsan",
+          "category": "EXPERIENCE",
+          "place": "sanbangsan",
+          "note": "Views of the volcanic dome"
+        },
+        {
+          "day": 3,
+          "name": "Yongmeori Coast",
+          "category": "EXPERIENCE",
+          "place": "yongmeori-coast",
+          "note": "Cliff walk at low tide",
+          "price": 1.51,
+          "priceNote": "KRW 2,000 per adult",
+          "priceSource": "https://heyktravel.com/yongmeori-coast-jeju/"
+        },
+        {
+          "day": 3,
+          "name": "The Universal Wave",
+          "category": "FOOD",
+          "place": "the-universal-wave",
+          "note": "Fusion dinner, drinks and the sunset"
         }
       ]
     }

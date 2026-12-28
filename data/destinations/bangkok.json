@@ -877,6 +877,198 @@
       "lat": 13.82171,
       "lng": 100.53255,
       "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "rongros-bangkok",
+      "name": "Rongros",
+      "category": "FOOD",
+      "area": "Rattanakosin",
+      "blurb": "Riverside Thai restaurant opposite Wat Arun.",
+      "lat": 13.744243,
+      "lng": 100.491745,
+      "website": "https://linktr.ee/RONGROS_bkk"
+    },
+    {
+      "slug": "aunt-paad-phad-kaphrao",
+      "name": "Aunt Paad Phad Kaphrao",
+      "category": "FOOD",
+      "area": "Bangkok Noi",
+      "blurb": "Made-to-order pad kra pao near Siriraj Hospital.",
+      "lat": 13.755464,
+      "lng": 100.486298
+    },
+    {
+      "slug": "pad-thai-fai-ta-lu",
+      "name": "Pad Thai Fai Ta Lu",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Pad thai cooked over fierce flames on Dinso Road.",
+      "lat": 13.757897,
+      "lng": 100.502174
+    },
+    {
+      "slug": "mit-ko-yuan",
+      "name": "Mit Ko Yuan",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Old-school Thai restaurant by the Giant Swing.",
+      "lat": 13.753825,
+      "lng": 100.501091
+    },
+    {
+      "slug": "raan-jay-fai",
+      "name": "Raan Jay Fai",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Jay Fai's street kitchen, famous for its crab omelette and her ski goggles.",
+      "tip": "No reservations, so queue early. Open Wednesday to Saturday.",
+      "lat": 13.752594,
+      "lng": 100.504799
+    },
+    {
+      "slug": "ann-guay-tiew-kua-gai",
+      "name": "Ann Guay Tiew Kua Gai",
+      "category": "FOOD",
+      "area": "Old Town",
+      "blurb": "Wok-charred noodles with chicken and egg.",
+      "lat": 13.746471,
+      "lng": 100.512085
+    },
+    {
+      "slug": "baan-kuay-tiew-ruathong",
+      "name": "Baan Kuay Tiew Ruathong",
+      "category": "FOOD",
+      "area": "Victory Monument",
+      "blurb": "Tiny, cheap bowls of boat noodles by the canal.",
+      "lat": 13.76562,
+      "lng": 100.539246
+    },
+    {
+      "slug": "soei-restaurant",
+      "name": "Soei Restaurant",
+      "category": "FOOD",
+      "area": "Phaya Thai",
+      "blurb": "Casual Thai restaurant known for fried mackerel cheeks.",
+      "lat": 13.785372,
+      "lng": 100.536446
+    },
+    {
+      "slug": "pe-aor-tom-yum-goong",
+      "name": "Pe Aor Tom Yum Goong",
+      "category": "FOOD",
+      "area": "Ratchathewi",
+      "blurb": "Tom yum noodle soup piled with prawns.",
+      "lat": 13.755849,
+      "lng": 100.529503
+    },
+    {
+      "slug": "krob-kun-bacc",
+      "name": "Krob Kun",
+      "category": "FOOD",
+      "area": "Siam",
+      "blurb": "Pad kra pao counter inside the Bangkok Art and Culture Centre.",
+      "lat": 13.746722,
+      "lng": 100.530151
+    },
+    {
+      "slug": "pu-tie-wonton",
+      "name": "Pu Tie Shrimp Wonton Noodles",
+      "category": "FOOD",
+      "area": "Siam",
+      "blurb": "Shrimp wonton noodle shop on Rama I Road.",
+      "lat": 13.746781,
+      "lng": 100.5299
+    },
+    {
+      "slug": "madam-somtum",
+      "name": "Madam Somtum",
+      "category": "FOOD",
+      "area": "Phloen Chit",
+      "blurb": "Isan food and papaya salad near Phloen Chit.",
+      "lat": 13.742346,
+      "lng": 100.549255
+    },
+    {
+      "slug": "sanguan-sri",
+      "name": "Sanguan Sri",
+      "category": "FOOD",
+      "area": "Phloen Chit",
+      "blurb": "Long-running Thai lunch spot on Wireless Road.",
+      "lat": 13.741953,
+      "lng": 100.547394
+    },
+    {
+      "slug": "sabaijai-ekkamai",
+      "name": "Sabaijai",
+      "category": "FOOD",
+      "area": "Ekkamai",
+      "blurb": "Isan grilled chicken and papaya salad.",
+      "lat": 13.729865,
+      "lng": 100.585609
+    },
+    {
+      "slug": "somtum-der-saladaeng",
+      "name": "Somtum Der",
+      "category": "FOOD",
+      "area": "Silom",
+      "blurb": "Isan restaurant with a long list of papaya salads.",
+      "lat": 13.727603,
+      "lng": 100.536369,
+      "website": "http://www.somtumder.com/home.html"
+    },
+    {
+      "slug": "krua-aroy-aroy",
+      "name": "Krua Aroy-Aroy",
+      "category": "FOOD",
+      "area": "Silom",
+      "blurb": "Simple curry shop near the Sri Maha Mariamman temple.",
+      "lat": 13.724258,
+      "lng": 100.52314
+    },
+    {
+      "slug": "mr-joe-kway-chap",
+      "name": "Mr. Joe",
+      "category": "FOOD",
+      "area": "Chan Road",
+      "blurb": "Peppery kway chap (rolled noodles) with crispy pork belly.",
+      "lat": 13.709242,
+      "lng": 100.514099
+    },
+    {
+      "slug": "tang-jai-yang",
+      "name": "Tang Jai Yang",
+      "category": "FOOD",
+      "area": "Chan Road",
+      "blurb": "Barbecued pork over rice.",
+      "lat": 13.709768,
+      "lng": 100.51178
+    },
+    {
+      "slug": "rot-rue-dee",
+      "name": "Rot Rue Dee",
+      "category": "FOOD",
+      "area": "Khlong San",
+      "blurb": "Thai restaurant on Charoen Nakhon Road.",
+      "lat": 13.717655,
+      "lng": 100.507469
+    },
+    {
+      "slug": "sum-rub-yen",
+      "name": "Sum Rub Yen",
+      "category": "FOOD",
+      "area": "Khlong San",
+      "blurb": "Home-style Thai cooking off Charoen Nakhon Road.",
+      "lat": 13.712033,
+      "lng": 100.49781
+    },
+    {
+      "slug": "kaprao-1993",
+      "name": "Original Pad Kra Pao 1993",
+      "category": "FOOD",
+      "area": "Khlong San",
+      "blurb": "Shop devoted to pad kra pao (basil stir-fry).",
+      "lat": 13.722861,
+      "lng": 100.495583
     }
   ],
   "creators": [
@@ -936,6 +1128,13 @@
       "facebookUrl": "https://www.facebook.com/BestEverFoodReviewShow/",
       "youtubeUrl": "https://www.youtube.com/@BestEverFoodReviewShow",
       "bio": "Sonny Side, an American who has lived in Asia for 10 years, hunting down the most unique food in each country."
+    },
+    {
+      "handle": "willflyforfood",
+      "name": "Will Fly For Food",
+      "platform": "BLOG",
+      "profileUrl": "https://www.willflyforfood.net",
+      "bio": "Food-focused travel blog by JB and Renée."
     }
   ],
   "itineraries": [
@@ -1836,6 +2035,192 @@
           "note": "Pork nose, bamboo soup, roti, fried needle mushrooms, fried pork intestine",
           "price": 3.06,
           "priceNote": "creator: ฿100 for 5 snacks"
+        }
+      ]
+    },
+    {
+      "slug": "bangkok-food-guide-willflyforfood",
+      "title": "Will Fly for Food's Bangkok restaurants",
+      "summary": "24 Bangkok restaurants and stalls from JB and Renée: boat noodles, pad thai, pad kra pao, Isan grills and Jay Fai's crab omelette. Their guide is a list, so we grouped it by area over four days and left out the one they mark as closed.",
+      "tier": "BUDGET",
+      "days": 4,
+      "creator": "willflyforfood",
+      "sourceUrl": "https://www.willflyforfood.net/bangkok-food-guide/",
+      "items": [
+        {
+          "day": 1,
+          "name": "Aunt Paad Phad Kaphrao",
+          "category": "FOOD",
+          "place": "aunt-paad-phad-kaphrao",
+          "note": "Classic chicken pad kra pao"
+        },
+        {
+          "day": 1,
+          "name": "Rongros",
+          "category": "FOOD",
+          "place": "rongros-bangkok",
+          "note": "Fish cakes, Isan sausage and green curry",
+          "price": 18.04,
+          "priceNote": "creator: 1,213 THB for two in 2023, half each"
+        },
+        {
+          "day": 1,
+          "name": "Mit Ko Yuan",
+          "category": "FOOD",
+          "place": "mit-ko-yuan",
+          "note": "Tom yum"
+        },
+        {
+          "day": 1,
+          "name": "Pad Thai Fai Ta Lu",
+          "category": "FOOD",
+          "place": "pad-thai-fai-ta-lu",
+          "note": "Smoky pad thai. Costs more than most."
+        },
+        {
+          "day": 1,
+          "name": "Raan Jay Fai",
+          "category": "FOOD",
+          "place": "raan-jay-fai",
+          "note": "Crab omelette, pad see ew and tom yum"
+        },
+        {
+          "day": 1,
+          "name": "Ann Guay Tiew Kua Gai",
+          "category": "FOOD",
+          "place": "ann-guay-tiew-kua-gai",
+          "note": "Fried chicken noodles and crispy chicken skin"
+        },
+        {
+          "day": 2,
+          "name": "Soei Restaurant",
+          "category": "FOOD",
+          "place": "soei-restaurant",
+          "note": "Fried mackerel cheeks"
+        },
+        {
+          "day": 2,
+          "name": "Baan Kuay Tiew Ruathong",
+          "category": "FOOD",
+          "place": "baan-kuay-tiew-ruathong",
+          "note": "Boat noodles. Order several bowls.",
+          "price": 0.48,
+          "priceNote": "creator: 16 THB a small bowl in 2023"
+        },
+        {
+          "day": 2,
+          "name": "Pe Aor Tom Yum Goong",
+          "category": "FOOD",
+          "place": "pe-aor-tom-yum-goong",
+          "note": "Tom yum goong noodles"
+        },
+        {
+          "day": 2,
+          "name": "Krob Kun",
+          "category": "FOOD",
+          "place": "krob-kun-bacc",
+          "note": "Pad kra pao with crispy pork belly"
+        },
+        {
+          "day": 2,
+          "name": "Pu Tie Shrimp Wonton Noodles",
+          "category": "FOOD",
+          "place": "pu-tie-wonton",
+          "note": "Shrimp wonton noodles"
+        },
+        {
+          "day": 2,
+          "name": "Sanguan Sri",
+          "category": "FOOD",
+          "place": "sanguan-sri",
+          "note": "Red curry with roast duck"
+        },
+        {
+          "day": 2,
+          "name": "Madam Somtum",
+          "category": "FOOD",
+          "place": "madam-somtum",
+          "note": "Papaya salad"
+        },
+        {
+          "day": 3,
+          "name": "Wattana Panich",
+          "category": "FOOD",
+          "place": "wattana-panich",
+          "note": "Beef noodles from the giant pot, and braised goat"
+        },
+        {
+          "day": 3,
+          "name": "Sabaijai",
+          "category": "FOOD",
+          "place": "sabaijai-ekkamai",
+          "note": "Grilled chicken and papaya salad"
+        },
+        {
+          "day": 3,
+          "name": "Nhong Rim Klong",
+          "category": "FOOD",
+          "place": "nhong-rim-klong",
+          "note": "Drunken noodles with crab, and garlic prawns"
+        },
+        {
+          "day": 3,
+          "name": "Somtum Der",
+          "category": "FOOD",
+          "place": "somtum-der-saladaeng",
+          "note": "Grilled pork neck and papaya salad"
+        },
+        {
+          "day": 3,
+          "name": "Krua Aroy-Aroy",
+          "category": "FOOD",
+          "place": "krua-aroy-aroy",
+          "note": "Green chicken curry",
+          "price": 2.38,
+          "priceNote": "creator: 80 THB with rice in 2023"
+        },
+        {
+          "day": 4,
+          "name": "Mr. Joe",
+          "category": "FOOD",
+          "place": "mr-joe-kway-chap",
+          "note": "Kway chap and crispy pork belly"
+        },
+        {
+          "day": 4,
+          "name": "Tang Jai Yang",
+          "category": "FOOD",
+          "place": "tang-jai-yang",
+          "note": "Barbecued pork over rice"
+        },
+        {
+          "day": 4,
+          "name": "Rot Rue Dee",
+          "category": "FOOD",
+          "place": "rot-rue-dee",
+          "note": "Shrimp paste fried rice and green curry"
+        },
+        {
+          "day": 4,
+          "name": "Original Pad Kra Pao 1993",
+          "category": "FOOD",
+          "place": "kaprao-1993",
+          "note": "Pad kra pao"
+        },
+        {
+          "day": 4,
+          "name": "Sum Rub Yen",
+          "category": "FOOD",
+          "place": "sum-rub-yen",
+          "note": "Fish cakes, tom yum and curry"
+        },
+        {
+          "day": 4,
+          "name": "Tui Mu Kratha (Pho Nimit)",
+          "category": "FOOD",
+          "note": "Mu kratha, Thai tabletop barbecue. Near Pho Nimit BTS.",
+          "price": 14.87,
+          "priceNote": "creator: 500 THB for the largest set in 2023"
         }
       ]
     }
