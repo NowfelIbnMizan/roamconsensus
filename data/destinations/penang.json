@@ -281,6 +281,265 @@
       "lat": 5.4145,
       "lng": 100.3296,
       "checkedAt": "2026-11-01"
+    },
+    {
+      "slug": "kheng-pin-cafe",
+      "name": "Kheng Pin Cafe",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Old kopitiam known for lor bak (five-spice pork rolls).",
+      "tip": "Open 7 am to 3 pm, closed Mondays.",
+      "lat": 5.420547,
+      "lng": 100.332855
+    },
+    {
+      "slug": "kafe-ping-hooi",
+      "name": "Kafe Ping Hooi",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Kopitiam on Carnarvon Street with a char koay teow stall.",
+      "tip": "Open 6:30 am to 2 pm.",
+      "lat": 5.414598,
+      "lng": 100.334145
+    },
+    {
+      "slug": "pitt-street-koay-teow-thng",
+      "name": "Pitt Street Koay Teow Th'ng",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Flat rice noodle soup with eel fish balls.",
+      "tip": "Closed Mondays. Often sells out early.",
+      "lat": 5.4145,
+      "lng": 100.333939
+    },
+    {
+      "slug": "chinahouse-penang",
+      "name": "ChinaHouse",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Café, bakery and arts space across linked heritage shophouses.",
+      "lat": 5.414857,
+      "lng": 100.338799
+    },
+    {
+      "slug": "penang-road-teochew-chendul",
+      "name": "Penang Road Famous Teochew Chendul",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Shaved ice with green rice-flour jelly, coconut milk and palm sugar.",
+      "lat": 5.417098,
+      "lng": 100.330803,
+      "website": "http://www.chendul.my"
+    },
+    {
+      "slug": "kimberley-duck-koay-chap",
+      "name": "Mr. Por's Duck Koay Chap",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Rice noodle sheets in duck broth on Kimberley Street.",
+      "tip": "Open 6 pm to 11 pm, closed Thursdays.",
+      "lat": 5.416278,
+      "lng": 100.332802
+    },
+    {
+      "slug": "lebuh-chulia-apom",
+      "name": "Lebuh Chulia Apom",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Evening stall for apom manis, a sweet coconut pancake.",
+      "tip": "Evenings from 6 pm.",
+      "lat": 5.41822,
+      "lng": 100.3366
+    },
+    {
+      "slug": "sister-yao-char-koay-kak",
+      "name": "Sister Yao's Char Koay Kak",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Fried radish cake stall on Macalister Lane.",
+      "tip": "Open 7 am to 1 pm.",
+      "lat": 5.417037,
+      "lng": 100.328972
+    },
+    {
+      "slug": "first-famous-federal",
+      "name": "First Famous Federal Restaurant",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Roast meats: duck, chicken and char siew.",
+      "tip": "Lunch only, closed Mondays.",
+      "lat": 5.415545,
+      "lng": 100.324493
+    },
+    {
+      "slug": "ah-teik-durian",
+      "name": "Ah Teik Durian Stall",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Durian stall on Lorong Susu.",
+      "lat": 5.415914,
+      "lng": 100.324562
+    },
+    {
+      "slug": "new-lane-hawker-centre",
+      "name": "New Lane Hawker Centre",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Evening street of hawker stalls off Macalister Road.",
+      "tip": "Evenings from 4 pm, closed Wednesdays.",
+      "lat": 5.414822,
+      "lng": 100.326584
+    },
+    {
+      "slug": "padang-brown",
+      "name": "Medan Selera Padang Brown",
+      "category": "FOOD",
+      "area": "George Town",
+      "blurb": "Hawker centre between Jalan Perak and Jalan Anson.",
+      "lat": 5.41431,
+      "lng": 100.316826
+    },
+    {
+      "slug": "air-itam-sister-curry-mee",
+      "name": "Air Itam Sister Curry Mee",
+      "category": "FOOD",
+      "area": "Air Itam",
+      "blurb": "Curry noodle stall near Kek Lok Si.",
+      "tip": "Mornings only, closed Tuesdays.",
+      "lat": 5.400387,
+      "lng": 100.278259
+    },
+    {
+      "slug": "house-of-journey",
+      "name": "House of Journey",
+      "category": "STAY",
+      "area": "George Town",
+      "blurb": "Hostel on Carnarvon Street.",
+      "lat": 5.417267,
+      "lng": 100.336395
+    },
+    {
+      "slug": "tropical-spice-garden",
+      "name": "Tropical Spice Garden",
+      "category": "EXPERIENCE",
+      "area": "Teluk Bahang",
+      "blurb": "Hillside garden of herbs and spices with a cooking school.",
+      "lat": 5.463487,
+      "lng": 100.22934,
+      "website": "http://www.tropicalspicegarden.com/"
+    },
+    {
+      "slug": "fort-cornwallis",
+      "name": "Fort Cornwallis",
+      "category": "EXPERIENCE",
+      "area": "George Town",
+      "blurb": "18th-century star fort with old cannons.",
+      "lat": 5.420471,
+      "lng": 100.344254
+    },
+    {
+      "slug": "suffolk-house",
+      "name": "Suffolk House",
+      "category": "EXPERIENCE",
+      "area": "Air Itam",
+      "blurb": "Restored Georgian mansion with a restaurant.",
+      "lat": 5.410791,
+      "lng": 100.305458,
+      "website": "http://www.suffolkhouse.com.my/"
+    },
+    {
+      "slug": "khoo-kongsi",
+      "name": "Khoo Kongsi",
+      "category": "EXPERIENCE",
+      "area": "George Town",
+      "blurb": "Ornate Chinese clan house, now a museum.",
+      "lat": 5.414621,
+      "lng": 100.337074,
+      "website": "http://www.khookongsi.com.my/"
+    },
+    {
+      "slug": "little-india-penang",
+      "name": "Little India",
+      "category": "EXPERIENCE",
+      "area": "George Town",
+      "blurb": "Streets of sari shops, spices and Indian snacks.",
+      "lat": 5.417,
+      "lng": 100.34
+    },
+    {
+      "slug": "batu-ferringhi-night-market",
+      "name": "Batu Ferringhi Night Market",
+      "category": "EXPERIENCE",
+      "area": "Batu Ferringhi",
+      "blurb": "Roadside evening stalls of souvenirs and snacks.",
+      "lat": 5.474216,
+      "lng": 100.248611
+    },
+    {
+      "slug": "floating-mosque-penang",
+      "name": "Tanjung Bungah Floating Mosque",
+      "category": "EXPERIENCE",
+      "area": "Tanjung Bungah",
+      "blurb": "Mosque on stilts over the sea.",
+      "lat": 5.468546,
+      "lng": 100.276825
+    },
+    {
+      "slug": "batu-ferringhi-beach",
+      "name": "Batu Ferringhi Beach",
+      "category": "EXPERIENCE",
+      "area": "Batu Ferringhi",
+      "blurb": "Penang's main beach strip.",
+      "lat": 5.473583,
+      "lng": 100.248932
+    },
+    {
+      "slug": "pinang-peranakan-mansion",
+      "name": "Pinang Peranakan Mansion",
+      "category": "EXPERIENCE",
+      "area": "George Town",
+      "blurb": "Green mansion filled with Peranakan furniture and jewellery.",
+      "lat": 5.417927,
+      "lng": 100.34111,
+      "website": "http://pinangperanakanmansion.com.my/"
+    },
+    {
+      "slug": "snake-temple-penang",
+      "name": "Snake Temple",
+      "category": "EXPERIENCE",
+      "area": "Bayan Lepas",
+      "blurb": "Temple where pit vipers rest on the altars.",
+      "lat": 5.314028,
+      "lng": 100.285583
+    },
+    {
+      "slug": "penang-hill",
+      "name": "Penang Hill",
+      "category": "EXPERIENCE",
+      "area": "Air Itam",
+      "blurb": "Cool hilltop reached by funicular, with views over George Town.",
+      "lat": 5.424043,
+      "lng": 100.269333,
+      "website": "https://www.penanghill.gov.my/"
+    },
+    {
+      "slug": "penang-national-park",
+      "name": "Penang National Park",
+      "category": "EXPERIENCE",
+      "area": "Teluk Bahang",
+      "blurb": "Jungle trails to quiet beaches.",
+      "lat": 5.459961,
+      "lng": 100.206573
+    },
+    {
+      "slug": "entopia-penang",
+      "name": "Entopia Butterfly Farm",
+      "category": "EXPERIENCE",
+      "area": "Teluk Bahang",
+      "blurb": "Butterfly garden under a glass dome.",
+      "lat": 5.447697,
+      "lng": 100.215103,
+      "website": "http://entopia.com/"
     }
   ],
   "creators": [
@@ -290,6 +549,20 @@
       "platform": "BLOG",
       "profileUrl": "https://www.bucketlistly.blog",
       "bio": "Pete R.'s travel blog and photography."
+    },
+    {
+      "handle": "willflyforfood",
+      "name": "Will Fly For Food",
+      "platform": "BLOG",
+      "profileUrl": "https://www.willflyforfood.net",
+      "bio": "Food-focused travel blog by JB and Renée."
+    },
+    {
+      "handle": "thebrokebackpacker",
+      "name": "The Broke Backpacker",
+      "platform": "BLOG",
+      "profileUrl": "https://www.thebrokebackpacker.com",
+      "bio": "Budget backpacking travel blog."
     }
   ],
   "itineraries": [
@@ -368,6 +641,268 @@
           "category": "FOOD",
           "note": "Go in the evening and try all the street food Penang has to offer. Runs on Wednesdays.",
           "place": "farlim-night-market"
+        }
+      ]
+    },
+    {
+      "slug": "penang-food-guide-willflyforfood",
+      "title": "Will Fly for Food's Penang street food",
+      "summary": "JB and Renée's Penang stalls: lor bak, char koay teow, duck koay chap, curry mee, laksa and chendul. Their guide is a list of 15, so we grouped it by area over three days. Many stalls open for only half the day, so check the hours.",
+      "tier": "BUDGET",
+      "days": 3,
+      "creator": "willflyforfood",
+      "sourceUrl": "https://www.willflyforfood.net/2016/07/23/15-delicious-things-to-eat-in-penang-malaysia-and-where-to-try-them/",
+      "items": [
+        {
+          "day": 1,
+          "name": "Kheng Pin Cafe",
+          "category": "FOOD",
+          "place": "kheng-pin-cafe",
+          "note": "Lor bak"
+        },
+        {
+          "day": 1,
+          "name": "Pitt Street Koay Teow Th'ng",
+          "category": "FOOD",
+          "place": "pitt-street-koay-teow-thng",
+          "note": "Noodle soup with eel fish balls. Go early."
+        },
+        {
+          "day": 1,
+          "name": "Kafe Ping Hooi",
+          "category": "FOOD",
+          "place": "kafe-ping-hooi",
+          "note": "Char koay teow with duck egg and prawns"
+        },
+        {
+          "day": 1,
+          "name": "Penang Road Famous Teochew Chendul",
+          "category": "FOOD",
+          "place": "penang-road-teochew-chendul",
+          "note": "They tried both rival chendul stalls on this corner"
+        },
+        {
+          "day": 1,
+          "name": "ChinaHouse",
+          "category": "FOOD",
+          "place": "chinahouse-penang",
+          "note": "Homemade cakes: tiramisu, walnut, raspberry"
+        },
+        {
+          "day": 1,
+          "name": "Mr. Por's Duck Koay Chap",
+          "category": "FOOD",
+          "place": "kimberley-duck-koay-chap",
+          "note": "Duck koay chap for dinner"
+        },
+        {
+          "day": 1,
+          "name": "Lebuh Chulia Apom",
+          "category": "FOOD",
+          "place": "lebuh-chulia-apom",
+          "note": "Apom manis for dessert"
+        },
+        {
+          "day": 2,
+          "name": "Sister Yao's Char Koay Kak",
+          "category": "FOOD",
+          "place": "sister-yao-char-koay-kak",
+          "note": "Fried radish cake for breakfast"
+        },
+        {
+          "day": 2,
+          "name": "First Famous Federal Restaurant",
+          "category": "FOOD",
+          "place": "first-famous-federal",
+          "note": "Pi pa duck, chicken and char siew. The duck can run out."
+        },
+        {
+          "day": 2,
+          "name": "Ah Teik Durian Stall",
+          "category": "FOOD",
+          "place": "ah-teik-durian",
+          "note": "Musang King durian"
+        },
+        {
+          "day": 2,
+          "name": "New Lane Hawker Centre",
+          "category": "FOOD",
+          "place": "new-lane-hawker-centre",
+          "note": "Oh chien (oyster omelette)"
+        },
+        {
+          "day": 3,
+          "name": "Air Itam Sister Curry Mee",
+          "category": "FOOD",
+          "place": "air-itam-sister-curry-mee",
+          "note": "Curry noodles in the morning"
+        },
+        {
+          "day": 3,
+          "name": "Air Itam Asam Laksa",
+          "category": "FOOD",
+          "place": "penang-air-itam-laksa",
+          "note": "Sour fish noodle soup",
+          "price": 1.68,
+          "priceNote": "RM7 a bowl",
+          "priceSource": "https://notyourtypicaltourist.com/malaysia/air-itam-assam-laksa/"
+        },
+        {
+          "day": 3,
+          "name": "Medan Selera Padang Brown",
+          "category": "FOOD",
+          "place": "padang-brown",
+          "note": "Crab popiah, then lok lok (skewers you dip in a shared pot)"
+        }
+      ]
+    },
+    {
+      "slug": "penang-3-days-thebrokebackpacker",
+      "title": "3 days in Penang on a budget",
+      "summary": "George Town's fort, clan house and Little India, the Batu Ferringhi beach and night market, the Snake Temple and Penang Hill at sunset, then the national park and the butterfly farm.",
+      "tier": "BACKPACKER",
+      "days": 3,
+      "creator": "thebrokebackpacker",
+      "sourceUrl": "https://www.thebrokebackpacker.com/penang-itinerary",
+      "items": [
+        {
+          "day": 1,
+          "name": "House of Journey",
+          "category": "STAY",
+          "place": "house-of-journey",
+          "note": "The creator's top hostel pick. Or Tune Hotel (budget) or the Eastern & Oriental Hotel (luxury).",
+          "unit": "night",
+          "quantity": 2
+        },
+        {
+          "day": 1,
+          "name": "Tropical Spice Garden",
+          "category": "EXPERIENCE",
+          "place": "tropical-spice-garden",
+          "note": "Walk the garden or take a cooking class",
+          "price": 7.19,
+          "priceNote": "RM30 (creator: $4)",
+          "priceSource": "https://www.visitpenang.com/tickets"
+        },
+        {
+          "day": 1,
+          "name": "Fort Cornwallis",
+          "category": "EXPERIENCE",
+          "place": "fort-cornwallis",
+          "note": "Old cannons and a lighthouse",
+          "price": 5,
+          "priceNote": "creator: $5"
+        },
+        {
+          "day": 1,
+          "name": "Suffolk House",
+          "category": "EXPERIENCE",
+          "place": "suffolk-house",
+          "note": "Stay for tea or lunch",
+          "price": 0,
+          "priceNote": "free (creator); food extra"
+        },
+        {
+          "day": 1,
+          "name": "Khoo Kongsi",
+          "category": "EXPERIENCE",
+          "place": "khoo-kongsi",
+          "note": "Look for the carvings",
+          "price": 4.08,
+          "priceNote": "RM17 (creator: free)",
+          "priceSource": "https://www.visitpenang.com/tickets"
+        },
+        {
+          "day": 1,
+          "name": "Little India",
+          "category": "EXPERIENCE",
+          "place": "little-india-penang",
+          "note": "Shops and street food",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Batu Ferringhi Night Market",
+          "category": "EXPERIENCE",
+          "place": "batu-ferringhi-night-market",
+          "note": "Souvenirs and snacks",
+          "price": 0,
+          "priceNote": "free to browse"
+        },
+        {
+          "day": 2,
+          "name": "Floating Mosque",
+          "category": "EXPERIENCE",
+          "place": "floating-mosque-penang",
+          "note": "Built on stilts over the water",
+          "price": 0,
+          "priceNote": "free (creator)"
+        },
+        {
+          "day": 2,
+          "name": "Batu Ferringhi Beach",
+          "category": "EXPERIENCE",
+          "place": "batu-ferringhi-beach",
+          "note": "Beach time and street food",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 2,
+          "name": "Pinang Peranakan Mansion",
+          "category": "EXPERIENCE",
+          "place": "pinang-peranakan-mansion",
+          "note": "Peranakan history and culture",
+          "price": 7.19,
+          "priceNote": "RM30 (creator: $5)",
+          "priceSource": "https://www.visitpenang.com/tickets"
+        },
+        {
+          "day": 2,
+          "name": "Snake Temple",
+          "category": "EXPERIENCE",
+          "place": "snake-temple-penang",
+          "note": "Pit vipers and tree snakes",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 2,
+          "name": "Penang Hill",
+          "category": "EXPERIENCE",
+          "place": "penang-hill",
+          "note": "Funicular up for sunset",
+          "price": 9.59,
+          "priceNote": "RM40 return funicular",
+          "priceSource": "https://www.visitpenang.com/tickets"
+        },
+        {
+          "day": 3,
+          "name": "Penang National Park",
+          "category": "EXPERIENCE",
+          "place": "penang-national-park",
+          "note": "Jungle trails and a beach",
+          "price": 11.99,
+          "priceNote": "RM50",
+          "priceSource": "https://www.visitpenang.com/tickets"
+        },
+        {
+          "day": 3,
+          "name": "Entopia Butterfly Farm",
+          "category": "EXPERIENCE",
+          "place": "entopia-penang",
+          "note": "Butterfly gardens",
+          "price": 17.99,
+          "priceNote": "RM75 (RM65 online)",
+          "priceSource": "https://www.visitpenang.com/tickets"
+        },
+        {
+          "day": 3,
+          "name": "Butterworth by ferry",
+          "category": "EXPERIENCE",
+          "note": "Ride the ferry over to the mainland and its market",
+          "sentiment": "OPTIONAL"
         }
       ]
     }

@@ -397,6 +397,313 @@
       "lat": 10.77659,
       "lng": 106.70092,
       "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "banh-mi-bay-ho",
+      "name": "Banh Mi Bay Ho",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Small banh mi cart in Da Kao.",
+      "lat": 10.790336,
+      "lng": 106.696609
+    },
+    {
+      "slug": "banh-mi-huynh-hoa",
+      "name": "Banh Mi Huynh Hoa",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Saigon's heavyweight banh mi, packed with cold cuts and pâté.",
+      "lat": 10.771472,
+      "lng": 106.692375,
+      "website": "https://banhmihuynhhoa.vn/"
+    },
+    {
+      "slug": "banh-nam-bui-vien",
+      "name": "Banh Nam",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Banh mi stall on Bui Vien Street.",
+      "lat": 10.765495,
+      "lng": 106.690491
+    },
+    {
+      "slug": "bun-thit-nuong-nguyen-trung-truc",
+      "name": "Bun Thit Nuong Nguyen Trung Truc",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Grilled pork over rice noodles, near Ben Thanh Market.",
+      "lat": 10.773391,
+      "lng": 106.699623
+    },
+    {
+      "slug": "xoi-ga-number-one",
+      "name": "Xoi Ga Number One",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Sticky rice with chicken.",
+      "lat": 10.77379,
+      "lng": 106.699234
+    },
+    {
+      "slug": "minh-chau-cha-lua",
+      "name": "Minh Chau",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Shop for cha lua (steamed pork sausage).",
+      "lat": 10.774531,
+      "lng": 106.697731
+    },
+    {
+      "slug": "vietnam-house-saigon",
+      "name": "Vietnam House",
+      "category": "FOOD",
+      "area": "District 1",
+      "blurb": "Upscale Vietnamese restaurant on Dong Khoi Street.",
+      "lat": 10.77492,
+      "lng": 106.704147
+    },
+    {
+      "slug": "banh-mi-hoa-ma",
+      "name": "Banh Mi Hoa Ma",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Alley breakfast spot for banh mi op la: eggs in a pan with bread.",
+      "lat": 10.770172,
+      "lng": 106.68158
+    },
+    {
+      "slug": "phuc-hai-banh-mi",
+      "name": "Phuc Hai",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Banh mi with roast pork belly.",
+      "lat": 10.770572,
+      "lng": 106.68631
+    },
+    {
+      "slug": "oc-loan-nguyen-thien-thuat",
+      "name": "Oc Loan",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Snail and shellfish stall in an alley off Nguyen Thien Thuat.",
+      "lat": 10.769233,
+      "lng": 106.679947
+    },
+    {
+      "slug": "com-tam-tran-quy-cap",
+      "name": "Com Tam Tran Quy Cap",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Broken rice with grilled pork chop.",
+      "lat": 10.772272,
+      "lng": 106.686226
+    },
+    {
+      "slug": "co-lieng-bo-la-lot",
+      "name": "Co Lieng",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Beef grilled in betel leaf (bo la lot).",
+      "lat": 10.771616,
+      "lng": 106.68576
+    },
+    {
+      "slug": "ca-phe-do-phu",
+      "name": "Ca Phe Do Phu",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Broken rice and coffee in a house once used by wartime Saigon commandos.",
+      "lat": 10.772095,
+      "lng": 106.685898
+    },
+    {
+      "slug": "hu-tieu-vuon-chuoi",
+      "name": "Hu Tieu breakfast stall",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Morning noodle soup stall in alley 136 Vuon Chuoi.",
+      "tip": "Mornings only, until it sells out.",
+      "lat": 10.774986,
+      "lng": 106.682404
+    },
+    {
+      "slug": "mien-ga-ky-dong",
+      "name": "Pho Mien Ga Ky Dong",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Pho and glass noodle soup in an alley off Ky Dong.",
+      "lat": 10.783925,
+      "lng": 106.681969
+    },
+    {
+      "slug": "trang-thi-banh-mi",
+      "name": "Banh Mi Trang Thi",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Banh mi with doner kebab filling.",
+      "lat": 10.782892,
+      "lng": 106.682442
+    },
+    {
+      "slug": "cha-ca-la-vong-saigon",
+      "name": "Cha Ca La Vong",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Hanoi-style turmeric fish with dill, cooked at the table.",
+      "lat": 10.777946,
+      "lng": 106.688995
+    },
+    {
+      "slug": "com-ga-su-su",
+      "name": "Com Ga Xoi Mo Su Su",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Rice with crisp chicken basted in hot oil.",
+      "lat": 10.787844,
+      "lng": 106.669937
+    },
+    {
+      "slug": "pho-le-nguyen-trai",
+      "name": "Pho Le",
+      "category": "FOOD",
+      "area": "District 5",
+      "blurb": "Well-known pho shop with a rich southern-style broth.",
+      "lat": 10.755334,
+      "lng": 106.673492,
+      "website": "http://phole.vn/"
+    },
+    {
+      "slug": "oc-oanh",
+      "name": "Oc Oanh",
+      "category": "FOOD",
+      "area": "District 4",
+      "blurb": "Busy snail and shellfish restaurant on the Vinh Khanh food street.",
+      "lat": 10.760897,
+      "lng": 106.703262
+    },
+    {
+      "slug": "museum-of-ho-chi-minh-city",
+      "name": "Museum of Ho Chi Minh City",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "City history museum in a French colonial mansion.",
+      "lat": 10.775921,
+      "lng": 106.699554,
+      "website": "https://hcmc-museum.edu.vn/"
+    },
+    {
+      "slug": "dong-khoi-street",
+      "name": "Dong Khoi Street",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "Shopping street of boutiques, hotels and colonial buildings.",
+      "lat": 10.776028,
+      "lng": 106.703239
+    },
+    {
+      "slug": "saigon-zoo-botanical-gardens",
+      "name": "Saigon Zoo and Botanical Gardens",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "Zoo and old botanical garden beside the history museum.",
+      "lat": 10.787433,
+      "lng": 106.70504,
+      "website": "https://saigonzoo.vn/"
+    },
+    {
+      "slug": "fito-museum",
+      "name": "FITO Museum",
+      "category": "EXPERIENCE",
+      "area": "District 10",
+      "blurb": "Museum of traditional Vietnamese medicine in a wooden house.",
+      "lat": 10.776192,
+      "lng": 106.671928,
+      "website": "http://www.fitomuseum.com.vn/"
+    },
+    {
+      "slug": "turtle-lake-saigon",
+      "name": "Turtle Lake (Ho Con Rua)",
+      "category": "EXPERIENCE",
+      "area": "District 3",
+      "blurb": "Roundabout with a fountain where people gather for evening snacks.",
+      "lat": 10.781898,
+      "lng": 106.696846
+    },
+    {
+      "slug": "starlight-bridge",
+      "name": "Starlight Bridge",
+      "category": "EXPERIENCE",
+      "area": "District 7",
+      "blurb": "Footbridge with evening lights in Phu My Hung.",
+      "lat": 10.724706,
+      "lng": 106.718781
+    },
+    {
+      "slug": "golden-dragon-water-puppets",
+      "name": "Golden Dragon Water Puppet Theatre",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "Traditional water puppet shows, about 50 minutes long.",
+      "lat": 10.776278,
+      "lng": 106.69252,
+      "website": "http://www.goldendragonwaterpuppet.vn/"
+    },
+    {
+      "slug": "shri-restaurant",
+      "name": "Shri",
+      "category": "FOOD",
+      "area": "District 3",
+      "blurb": "Restaurant and lounge high in the Centec Tower.",
+      "lat": 10.782541,
+      "lng": 106.697502,
+      "website": "https://shri.com.vn/"
+    },
+    {
+      "slug": "hcmc-fine-arts-museum",
+      "name": "Fine Arts Museum",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "Vietnamese art in a yellow colonial-era mansion.",
+      "lat": 10.769947,
+      "lng": 106.699203
+    },
+    {
+      "slug": "jade-emperor-pagoda",
+      "name": "Jade Emperor Pagoda",
+      "category": "EXPERIENCE",
+      "area": "District 1",
+      "blurb": "Incense-filled Taoist temple with carved wooden figures.",
+      "lat": 10.791995,
+      "lng": 106.698174
+    },
+    {
+      "slug": "binh-tay-market",
+      "name": "Binh Tay Market",
+      "category": "EXPERIENCE",
+      "area": "District 6",
+      "blurb": "Cholon's big wholesale market around a courtyard.",
+      "lat": 10.749026,
+      "lng": 106.65094,
+      "website": "http://chobinhtay.com.vn/"
+    },
+    {
+      "slug": "thien-hau-temple",
+      "name": "Thien Hau Temple",
+      "category": "EXPERIENCE",
+      "area": "District 5",
+      "blurb": "Chinese temple to the sea goddess in Cholon.",
+      "lat": 10.753136,
+      "lng": 106.660851
+    },
+    {
+      "slug": "the-hideout-saigon",
+      "name": "The Hideout",
+      "category": "STAY",
+      "area": "District 1",
+      "blurb": "Backpacker hostel off Pham Ngu Lao.",
+      "lat": 10.76853,
+      "lng": 106.694344,
+      "website": "http://www.hideouthostels.com/"
     }
   ],
   "creators": [
@@ -406,6 +713,28 @@
       "platform": "BLOG",
       "profileUrl": "https://www.bucketlistly.blog",
       "bio": "Pete R.'s travel blog and photography."
+    },
+    {
+      "handle": "willflyforfood",
+      "name": "Will Fly For Food",
+      "platform": "BLOG",
+      "profileUrl": "https://www.willflyforfood.net",
+      "bio": "Food-focused travel blog by JB and Renée."
+    },
+    {
+      "handle": "markwiens",
+      "name": "Mark Wiens",
+      "platform": "BLOG",
+      "profileUrl": "https://www.eatingthaifood.com",
+      "youtubeUrl": "https://www.youtube.com/@MarkWiens",
+      "bio": "Food traveller behind Migrationology and Eating Thai Food."
+    },
+    {
+      "handle": "thebrokebackpacker",
+      "name": "The Broke Backpacker",
+      "platform": "BLOG",
+      "profileUrl": "https://www.thebrokebackpacker.com",
+      "bio": "Budget backpacking travel blog."
     }
   ],
   "itineraries": [
@@ -575,6 +904,527 @@
           "note": "Pho back in town",
           "place": "pho-viet-nam",
           "city": "ho-chi-minh-city"
+        }
+      ]
+    },
+    {
+      "slug": "ho-chi-minh-city-food-guide-willflyforfood",
+      "title": "Will Fly for Food's Ho Chi Minh City restaurants",
+      "summary": "21 Saigon street food stalls and restaurants from JB and Renée: banh mi, pho, broken rice, snails and turmeric fish. Their guide is a list by dish, so we grouped it by district over three days and left out the four they mark as closed.",
+      "tier": "BUDGET",
+      "days": 3,
+      "creator": "willflyforfood",
+      "sourceUrl": "https://www.willflyforfood.net/2017/07/18/saigon-food-guide-10-must-try-vietnamese-street-food-stalls/",
+      "items": [
+        {
+          "day": 1,
+          "name": "Banh Mi Bay Ho",
+          "category": "FOOD",
+          "place": "banh-mi-bay-ho",
+          "note": "One of the cheapest banh mi on their list",
+          "price": 0.77,
+          "priceNote": "20,000–60,000 VND",
+          "priceSource": "https://saigonhomestay.com/best-banh-mi-in-saigon"
+        },
+        {
+          "day": 1,
+          "name": "Xoi Ga Number One",
+          "category": "FOOD",
+          "place": "xoi-ga-number-one",
+          "note": "Sticky rice with chicken"
+        },
+        {
+          "day": 1,
+          "name": "Bun Thit Nuong Nguyen Trung Truc",
+          "category": "FOOD",
+          "place": "bun-thit-nuong-nguyen-trung-truc",
+          "note": "Grilled pork noodles"
+        },
+        {
+          "day": 1,
+          "name": "Minh Chau",
+          "category": "FOOD",
+          "place": "minh-chau-cha-lua",
+          "note": "Cha lua, Vietnamese pork sausage"
+        },
+        {
+          "day": 1,
+          "name": "Vietnam House",
+          "category": "FOOD",
+          "place": "vietnam-house-saigon",
+          "note": "Lobster spring rolls and braised wagyu cheek: the splurge"
+        },
+        {
+          "day": 1,
+          "name": "Banh Mi Huynh Hoa",
+          "category": "FOOD",
+          "place": "banh-mi-huynh-hoa",
+          "note": "The famous loaded banh mi",
+          "price": 3.0,
+          "priceNote": "large loaf 78,000 VND",
+          "priceSource": "https://saigon-scene.com/banh-mi-huynh-hoa/"
+        },
+        {
+          "day": 1,
+          "name": "Kieu Bao",
+          "category": "FOOD",
+          "place": "kieu-bao",
+          "note": "Another bowl of bun thit nuong"
+        },
+        {
+          "day": 1,
+          "name": "Banh Nam",
+          "category": "FOOD",
+          "place": "banh-nam-bui-vien",
+          "note": "Grilled chicken banh mi"
+        },
+        {
+          "day": 2,
+          "name": "Banh Mi Hoa Ma",
+          "category": "FOOD",
+          "place": "banh-mi-hoa-ma",
+          "note": "Banh mi op la: pan-fried eggs with bread",
+          "price": 1.92,
+          "priceNote": "50,000–70,000 VND",
+          "priceSource": "https://saigonhomestay.com/best-banh-mi-in-saigon"
+        },
+        {
+          "day": 2,
+          "name": "Hu Tieu breakfast stall",
+          "category": "FOOD",
+          "place": "hu-tieu-vuon-chuoi",
+          "note": "Noodle soup with shrimp and egg"
+        },
+        {
+          "day": 2,
+          "name": "Phuc Hai",
+          "category": "FOOD",
+          "place": "phuc-hai-banh-mi",
+          "note": "Roast pork belly banh mi"
+        },
+        {
+          "day": 2,
+          "name": "Com Tam Tran Quy Cap",
+          "category": "FOOD",
+          "place": "com-tam-tran-quy-cap",
+          "note": "Broken rice with grilled pork"
+        },
+        {
+          "day": 2,
+          "name": "Ca Phe Do Phu",
+          "category": "FOOD",
+          "place": "ca-phe-do-phu",
+          "note": "Broken rice in a historic house"
+        },
+        {
+          "day": 2,
+          "name": "Co Lieng",
+          "category": "FOOD",
+          "place": "co-lieng-bo-la-lot",
+          "note": "Beef in betel leaf"
+        },
+        {
+          "day": 2,
+          "name": "Oc Loan",
+          "category": "FOOD",
+          "place": "oc-loan-nguyen-thien-thuat",
+          "note": "Snails, seafood and clam soup"
+        },
+        {
+          "day": 3,
+          "name": "Pho Mien Ga Ky Dong",
+          "category": "FOOD",
+          "place": "mien-ga-ky-dong",
+          "note": "Beef pho"
+        },
+        {
+          "day": 3,
+          "name": "Banh Mi Trang Thi",
+          "category": "FOOD",
+          "place": "trang-thi-banh-mi",
+          "note": "Doner kebab banh mi"
+        },
+        {
+          "day": 3,
+          "name": "Com Ga Xoi Mo Su Su",
+          "category": "FOOD",
+          "place": "com-ga-su-su",
+          "note": "Crispy \"waterfall\" chicken rice"
+        },
+        {
+          "day": 3,
+          "name": "Cha Ca La Vong",
+          "category": "FOOD",
+          "place": "cha-ca-la-vong-saigon",
+          "note": "Turmeric fish with dill. Pricier than most of the list."
+        },
+        {
+          "day": 3,
+          "name": "Pho Le",
+          "category": "FOOD",
+          "place": "pho-le-nguyen-trai",
+          "note": "Pho thap cam, with every cut of beef"
+        },
+        {
+          "day": 3,
+          "name": "Oc Oanh",
+          "category": "FOOD",
+          "place": "oc-oanh",
+          "note": "Chilli snails, mud creepers and cheese oysters"
+        }
+      ]
+    },
+    {
+      "slug": "ho-chi-minh-city-guide-markwiens",
+      "title": "Mark Wiens' Saigon: things to do",
+      "summary": "Mark Wiens' sights in Ho Chi Minh City: colonial landmarks, museums, Cholon's temple and market, and evening snacks at Turtle Lake. His guide is a list from 2015, so we grouped it by area over three days and looked up today's entry prices. We left out one small gallery we could not find any more.",
+      "tier": "BUDGET",
+      "days": 3,
+      "creator": "markwiens",
+      "sourceUrl": "https://migrationology.com/things-to-do-in-saigon-ho-chi-minh-city/",
+      "items": [
+        {
+          "day": 1,
+          "name": "Independence Palace",
+          "category": "EXPERIENCE",
+          "place": "independence-palace",
+          "note": "The former presidential palace, bunkers included",
+          "price": 3.08,
+          "priceNote": "80,000 VND full ticket; 40,000 VND palace only",
+          "priceSource": "https://saigon-scene.com/things-to-do-in-ho-chi-minh-city/"
+        },
+        {
+          "day": 1,
+          "name": "Saigon Notre-Dame Cathedral",
+          "category": "EXPERIENCE",
+          "place": "notre-dame-saigon",
+          "note": "French colonial church. The gates can be locked.",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Saigon Central Post Office",
+          "category": "EXPERIENCE",
+          "place": "saigon-central-post-office",
+          "note": "Still a working post office",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Museum of Ho Chi Minh City",
+          "category": "EXPERIENCE",
+          "place": "museum-of-ho-chi-minh-city",
+          "note": "Quiet and a bit old-fashioned, in a lovely mansion",
+          "price": 2.31,
+          "priceNote": "60,000 VND",
+          "priceSource": "https://saigon-scene.com/things-to-do-in-ho-chi-minh-city/"
+        },
+        {
+          "day": 1,
+          "name": "Saigon Opera House",
+          "category": "EXPERIENCE",
+          "place": "saigon-opera-house",
+          "note": "Well-kept French building. You need a show ticket to go in."
+        },
+        {
+          "day": 1,
+          "name": "Dong Khoi Street",
+          "category": "EXPERIENCE",
+          "place": "dong-khoi-street",
+          "note": "Boutiques by day, nightlife later",
+          "price": 0,
+          "priceNote": "free to walk"
+        },
+        {
+          "day": 1,
+          "name": "Saigon Skydeck",
+          "category": "EXPERIENCE",
+          "place": "bitexco-skydeck",
+          "note": "Good views. He found the café upstairs overpriced.",
+          "price": 10,
+          "priceNote": "about $10",
+          "priceSource": "https://skydeckguide.com/bitexco-financial-tower-tickets/"
+        },
+        {
+          "day": 1,
+          "name": "Ben Thanh Market",
+          "category": "EXPERIENCE",
+          "place": "ben-thanh-market",
+          "note": "Touristy, and he calls the night market overhyped",
+          "price": 0,
+          "priceNote": "free to walk in"
+        },
+        {
+          "day": 2,
+          "name": "War Remnants Museum",
+          "category": "EXPERIENCE",
+          "place": "war-remnants-museum",
+          "note": "Sobering war photos and military vehicles outside",
+          "price": 2.31,
+          "priceNote": "60,000 VND",
+          "priceSource": "https://saigon-scene.com/things-to-do-in-ho-chi-minh-city/"
+        },
+        {
+          "day": 2,
+          "name": "Jade Emperor Pagoda",
+          "category": "EXPERIENCE",
+          "place": "jade-emperor-pagoda",
+          "note": "A calm temple thick with incense",
+          "price": 0,
+          "priceNote": "free (creator)"
+        },
+        {
+          "day": 2,
+          "name": "Museum of Vietnamese History",
+          "category": "EXPERIENCE",
+          "place": "museum-of-vietnamese-history",
+          "note": "Angkor reliefs and a mummy",
+          "price": 1.15,
+          "priceNote": "30,000 VND",
+          "priceSource": "https://ahoyvietnam.com/museums-in-ho-chi-minh-city/"
+        },
+        {
+          "day": 2,
+          "name": "Saigon Zoo and Botanical Gardens",
+          "category": "EXPERIENCE",
+          "place": "saigon-zoo-botanical-gardens",
+          "note": "Go for the gardens. He found the zoo side sad.",
+          "price": 1.92,
+          "priceNote": "50,000 VND",
+          "priceSource": "https://audiala.com/en/vietnam/ho-chi-minh-city/saigon-zoo-and-botanical-gardens",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 2,
+          "name": "Golden Dragon water puppets",
+          "category": "EXPERIENCE",
+          "place": "golden-dragon-water-puppets",
+          "note": "50-minute show, mostly tour groups",
+          "price": 7.69,
+          "priceNote": "200,000 VND",
+          "priceSource": "https://waterpuppetshowsaigon.com/golden-dragon/"
+        },
+        {
+          "day": 2,
+          "name": "Shri",
+          "category": "FOOD",
+          "place": "shri-restaurant",
+          "note": "Rooftop views, at a price",
+          "sentiment": "OPTIONAL"
+        },
+        {
+          "day": 2,
+          "name": "Turtle Lake",
+          "category": "EXPERIENCE",
+          "place": "turtle-lake-saigon",
+          "note": "Evening street snacks: rice paper salad and grilled rice paper",
+          "price": 0,
+          "priceNote": "free; snacks extra"
+        },
+        {
+          "day": 3,
+          "name": "Binh Tay Market",
+          "category": "EXPERIENCE",
+          "place": "binh-tay-market",
+          "note": "More local than Ben Thanh. Come at dawn for the wet market.",
+          "price": 0,
+          "priceNote": "free to walk in"
+        },
+        {
+          "day": 3,
+          "name": "Thien Hau Temple",
+          "category": "EXPERIENCE",
+          "place": "thien-hau-temple",
+          "note": "Plain outside, ornate inside",
+          "price": 0,
+          "priceNote": "free (creator)"
+        },
+        {
+          "day": 3,
+          "name": "FITO Museum",
+          "category": "EXPERIENCE",
+          "place": "fito-museum",
+          "note": "Over 3,000 medicine tools, plus free tea",
+          "price": 6.92,
+          "priceNote": "180,000 VND",
+          "priceSource": "https://sundaygo.vn/en/museum-of-traditional-vietnamese-medicine-saigon/"
+        },
+        {
+          "day": 3,
+          "name": "Fine Arts Museum",
+          "category": "EXPERIENCE",
+          "place": "hcmc-fine-arts-museum",
+          "note": "He calls it a hidden gem",
+          "price": 2.31,
+          "priceNote": "60,000 VND",
+          "priceSource": "https://saigon-scene.com/things-to-do-in-ho-chi-minh-city/"
+        },
+        {
+          "day": 3,
+          "name": "Starlight Bridge",
+          "category": "EXPERIENCE",
+          "place": "starlight-bridge",
+          "note": "Evening light show in calm, upscale Phu My Hung",
+          "price": 0,
+          "priceNote": "free (creator)"
+        }
+      ]
+    },
+    {
+      "slug": "ho-chi-minh-city-3-days-thebrokebackpacker",
+      "title": "3 days in Ho Chi Minh City on a budget",
+      "summary": "The Reunification Palace, colonial landmarks and water puppets on day one, war history, a scooter tour and the Skydeck on day two, then Cholon, the Fine Arts Museum and a coffee class.",
+      "tier": "BACKPACKER",
+      "days": 3,
+      "creator": "thebrokebackpacker",
+      "sourceUrl": "https://www.thebrokebackpacker.com/ho-chi-minh-itinerary/",
+      "items": [
+        {
+          "day": 1,
+          "name": "The Hideout",
+          "category": "STAY",
+          "place": "the-hideout-saigon",
+          "note": "The creator's top hostel pick. Or The Hut Boutique Hotel (budget) or The Reverie Saigon (luxury).",
+          "price": 23,
+          "priceNote": "double room, early January 2027; changes by date",
+          "priceSource": "https://www.momondo.com/hotels/ho-chi-minh-city/The-Hideout.mhd2476991.ksp",
+          "unit": "night",
+          "quantity": 2
+        },
+        {
+          "day": 1,
+          "name": "Reunification Palace",
+          "category": "EXPERIENCE",
+          "place": "independence-palace",
+          "note": "Palace rooms, tunnels and war exhibits",
+          "price": 3.08,
+          "priceNote": "80,000 VND full ticket (creator: $2)",
+          "priceSource": "https://saigon-scene.com/things-to-do-in-ho-chi-minh-city/"
+        },
+        {
+          "day": 1,
+          "name": "Ben Thanh Market",
+          "category": "EXPERIENCE",
+          "place": "ben-thanh-market",
+          "note": "Street food and souvenirs",
+          "price": 0,
+          "priceNote": "free to walk in"
+        },
+        {
+          "day": 1,
+          "name": "City Hall",
+          "category": "EXPERIENCE",
+          "place": "hcmc-city-hall",
+          "note": "Colonial building with the Ho Chi Minh statue in front",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Saigon Notre-Dame Cathedral",
+          "category": "EXPERIENCE",
+          "place": "notre-dame-saigon",
+          "note": "The pink church",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Saigon Central Post Office",
+          "category": "EXPERIENCE",
+          "place": "saigon-central-post-office",
+          "note": "Send a postcard",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Nguyen Hue Walking Street",
+          "category": "EXPERIENCE",
+          "place": "nguyen-hue-walking-street",
+          "note": "Evening stroll, busiest at weekends",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 1,
+          "name": "Golden Dragon water puppets",
+          "category": "EXPERIENCE",
+          "place": "golden-dragon-water-puppets",
+          "note": "Traditional water puppet show",
+          "price": 7.69,
+          "priceNote": "200,000 VND (creator: about $10)",
+          "priceSource": "https://waterpuppetshowsaigon.com/golden-dragon/"
+        },
+        {
+          "day": 2,
+          "name": "War Remnants Museum",
+          "category": "EXPERIENCE",
+          "place": "war-remnants-museum",
+          "note": "War history exhibits",
+          "price": 2.31,
+          "priceNote": "60,000 VND (creator: $1)",
+          "priceSource": "https://saigon-scene.com/things-to-do-in-ho-chi-minh-city/"
+        },
+        {
+          "day": 2,
+          "name": "Jade Emperor Pagoda",
+          "category": "EXPERIENCE",
+          "place": "jade-emperor-pagoda",
+          "note": "Taoist temple",
+          "price": 0,
+          "priceNote": "by donation (creator)"
+        },
+        {
+          "day": 2,
+          "name": "Scooter tour",
+          "category": "EXPERIENCE",
+          "note": "With a guide, or ride it yourself",
+          "price": 20,
+          "priceNote": "creator: about $20 a person"
+        },
+        {
+          "day": 2,
+          "name": "Saigon Skydeck",
+          "category": "EXPERIENCE",
+          "place": "bitexco-skydeck",
+          "note": "City views from the Bitexco tower",
+          "price": 9,
+          "priceNote": "creator: $9"
+        },
+        {
+          "day": 3,
+          "name": "Cholon (Chinatown) walk",
+          "category": "EXPERIENCE",
+          "place": "thien-hau-temple",
+          "note": "Markets and temples in the old Chinese quarter"
+        },
+        {
+          "day": 3,
+          "name": "Fine Arts Museum",
+          "category": "EXPERIENCE",
+          "place": "hcmc-fine-arts-museum",
+          "note": "A cheap hour of Vietnamese art",
+          "price": 2.31,
+          "priceNote": "60,000 VND (creator: $0.50)",
+          "priceSource": "https://saigon-scene.com/things-to-do-in-ho-chi-minh-city/"
+        },
+        {
+          "day": 3,
+          "name": "Vietnamese coffee class",
+          "category": "EXPERIENCE",
+          "note": "Learn to roast and brew it",
+          "price": 20,
+          "priceNote": "creator: $20"
+        },
+        {
+          "day": 3,
+          "name": "Saigon River sunset cruise",
+          "category": "EXPERIENCE",
+          "note": "Two hours with drinks",
+          "sentiment": "OPTIONAL"
         }
       ]
     }

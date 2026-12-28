@@ -1346,6 +1346,246 @@
       "lng": 139.712692,
       "website": "https://www.jimbochoden.com/",
       "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "teuchi-soba-fujiya",
+      "name": "Teuchi Soba Fujiya",
+      "category": "FOOD",
+      "area": "Shinjuku",
+      "blurb": "Handmade soba and tempura in Nishi-Shinjuku.",
+      "tip": "Closed weekends.",
+      "lat": 35.69405,
+      "lng": 139.694595
+    },
+    {
+      "slug": "hamaguri-shinjuku",
+      "name": "Hamaguri",
+      "category": "FOOD",
+      "area": "Shinjuku",
+      "blurb": "Shellfish izakaya in Shinjuku-sanchome.",
+      "tip": "Closed Sundays.",
+      "lat": 35.690647,
+      "lng": 139.706497
+    },
+    {
+      "slug": "namae-no-nai-sushiya",
+      "name": "Namae-no-nai Sushiya",
+      "category": "FOOD",
+      "area": "Shinjuku",
+      "blurb": "\"The sushi shop with no name\" in Kabukicho.",
+      "lat": 35.694996,
+      "lng": 139.702438
+    },
+    {
+      "slug": "harukor",
+      "name": "HaruKor",
+      "category": "FOOD",
+      "area": "Shin-Okubo",
+      "blurb": "Restaurant serving Ainu food from Hokkaido.",
+      "lat": 35.699886,
+      "lng": 139.69989
+    },
+    {
+      "slug": "inoko-heiwadai",
+      "name": "Menya Inoko",
+      "category": "FOOD",
+      "area": "Nerima",
+      "blurb": "Tsukemen and ramen shop with shrimp and crab miso.",
+      "tip": "Closed Tuesdays.",
+      "lat": 35.760551,
+      "lng": 139.658035
+    },
+    {
+      "slug": "harajuku-gyozaro",
+      "name": "Harajuku Gyozaro",
+      "category": "FOOD",
+      "area": "Harajuku",
+      "blurb": "Busy gyoza counter behind Omotesando.",
+      "lat": 35.667511,
+      "lng": 139.706161
+    },
+    {
+      "slug": "brown-rice-omotesando",
+      "name": "Brown Rice",
+      "category": "FOOD",
+      "area": "Omotesando",
+      "blurb": "Plant-based Japanese set meals by Neal's Yard Remedies.",
+      "lat": 35.665585,
+      "lng": 139.7099,
+      "website": "http://www.nealsyard.co.jp/brownrice"
+    },
+    {
+      "slug": "oreryu-shio-ramen-maruyamacho",
+      "name": "Oreryu Shio Ramen",
+      "category": "FOOD",
+      "area": "Shibuya",
+      "blurb": "Salt-broth ramen chain; this branch is open until late.",
+      "lat": 35.657677,
+      "lng": 139.695633,
+      "website": "https://oreryushio.co.jp"
+    },
+    {
+      "slug": "saido-jiyugaoka",
+      "name": "Saido",
+      "category": "FOOD",
+      "area": "Jiyugaoka",
+      "blurb": "Vegan Japanese set menus.",
+      "tip": "Closed Wednesdays. Book ahead.",
+      "lat": 35.607746,
+      "lng": 139.666183,
+      "website": "https://saido.tokyo"
+    },
+    {
+      "slug": "masakichi-meguro",
+      "name": "Masakichi",
+      "category": "FOOD",
+      "area": "Meguro",
+      "blurb": "Neighbourhood yakitori restaurant.",
+      "lat": 35.619591,
+      "lng": 139.701096
+    },
+    {
+      "slug": "cafe-tsumugi-tsukiji",
+      "name": "Cafe Tsumugi",
+      "category": "FOOD",
+      "area": "Tsukiji",
+      "blurb": "Café at Tsukiji Hongwanji temple with an 18-dish breakfast.",
+      "lat": 35.666519,
+      "lng": 139.772308,
+      "website": "https://tsukijihongwanji-lounge.jp/"
+    },
+    {
+      "slug": "nemuro-hanamaru-kitte",
+      "name": "Nemuro Hanamaru",
+      "category": "FOOD",
+      "area": "Marunouchi",
+      "blurb": "Hokkaido conveyor-belt sushi in the KITTE building by Tokyo Station.",
+      "lat": 35.679768,
+      "lng": 139.764999,
+      "website": "https://www.sushi-hanamaru.com/"
+    },
+    {
+      "slug": "yamaya-marunouchi",
+      "name": "Yamaya",
+      "category": "FOOD",
+      "area": "Marunouchi",
+      "blurb": "Hakata-style motsunabe (offal hot pot).",
+      "tip": "Closed Sundays.",
+      "lat": 35.684231,
+      "lng": 139.764847
+    },
+    {
+      "slug": "negishi-yurakucho",
+      "name": "Negishi",
+      "category": "FOOD",
+      "area": "Marunouchi",
+      "blurb": "Chain for charcoal-grilled beef tongue sets.",
+      "lat": 35.676342,
+      "lng": 139.764969,
+      "website": "https://www.negishi.co.jp"
+    },
+    {
+      "slug": "ginza-tsubo-yakiimo",
+      "name": "Ginza Tsubo-Yakiimo",
+      "category": "FOOD",
+      "area": "Ginza",
+      "blurb": "Sweet potatoes slow-baked in clay pots.",
+      "tip": "Closed Mondays.",
+      "lat": 35.6698,
+      "lng": 139.762024,
+      "website": "https://imo-tsubo.com/"
+    },
+    {
+      "slug": "yoshimiya-tsukishima",
+      "name": "Yoshimiya",
+      "category": "FOOD",
+      "area": "Tsukishima",
+      "blurb": "Monjayaki restaurant on Tsukishima's Monja Street.",
+      "tip": "Closed Tuesdays.",
+      "lat": 35.662216,
+      "lng": 139.779617,
+      "website": "https://yoshimiya.tokyo"
+    },
+    {
+      "slug": "unagi-naruse-roppongi",
+      "name": "Unagi no Naruse",
+      "category": "FOOD",
+      "area": "Roppongi",
+      "blurb": "Chain for affordable grilled eel over rice.",
+      "lat": 35.66148,
+      "lng": 139.735168
+    },
+    {
+      "slug": "sougo-roppongi",
+      "name": "Sougo",
+      "category": "FOOD",
+      "area": "Roppongi",
+      "blurb": "Modern shojin ryori (Buddhist temple cuisine).",
+      "tip": "Closed Sundays.",
+      "lat": 35.66256,
+      "lng": 139.732239,
+      "website": "http://www.sougo.tokyo"
+    },
+    {
+      "slug": "savoy-azabu-juban",
+      "name": "Savoy",
+      "category": "FOOD",
+      "area": "Azabu-Juban",
+      "blurb": "Tiny Neapolitan pizza counter with just a few pizzas on the menu.",
+      "tip": "Closed Wednesdays.",
+      "lat": 35.654858,
+      "lng": 139.73642,
+      "website": "http://www.savoy.vc"
+    },
+    {
+      "slug": "fukagawa-miyako",
+      "name": "Miyako",
+      "category": "FOOD",
+      "area": "Morishita",
+      "blurb": "Fukagawa meshi: clams over rice, an old Tokyo dish.",
+      "tip": "Closed Mondays.",
+      "lat": 35.685783,
+      "lng": 139.796478
+    },
+    {
+      "slug": "minatoya-ueno",
+      "name": "Minatoya",
+      "category": "FOOD",
+      "area": "Ueno",
+      "blurb": "Cheap seafood bowls by Ameyoko market.",
+      "lat": 35.708221,
+      "lng": 139.774582
+    },
+    {
+      "slug": "veganic-monkey-magic",
+      "name": "Veganic Monkey Magic",
+      "category": "FOOD",
+      "area": "Asakusa",
+      "blurb": "Reservation-only vegan tasting menus.",
+      "tip": "Thursday to Saturday, by reservation.",
+      "lat": 35.716217,
+      "lng": 139.795319
+    },
+    {
+      "slug": "kisaburo-nojo",
+      "name": "Kisaburo Nojo",
+      "category": "FOOD",
+      "area": "Sengoku",
+      "blurb": "Egg specialist for tamago kake gohan (raw egg on rice).",
+      "tip": "Closed Tuesdays.",
+      "lat": 35.726254,
+      "lng": 139.745605,
+      "website": "http://www.kisaburou-sengoku.com/"
+    },
+    {
+      "slug": "tensen-edogawabashi",
+      "name": "Tensen",
+      "category": "FOOD",
+      "area": "Edogawabashi",
+      "blurb": "Tempura bowls in a basement by Edogawabashi Station.",
+      "tip": "Closed Sundays.",
+      "lat": 35.710289,
+      "lng": 139.730682
     }
   ],
   "creators": [
@@ -1418,6 +1658,13 @@
       "profileUrl": "https://www.philrosenthalworld.com/",
       "websiteUrl": "https://www.philrosenthalworld.com/",
       "bio": "TV writer and host of Netflix's Somebody Feed Phil. His site lists where he ate in each city."
+    },
+    {
+      "handle": "willflyforfood",
+      "name": "Will Fly For Food",
+      "platform": "BLOG",
+      "profileUrl": "https://www.willflyforfood.net",
+      "bio": "Food-focused travel blog by JB and Renée."
     }
   ],
   "itineraries": [
@@ -2792,6 +3039,193 @@
           "category": "FOOD",
           "place": "omoide-yokocho",
           "note": "Grilled eel skewers with TV personality Dave Spector"
+        }
+      ]
+    },
+    {
+      "slug": "tokyo-food-guide-willflyforfood",
+      "title": "Will Fly for Food's Tokyo restaurants",
+      "summary": "24 Tokyo restaurants from JB and Renée: monjayaki, soba, eel, ten-yen sushi, Ainu food and temple cuisine. Their guide is a list, so we grouped it by area over five days. We left out Origin Bento, a takeaway chain with branches all over the city.",
+      "tier": "MIDRANGE",
+      "days": 5,
+      "creator": "willflyforfood",
+      "sourceUrl": "https://www.willflyforfood.net/tokyo-restaurants/",
+      "items": [
+        {
+          "day": 1,
+          "name": "Menya Inoko",
+          "category": "FOOD",
+          "place": "inoko-heiwadai",
+          "note": "Shrimp miso tsukemen. A detour north, worth it for ramen fans."
+        },
+        {
+          "day": 1,
+          "name": "Teuchi",
+          "category": "FOOD",
+          "place": "teuchi-soba-fujiya",
+          "note": "Prawn tempura with handmade soba"
+        },
+        {
+          "day": 1,
+          "name": "HaruKor",
+          "category": "FOOD",
+          "place": "harukor",
+          "note": "Roasted venison and frozen salmon sashimi"
+        },
+        {
+          "day": 1,
+          "name": "Hamaguri",
+          "category": "FOOD",
+          "place": "hamaguri-shinjuku",
+          "note": "Fresh oysters and clam gyoza",
+          "price": 1.27,
+          "priceNote": "creator: ¥200 an oyster, up to five each"
+        },
+        {
+          "day": 1,
+          "name": "Namae-no-nai Sushiya",
+          "category": "FOOD",
+          "place": "namae-no-nai-sushiya",
+          "note": "Ten-yen sushi, up to 15 pieces when you order a drink",
+          "price": 10.06,
+          "priceNote": "creator: ¥1,590 with two beers"
+        },
+        {
+          "day": 2,
+          "name": "Harajuku Gyozaro",
+          "category": "FOOD",
+          "place": "harajuku-gyozaro",
+          "note": "Pan-fried and steamed gyoza"
+        },
+        {
+          "day": 2,
+          "name": "Brown Rice",
+          "category": "FOOD",
+          "place": "brown-rice-omotesando",
+          "note": "Steamed vegetable set"
+        },
+        {
+          "day": 2,
+          "name": "Saido",
+          "category": "FOOD",
+          "place": "saido-jiyugaoka",
+          "note": "Vegan \"eel\" over rice"
+        },
+        {
+          "day": 2,
+          "name": "Masakichi",
+          "category": "FOOD",
+          "place": "masakichi-meguro",
+          "note": "Omakase yakitori"
+        },
+        {
+          "day": 2,
+          "name": "Oreryu Shio Ramen",
+          "category": "FOOD",
+          "place": "oreryu-shio-ramen-maruyamacho",
+          "note": "Salt ramen with butter and corn, late at night"
+        },
+        {
+          "day": 3,
+          "name": "Cafe Tsumugi",
+          "category": "FOOD",
+          "place": "cafe-tsumugi-tsukiji",
+          "note": "The 18-dish breakfast set"
+        },
+        {
+          "day": 3,
+          "name": "Nemuro Hanamaru",
+          "category": "FOOD",
+          "place": "nemuro-hanamaru-kitte",
+          "note": "Conveyor-belt eel and fatty tuna"
+        },
+        {
+          "day": 3,
+          "name": "Ginza Tsubo-Yakiimo",
+          "category": "FOOD",
+          "place": "ginza-tsubo-yakiimo",
+          "note": "Baked sweet potato",
+          "price": 7.59,
+          "priceNote": "creator: ¥1,200 for a whole potato"
+        },
+        {
+          "day": 3,
+          "name": "Negishi",
+          "category": "FOOD",
+          "place": "negishi-yurakucho",
+          "note": "Thick-cut beef tongue set"
+        },
+        {
+          "day": 3,
+          "name": "Yamaya",
+          "category": "FOOD",
+          "place": "yamaya-marunouchi",
+          "note": "Motsunabe, finished with champon noodles"
+        },
+        {
+          "day": 3,
+          "name": "Yoshimiya",
+          "category": "FOOD",
+          "place": "yoshimiya-tsukishima",
+          "note": "The mixed monjayaki"
+        },
+        {
+          "day": 4,
+          "name": "Unagi no Naruse",
+          "category": "FOOD",
+          "place": "unagi-naruse-roppongi",
+          "note": "Eel over rice",
+          "price": 12.66,
+          "priceNote": "creator: half-eel set under ¥2,000"
+        },
+        {
+          "day": 4,
+          "name": "Savoy",
+          "category": "FOOD",
+          "place": "savoy-azabu-juban",
+          "note": "Margherita and marinara pizza"
+        },
+        {
+          "day": 4,
+          "name": "Sougo",
+          "category": "FOOD",
+          "place": "sougo-roppongi",
+          "note": "Temple cuisine, course by course"
+        },
+        {
+          "day": 5,
+          "name": "Kisaburo Nojo",
+          "category": "FOOD",
+          "place": "kisaburo-nojo",
+          "note": "Raw egg on rice with chicken"
+        },
+        {
+          "day": 5,
+          "name": "Miyako",
+          "category": "FOOD",
+          "place": "fukagawa-miyako",
+          "note": "Fukagawa meshi"
+        },
+        {
+          "day": 5,
+          "name": "Minatoya",
+          "category": "FOOD",
+          "place": "minatoya-ueno",
+          "note": "Sea eel and scallop bowl"
+        },
+        {
+          "day": 5,
+          "name": "Tensen",
+          "category": "FOOD",
+          "place": "tensen-edogawabashi",
+          "note": "Prawn and vegetable tempura bowl"
+        },
+        {
+          "day": 5,
+          "name": "Veganic Monkey Magic",
+          "category": "FOOD",
+          "place": "veganic-monkey-magic",
+          "note": "Vegan tasting menu with tempeh yakiniku"
         }
       ]
     }
