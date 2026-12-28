@@ -808,6 +808,76 @@
       "lat": 35.02076,
       "lng": 135.7965,
       "checkedAt": "2026-12-17"
+    },
+    {
+      "slug": "wife-and-husband-kyoto",
+      "name": "Wife & Husband",
+      "category": "FOOD",
+      "area": "Kita-ku",
+      "blurb": "Tiny coffee house by the Kamo River that rents picnic sets.",
+      "tip": "Days off change, so check its site first.",
+      "lat": 35.043407,
+      "lng": 135.761749,
+      "website": "https://www.wifeandhusband.jp/home",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "kichi-kichi-omurice",
+      "name": "Kichi Kichi Omurice",
+      "category": "FOOD",
+      "area": "Nakagyo-ku (Downtown)",
+      "blurb": "Omelette rice cut open at the counter by chef Motokichi Yukimura.",
+      "tip": "Reservations only, booked online with a deposit.",
+      "lat": 35.007275,
+      "lng": 135.770798,
+      "website": "https://kichikichi.com/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "juu-go-soba",
+      "name": "Juu-go (Jugo)",
+      "category": "FOOD",
+      "area": "Sakyo-ku",
+      "blurb": "Soba counter whose chef grows the buckwheat. Bib Gourmand in the 2026 Michelin guide.",
+      "tip": "Reservations through TableCheck. Cash only.",
+      "lat": 35.025578,
+      "lng": 135.795654,
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "kozmoz-new-york-coffee",
+      "name": "Kozmoz New York Coffee",
+      "category": "FOOD",
+      "area": "Fushimi",
+      "blurb": "New York-style café with burgers and tacos.",
+      "tip": "Closed Thursdays.",
+      "lat": 34.932251,
+      "lng": 135.760788,
+      "website": "https://kozmoz.jp/cafe",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "kazariya-aburi-mochi",
+      "name": "Kazariya",
+      "category": "FOOD",
+      "area": "Kita-ku",
+      "blurb": "Old teahouse by Imamiya Shrine serving aburi-mochi, grilled rice cakes in sweet miso.",
+      "tip": "Closed Wednesdays and 16 to 31 December.",
+      "lat": 35.045185,
+      "lng": 135.742778,
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "lurra-kyoto",
+      "name": "LURRA°",
+      "category": "FOOD",
+      "area": "Higashiyama",
+      "blurb": "Wood-fire tasting menu, one Michelin star in the 2026 guide.",
+      "tip": "Book ahead. Open Tuesday to Saturday.",
+      "lat": 35.010044,
+      "lng": 135.78064,
+      "website": "https://lurrakyoto.com/",
+      "checkedAt": "2026-12-25"
     }
   ],
   "creators": [
@@ -846,6 +916,14 @@
       "profileUrl": "https://www.youtube.com/@StrictlyDumpling",
       "youtubeUrl": "https://www.youtube.com/@StrictlyDumpling",
       "bio": "Mike Chen's food channel: cheap eats, buffets and street food around the world."
+    },
+    {
+      "handle": "philrosenthal",
+      "name": "Phil Rosenthal",
+      "platform": "BLOG",
+      "profileUrl": "https://www.philrosenthalworld.com/",
+      "websiteUrl": "https://www.philrosenthalworld.com/",
+      "bio": "TV writer and host of Netflix's Somebody Feed Phil. His site lists where he ate in each city."
     }
   ],
   "itineraries": [
@@ -1748,6 +1826,98 @@
           "category": "FOOD",
           "place": "yudofu-sagano",
           "note": "Tofu hot pot"
+        }
+      ]
+    },
+    {
+      "slug": "kyoto-food-guide-philrosenthal",
+      "title": "Phil Rosenthal's Kyoto: Somebody Feed Phil food stops",
+      "summary": "Where Phil Rosenthal ate in the Kyoto episode of Somebody Feed Phil: Nishiki Market, the famous omurice, handmade soba, shrine-side mochi and a wood-fire tasting menu. His site has a list, not a day plan, so we grouped it by area over three days. We left out the Noma pop-up, which has ended.",
+      "tier": "MIDRANGE",
+      "days": 3,
+      "creator": "philrosenthal",
+      "sourceUrl": "https://www.philrosenthalworld.com/cities/kyoto",
+      "items": [
+        {
+          "day": 1,
+          "name": "Nishiki Market",
+          "category": "FOOD",
+          "place": "nishiki-market",
+          "note": "Mackerel sushi, rolled omelette, pickles and sake",
+          "price": 0,
+          "priceNote": "free to walk around; food extra"
+        },
+        {
+          "day": 1,
+          "name": "Kichi Kichi Omurice",
+          "category": "FOOD",
+          "place": "kichi-kichi-omurice",
+          "note": "The omurice show at the counter",
+          "price": 18.99,
+          "priceNote": "regular omurice ¥3,000",
+          "priceSource": "https://taraohreilly.com/my-experience-at-kichi-kichi-omurice-honest-review/"
+        },
+        {
+          "day": 1,
+          "name": "Gion",
+          "category": "EXPERIENCE",
+          "place": "gion",
+          "note": "Phil joined a tea ritual with a geisha here",
+          "price": 0,
+          "priceNote": "free to walk around"
+        },
+        {
+          "day": 2,
+          "name": "Kozmoz New York Coffee",
+          "category": "FOOD",
+          "place": "kozmoz-new-york-coffee",
+          "note": "Burgers and tacos",
+          "price": 6.33,
+          "priceNote": "¥1,000–1,999 a person",
+          "priceSource": "https://tabelog.com/en/kyoto/A2601/A260601/26020972/dtlrvwlst/"
+        },
+        {
+          "day": 2,
+          "name": "Wife & Husband",
+          "category": "FOOD",
+          "place": "wife-and-husband-kyoto",
+          "note": "Coffee and honey toast"
+        },
+        {
+          "day": 2,
+          "name": "Kazariya",
+          "category": "FOOD",
+          "place": "kazariya-aburi-mochi",
+          "note": "Aburi-mochi beside Imamiya Shrine",
+          "price": 3.8,
+          "priceNote": "¥600 a serving",
+          "priceSource": "https://www.jalan.net/news/article/722050/"
+        },
+        {
+          "day": 3,
+          "name": "Philosopher's Path",
+          "category": "EXPERIENCE",
+          "place": "philosophers-path",
+          "note": "A walk under the cherry trees",
+          "price": 0,
+          "priceNote": "free"
+        },
+        {
+          "day": 3,
+          "name": "Juu-go",
+          "category": "FOOD",
+          "place": "juu-go-soba",
+          "note": "Soba from the chef's own buckwheat"
+        },
+        {
+          "day": 3,
+          "name": "LURRA°",
+          "category": "FOOD",
+          "place": "lurra-kyoto",
+          "note": "Oysters, trout and an eggplant galette from the wood fire",
+          "price": 221.52,
+          "priceNote": "¥35,000 for 12 courses, service extra",
+          "priceSource": "https://www.tablecheck.com/en/shops/lurra/reserve"
         }
       ]
     }

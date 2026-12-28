@@ -1244,6 +1244,62 @@
       "checkedAt": "2026-12-16",
       "tip": "Shown as permanently closed on Google Maps in Dec 2026.",
       "closed": true
+    },
+    {
+      "slug": "artichoke-new-bahru",
+      "name": "Artichoke",
+      "category": "FOOD",
+      "area": "River Valley",
+      "blurb": "Chef Bjorn Shen's restaurant, now a pizza parlour in New Bahru.",
+      "tip": "It served Middle Eastern food on Middle Road when Phil went. It moved and switched to pizza in 2025.",
+      "lat": 1.292816,
+      "lng": 103.838676,
+      "website": "http://artichoke.com.sg/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "candlenut",
+      "name": "Candlenut",
+      "category": "FOOD",
+      "area": "Dempsey Hill",
+      "blurb": "Peranakan restaurant by chef Malcolm Lee.",
+      "lat": 1.303999,
+      "lng": 103.810242,
+      "website": "https://www.comodempsey.sg/restaurant/candlenut",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "burnt-ends",
+      "name": "Burnt Ends",
+      "category": "FOOD",
+      "area": "Dempsey Hill",
+      "blurb": "Modern barbecue from a wood-fired oven, one Michelin star in the 2026 guide.",
+      "tip": "Phil went when it was on Teck Lim Road. It is now on Dempsey Road. Book ahead.",
+      "lat": 1.304889,
+      "lng": 103.808666,
+      "website": "https://burntends.com.sg/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "raffles-long-bar",
+      "name": "Long Bar",
+      "category": "FOOD",
+      "area": "Civic District",
+      "blurb": "The Raffles Hotel bar that is home to the Singapore Sling.",
+      "lat": 1.295125,
+      "lng": 103.853432,
+      "website": "https://www.raffles.com/singapore/dining/long-bar/",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "slug": "changi-village-hawker-centre",
+      "name": "Changi Village Hawker Centre",
+      "category": "FOOD",
+      "area": "Changi",
+      "blurb": "Hawker centre near the airport, best known for its nasi lemak stalls.",
+      "lat": 1.389505,
+      "lng": 103.988091,
+      "checkedAt": "2026-12-25"
     }
   ],
   "creators": [
@@ -1296,6 +1352,14 @@
       "profileUrl": "https://www.youtube.com/@StrictlyDumpling",
       "youtubeUrl": "https://www.youtube.com/@StrictlyDumpling",
       "bio": "Mike Chen's food channel: cheap eats, buffets and street food around the world."
+    },
+    {
+      "handle": "philrosenthal",
+      "name": "Phil Rosenthal",
+      "platform": "BLOG",
+      "profileUrl": "https://www.philrosenthalworld.com/",
+      "websiteUrl": "https://www.philrosenthalworld.com/",
+      "bio": "TV writer and host of Netflix's Somebody Feed Phil. His site lists where he ate in each city."
     }
   ],
   "itineraries": [
@@ -2685,6 +2749,84 @@
           "name": "Old Hainan Curry Rice",
           "category": "FOOD",
           "place": "old-hainan-curry-rice"
+        }
+      ]
+    },
+    {
+      "slug": "singapore-food-guide-philrosenthal",
+      "title": "Phil Rosenthal's Singapore: Somebody Feed Phil food stops",
+      "summary": "Where Phil Rosenthal ate in the Singapore episode of Somebody Feed Phil: three hawker centres, Peranakan curry, wood-fired barbecue and a Singapore Sling. His site has a list, not a day plan, so we grouped it over two days. Two restaurants have moved since filming; we use the new addresses.",
+      "tier": "MIDRANGE",
+      "days": 2,
+      "creator": "philrosenthal",
+      "sourceUrl": "https://www.philrosenthalworld.com/cities/singapore",
+      "items": [
+        {
+          "day": 1,
+          "name": "Tiong Bahru Market",
+          "category": "FOOD",
+          "place": "tiong-bahru-market",
+          "note": "Duck rice, water cakes and sugar cane juice with chef Bjorn Shen",
+          "price": 3.13,
+          "priceNote": "S$4–6 for chicken rice or lor mee",
+          "priceSource": "https://disneyblog.com/guide/singapore/hawker-centers/tiong-bahru-market/"
+        },
+        {
+          "day": 1,
+          "name": "Maxwell Food Centre",
+          "category": "FOOD",
+          "place": "maxwell-food-centre",
+          "note": "Chicken rice with chef Damian D'Silva",
+          "price": 3.91,
+          "priceNote": "S$5–7 for Tian Tian chicken rice",
+          "priceSource": "https://disneyblog.com/guide/singapore/hawker-centers/maxwell-food-centre/"
+        },
+        {
+          "day": 1,
+          "name": "Artichoke",
+          "category": "FOOD",
+          "place": "artichoke-new-bahru",
+          "note": "Phil had the old Middle Eastern menu. It serves pizza now.",
+          "price": 23.47,
+          "priceNote": "pizzas S$30–32 before tax and service",
+          "priceSource": "https://eatbook.sg/artichoke-new-bahru/"
+        },
+        {
+          "day": 1,
+          "name": "Long Bar at Raffles",
+          "category": "FOOD",
+          "place": "raffles-long-bar",
+          "note": "Phil learned to make a Singapore Sling here",
+          "price": 34.43,
+          "priceNote": "Singapore Sling S$44 before tax and service",
+          "priceSource": "https://www.travelmoneyoz.com/tools/blog/is-a-singapore-sling-at-raffles-hotel-worth-it"
+        },
+        {
+          "day": 2,
+          "name": "Changi Village Hawker Centre",
+          "category": "FOOD",
+          "place": "changi-village-hawker-centre",
+          "note": "Nasi lemak with street food expert KF Seetoh",
+          "price": 3.13,
+          "priceNote": "nasi lemak from S$4",
+          "priceSource": "https://singaporehawkercentres.com/changi-village-hawker-centre/"
+        },
+        {
+          "day": 2,
+          "name": "Candlenut",
+          "category": "FOOD",
+          "place": "candlenut",
+          "note": "Peranakan chicken curry and buah keluak",
+          "price": 107.98,
+          "priceNote": "dinner set S$138 before tax and service",
+          "priceSource": "https://www.comodempsey.sg/wp-content/uploads/2026/06/Candlenut-ah-ma-kase-Dinner-July.pdf"
+        },
+        {
+          "day": 2,
+          "name": "Burnt Ends",
+          "category": "FOOD",
+          "place": "burnt-ends",
+          "note": "Smoked quail egg, king crab, aged steak and the pulled pork sandwich"
         }
       ]
     }
